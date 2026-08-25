@@ -92,6 +92,34 @@ Vyvíjí **lapnito.cz s.r.o.** (Lapnito Development Studio).
 
 - **E-mail:** tom@lapnito.cz
 - **Další aplikace v App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+- **Další aplikace na Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "NoiseLedger: dB Meter Log",
+  "operatingSystem": "iOS 13.0+, Android",
+  "applicationCategory": "UtilitiesApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
+  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
+  "applicationSubCategory": "Sound Level Meter, dB Meter",
+  "description": "Hlukoměr a záznamník historie hluku s důrazem na soukromí pro iPhone a Android. Měření dB SPL v reálném čase, vážení A/Z, odezva FAST/SLOW, FFT spektrum a historie relací s exportem do PNG a CSV. Zvuk se nikdy nenahrává.",
+  "inLanguage": "cs"
+}
+```
 
 ---
 

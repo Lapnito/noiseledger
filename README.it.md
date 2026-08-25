@@ -92,6 +92,34 @@ Realizzata da **lapnito.cz s.r.o.** (Lapnito Development Studio).
 
 - **Email:** tom@lapnito.cz
 - **Altre app su App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+- **Altre app su Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "NoiseLedger: dB Meter Log",
+  "operatingSystem": "iOS 13.0+, Android",
+  "applicationCategory": "UtilitiesApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
+  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
+  "applicationSubCategory": "Sound Level Meter, dB Meter",
+  "description": "Fonometro e registro dello storico del rumore attento alla privacy per iPhone e Android. dB SPL in tempo reale, ponderazione A/Z, risposta FAST/SLOW, spettro FFT e cronologia delle sessioni con esportazione PNG e CSV. L'audio non viene mai registrato.",
+  "inLanguage": "it"
+}
+```
 
 ---
 

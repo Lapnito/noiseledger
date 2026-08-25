@@ -91,6 +91,34 @@
 
 - **이메일:** tom@lapnito.cz
 - **App Store의 더 많은 앱:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+- **Google Play의 다른 앱:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "NoiseLedger: dB Meter Log",
+  "operatingSystem": "iOS 13.0+, Android",
+  "applicationCategory": "UtilitiesApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
+  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
+  "applicationSubCategory": "Sound Level Meter, dB Meter",
+  "description": "프라이버시 중심의 iPhone·Android용 소음 측정기 및 소음 기록 로그. 실시간 dB SPL, A/Z 가중, FAST/SLOW 응답, FFT 스펙트럼, PNG 및 CSV 내보내기를 지원하는 세션 기록. 오디오는 절대 녹음되지 않습니다.",
+  "inLanguage": "ko"
+}
+```
 
 ---
 

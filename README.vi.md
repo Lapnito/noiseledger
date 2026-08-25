@@ -91,6 +91,34 @@ Phát triển bởi **lapnito.cz s.r.o.** (Lapnito Development Studio).
 
 - **Email:** tom@lapnito.cz
 - **Thêm ứng dụng trên App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
+- **Ứng dụng khác trên Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "NoiseLedger: dB Meter Log",
+  "operatingSystem": "iOS 13.0+, Android",
+  "applicationCategory": "UtilitiesApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
+  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
+  "applicationSubCategory": "Sound Level Meter, dB Meter",
+  "description": "Máy đo mức âm thanh và nhật ký lịch sử tiếng ồn chú trọng quyền riêng tư cho iPhone và Android. dB SPL thời gian thực, trọng số A/Z, đáp ứng FAST/SLOW, phổ FFT và lịch sử phiên đo với xuất PNG cùng CSV. Âm thanh không bao giờ được ghi lại.",
+  "inLanguage": "vi"
+}
+```
 
 ---
 
