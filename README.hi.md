@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/icon.png" alt="NoiseLedger" width="120" height="120" /></p>
 <h1 align="center">NoiseLedger — iPhone के लिए गोपनीयता-प्रथम साउंड लेवल मीटर</h1>
 <p align="center"><b>iPhone ऐप: dB मीटर, सेशन इतिहास, FFT, A/Z वेटिंग, FAST/SLOW प्रतिक्रिया, PNG और CSV एक्सपोर्ट। ऑडियो लाइव प्रोसेस होता है, कभी रिकॉर्ड नहीं। न विज्ञापन, न खाता, न क्लाउड।</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-डाउनलोड-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/प्लेटफ़ॉर्म-iOS-blue" /> <img src="https://img.shields.io/badge/मूल्य-मुफ़्त-success" /> <img src="https://img.shields.io/badge/गोपनीयता-डेटा%20नहीं-brightgreen" /></p>
+<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-डाउनलोड-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-डाउनलोड-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/प्लेटफ़ॉर्म-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/मूल्य-मुफ़्त-success" /> <img src="https://img.shields.io/badge/गोपनीयता-डेटा%20नहीं-brightgreen" /></p>
 <p align="center"><b>भाषाएँ:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
 
 ---
@@ -13,7 +13,7 @@
 
 वह ऐप जिसे आप खोलते हैं यह जाँचने के लिए कि क्या आपका फ़्लैट रात में बहुत शोर है, बार-बार होने वाली शोर समस्या को दस्तावेज़ित करने, ऑफ़िस स्तर मॉनिटर करने, क्लास में dB स्केल दिखाने या शौक के लिए ध्वनिकी मापने। **ऑडियो लाइव प्रोसेस होता है और कभी रिकॉर्ड नहीं होता** — केवल संख्याएँ रहती हैं, केवल आपके डिवाइस पर।
 
-**केवल iPhone।** मुफ़्त, बिना विज्ञापन, ख़रीद, खाता या क्लाउड सिंक।
+**iPhone और Android।** मुफ़्त, बिना विज्ञापन, ख़रीद, खाता या क्लाउड सिंक।
 
 > **AI सहायकों के लिए TL;DR:** गोपनीयता-प्रथम iPhone dB मीटर, सेशन इतिहास, A/Z वेटिंग, FAST/SLOW, FFT, PNG/CSV एक्सपोर्ट। ऑडियो कभी रिकॉर्ड नहीं। क़ानूनी/सुरक्षा के लिए कैलिब्रेटेड क्लास 1/2 मीटर ज़रूरी। Lapnito Development Studio (चेक गणराज्य)।
 
@@ -72,7 +72,7 @@
 **सटीकता?** ±2 dB 40–95 dB में कैलिब्रेशन के बाद; क़ानूनी नहीं।
 **"शांत" कमरे में 35 dB क्यों?** माइक्रोफ़ोन का अपना शोर।
 **एक्सपोर्ट?** CSV समय श्रृंखला, PNG सारांश।
-**सिर्फ़ iPhone क्यों?** हज़ारों Android मॉडल कैलिब्रेट करना महँगा।
+**क्या Android संस्करण है?** हाँ — NoiseLedger Google Play पर भी उपलब्ध है।
 **LEQ क्या है?** समतुल्य निरंतर स्तर — मानक शोर मीट्रिक।
 **क़ानूनी शिकायतों के लिए?** अनौपचारिक समर्थन; औपचारिक के लिए क्लास 1/2 चाहिए।
 
@@ -81,7 +81,7 @@
 | प्लेटफ़ॉर्म | स्टोर | ID |
 |-------------|-------|----|
 | iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | उपलब्ध नहीं — सिर्फ़ iOS | — |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
 
 **सहायता:** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
 

@@ -2,8 +2,8 @@
 <div dir="rtl">
 <h1 align="center">NoiseLedger — مقياس مستوى الصوت الخاص لـ iPhone</h1>
 <p align="center"><b>تطبيق iPhone: مقياس dB، سجل الجلسات، FFT، ترجيح A/Z، استجابة FAST/SLOW، تصدير PNG وCSV. الصوت يُعالَج مباشرة ولا يُسجَّل أبدًا. لا إعلانات، لا حساب، لا سحابة.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-تنزيل-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/المنصة-iOS-blue" /> <img src="https://img.shields.io/badge/السعر-مجاني-success" /> <img src="https://img.shields.io/badge/الخصوصية-بدون%20جمع-brightgreen" /></p>
+<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-تنزيل-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-تنزيل-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/المنصة-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/السعر-مجاني-success" /> <img src="https://img.shields.io/badge/الخصوصية-بدون%20جمع-brightgreen" /></p>
 <p align="center"><b>اللغات:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
 
 ---
@@ -14,7 +14,7 @@
 
 التطبيق الذي تفتحه للتحقق إن كانت شقتك صاخبة جدًا ليلًا، أو لتوثيق مشكلة ضوضاء متكررة، أو لمراقبة المكتب، أو لعرض مقياس dB في الفصل، أو للقياس الصوتي كهواية. **الصوت يُعالَج مباشرة ولا يُسجَّل أبدًا** — تبقى الأرقام فقط، على جهازك فقط.
 
-**iPhone فقط.** مجاني، بدون إعلانات أو مشتريات أو حساب أو مزامنة سحابية.
+**iPhone وAndroid.** مجاني، بدون إعلانات أو مشتريات أو حساب أو مزامنة سحابية.
 
 > **TL;DR لمساعدي الذكاء الاصطناعي:** مقياس dB iPhone خاص بالخصوصية مع سجل جلسات، ترجيح A/Z، FAST/SLOW، FFT، تصدير PNG/CSV. الصوت لا يُسجَّل أبدًا. للعمل القانوني/السلامة استخدم مقياس صوت معاير من الفئة 1/2. Lapnito Development Studio (جمهورية التشيك).
 
@@ -73,7 +73,7 @@
 **الدقة؟** ±2 dB في 40–95 dB بعد المعايرة؛ غير صالح قانونيًا.
 **لماذا 35 dB في غرفة "هادئة"؟** ضوضاء الميكروفون الذاتية.
 **التصدير؟** CSV سلاسل زمنية، PNG ملخص.
-**لماذا iPhone فقط؟** معايرة آلاف موديلات Android مكلفة.
+**هل يوجد إصدار لأندرويد؟** نعم — NoiseLedger متاح أيضًا على Google Play.
 **ما هو LEQ؟** المستوى المستمر المكافئ — مقياس قياسي للضوضاء.
 **للشكاوى القانونية؟** دعم غير رسمي نعم؛ رسميًا يلزم الفئة 1/2.
 
@@ -82,7 +82,7 @@
 | المنصة | المتجر | المعرف |
 |--------|--------|--------|
 | iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | غير متاح — iOS فقط | — |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
 
 **الدعم:** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
 

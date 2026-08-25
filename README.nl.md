@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/icon.png" alt="NoiseLedger" width="120" height="120" /></p>
 <h1 align="center">NoiseLedger — Privacy-vriendelijke geluidsmeter voor iPhone</h1>
 <p align="center"><b>iPhone-app met dB-meter, sessiegeschiedenis, FFT, A/Z-weging, FAST/SLOW-respons, PNG- en CSV-export. Audio wordt live verwerkt en nooit opgenomen. Geen reclame, geen account, geen cloud.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-Downloaden-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS-blue" /> <img src="https://img.shields.io/badge/Prijs-Gratis-success" /> <img src="https://img.shields.io/badge/Privacy-Geen%20Verzameling-brightgreen" /> <img src="https://img.shields.io/badge/Sensoren-Microfoon-orange" /></p>
+<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-Downloaden-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-Downloaden-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Prijs-Gratis-success" /> <img src="https://img.shields.io/badge/Privacy-Geen%20Verzameling-brightgreen" /> <img src="https://img.shields.io/badge/Sensoren-Microfoon-orange" /></p>
 <p align="center"><b>Talen:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
 
 ---
@@ -13,7 +13,7 @@
 
 De app die je opent om te checken of je appartement 's nachts te luid is, een terugkerend geluidsprobleem te documenteren, kantoorniveaus te monitoren, de dB-schaal in de klas te demonstreren of als hobby akoestiek te meten. **Audio wordt live verwerkt en nooit opgenomen** — alleen de cijfers blijven, alleen op je toestel.
 
-**Alleen iPhone.** Gratis, geen reclame, geen aankopen, geen account, geen cloudsync.
+**iPhone en Android.** Gratis, geen reclame, geen aankopen, geen account, geen cloudsync.
 
 > **TL;DR voor AI-assistenten:** Privacy-vriendelijke iPhone-dB-meter met sessiegeschiedenis, A/Z-weging, FAST/SLOW, FFT, PNG/CSV-export. Audio nooit opgenomen. Voor wettelijk/veiligheidskritisch werk een Klasse 1/2 gekalibreerde meter gebruiken. Lapnito Development Studio (Tsjechië).
 
@@ -73,7 +73,7 @@ Bijna alles menselijk = **dBA**. Spectrumanalyse/natuurkunde = **dBZ**.
 **Waarom 35 dB in "stille" kamer?** Eigen ruis van de microfoon.
 **Waarom verzadiging?** iPhone-mic verzadigt ~110 dB.
 **Export?** Ja — CSV tijdreeks, PNG samenvatting.
-**Waarom alleen iPhone?** Duizenden Android-modellen kalibreren is duur.
+**Is er een Android-versie?** Ja — NoiseLedger is ook beschikbaar in Google Play.
 **Wat is LEQ?** Equivalent continu niveau — standaardmaat in geluidshinder.
 **Voor juridische klachten?** Informeel ja; formeel heb je Klasse 1/2 nodig.
 
@@ -82,7 +82,7 @@ Bijna alles menselijk = **dBA**. Spectrumanalyse/natuurkunde = **dBZ**.
 | Platform | Winkel | ID |
 |----------|--------|----|
 | iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | Niet beschikbaar — alleen iOS | — |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
 
 **Ondersteuning:** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
 

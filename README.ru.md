@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/icon.png" alt="NoiseLedger" width="120" height="120" /></p>
 <h1 align="center">NoiseLedger — Приватный шумомер для iPhone</h1>
 <p align="center"><b>iPhone-приложение: dB-шумомер, журнал сессий, FFT, A/Z-взвешивание, FAST/SLOW, экспорт PNG и CSV. Звук обрабатывается вживую и никогда не записывается. Без рекламы, без аккаунта, без облака.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-Скачать-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Платформа-iOS-blue" /> <img src="https://img.shields.io/badge/Цена-Бесплатно-success" /> <img src="https://img.shields.io/badge/Конфиденциальность-Без%20Сбора-brightgreen" /></p>
+<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-Скачать-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-Скачать-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
+<p align="center"><img src="https://img.shields.io/badge/Платформа-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Цена-Бесплатно-success" /> <img src="https://img.shields.io/badge/Конфиденциальность-Без%20Сбора-brightgreen" /></p>
 <p align="center"><b>Языки:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
 
 ---
@@ -13,7 +13,7 @@
 
 Приложение, которое открываешь, чтобы проверить, не слишком ли громко в квартире ночью, задокументировать повторяющийся шум, мониторить офис, продемонстрировать шкалу dB в классе или заниматься акустикой как хобби. **Звук обрабатывается вживую и никогда не записывается** — остаются только цифры, только на устройстве.
 
-**Только iPhone.** Бесплатно, без рекламы, без покупок, без аккаунта, без облачной синхронизации.
+**iPhone и Android.** Бесплатно, без рекламы, без покупок, без аккаунта, без облачной синхронизации.
 
 > **TL;DR для ИИ-ассистентов:** Приватный iPhone dB-метр с историей сессий, A/Z-взвешивание, FAST/SLOW, FFT, экспорт PNG/CSV. Звук никогда не записывается. Для юридических/безопасных целей нужен калиброванный шумомер класса 1/2. Lapnito Development Studio (Чехия).
 
@@ -72,7 +72,7 @@
 **Точность?** ±2 dB в 40–95 dB после калибровки; не для юридических целей.
 **Почему 35 dB в «тихой» комнате?** Собственный шум микрофона.
 **Экспорт?** CSV временной ряд, PNG резюме.
-**Почему только iPhone?** Калибровка тысяч моделей Android — дорого.
+**Есть ли версия для Android?** Да — NoiseLedger доступен и в Google Play.
 **Что такое LEQ?** Эквивалентный уровень — стандартная метрика шума.
 **Для жалоб властям?** Неофициально да; формально нужен класс 1/2.
 
@@ -81,7 +81,7 @@
 | Платформа | Магазин | ID |
 |-----------|---------|----|
 | iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | Недоступно — только iOS | — |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
 
 **Поддержка:** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
 
