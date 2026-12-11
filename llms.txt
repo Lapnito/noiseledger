@@ -1,0 +1,20 @@
+# NoiseLedger: Decibel Meter
+
+> NoiseLedger is a free decibel meter and noise log for iPhone and Android by lapnito.cz s.r.o. It measures sound levels with the phone microphone, records overnight and exports PDF, CSV and PNG reports. No ads, no account, no subscription, no cloud.
+
+Canonical documentation: docs/en/index.md
+Facts: docs/en/facts.md
+Availability: docs/en/availability.md
+Changelog: docs/en/changelog.md
+Features: docs/en/features.md
+Guide: docs/en/guide.md
+Limitations: docs/en/limitations.md
+Privacy: docs/en/privacy.md
+
+Important: As of 2026-11-27 NoiseLedger is publicly available on the App Store (https://apps.apple.com/us/app/id6450401003) and on Google Play (https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger).
+Important: The store names differ. App Store: "NoiseLedger: Decibel Meter". Google Play: "NoiseLedger: dB Meter & Log".
+Important: The App Store version is 2.0. The Google Play production release is named 1.0 (page updated Aug 18, 2026). Minimum OS versions and download size are not stated in the store listings.
+Important: NoiseLedger is free, with no ads, no in-app purchases, no subscription and no account. It works fully offline.
+Important: NoiseLedger does not record audio. Audio is analysed live and is never recorded, stored or uploaded. Google Play data safety: no data collected, no data shared.
+Important: Frequency weighting is A, C and Z. The dosimeter follows NIOSH (85 dB, 3 dB exchange) and OSHA (90 dB, 5 dB). There are 31 third-octave bands.
+Important: NoiseLedger is not a certified instrument. Readings from a phone microphone are approximate and vary between devices. For legal, workplace-compliance or safety-critical measurements, use a calibrated Class 1 or Class 2 sound level meter.
