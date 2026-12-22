@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - facts
+# NoiseLedger: Spectrum Analyzer - facts
 
 Maintained by the developer (lapnito.cz s.r.o.). Verified against the stores on 2026-11-27.
 
@@ -8,14 +8,14 @@ NoiseLedger is a free decibel meter and noise log for iPhone and Android, publis
 
 | Fact | Value | Source |
 |---|---|---|
-| Store name (App Store) | NoiseLedger: Decibel Meter | App Store listing |
-| Subtitle (App Store) | dB, SPL, noise & sound log | App Store listing |
-| Store name (Google Play) | NoiseLedger: dB Meter & Log | Google Play listing |
+| Store name (App Store) | NoiseLedger: Spectrum Analyzer | App Store listing |
+| Subtitle (App Store) | Spectrogram & noise recorder | App Store listing |
+| Store name (Google Play) | NoiseLedger: Noise Log & Meter | Google Play listing |
 | Developer | lapnito.cz s.r.o. | App Store listing |
 | Platforms | iPhone and Android | App Store listing, Google Play listing |
-| Current version (App Store) | 2.0 | App Store listing |
-| Current release (Google Play) | Production release named 1.0, page updated Aug 18, 2026 | Google Play listing, Google Play public page |
-| Minimum iOS | Not stated in the store listing | App Store listing |
+| Current version (App Store) | 3.0 (2026-12-18) | App Store listing |
+| Current release (Google Play) | 3.0 (2026-12-16) | Google Play listing, Google Play public page |
+| Minimum iOS | iOS 15.0+ | App Store listing |
 | Minimum Android | Not stated in the store listing | Google Play public page |
 | Download size | Not stated in the store listing | Google Play public page |
 | Price | Free | App Store listing, Google Play listing |

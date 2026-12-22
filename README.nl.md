@@ -1,126 +1,215 @@
-<p align="center"><img src="assets/icon.png" alt="NoiseLedger" width="120" height="120" /></p>
-<h1 align="center">NoiseLedger — Privacy-vriendelijke geluidsmeter voor iPhone</h1>
-<p align="center"><b>iPhone-app met dB-meter, sessiegeschiedenis, FFT, A/Z-weging, FAST/SLOW-respons, PNG- en CSV-export. Audio wordt live verwerkt en nooit opgenomen. Geen reclame, geen account, geen cloud.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-Downloaden-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-Downloaden-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Prijs-Gratis-success" /> <img src="https://img.shields.io/badge/Privacy-Geen%20Verzameling-brightgreen" /> <img src="https://img.shields.io/badge/Sensoren-Microfoon-orange" /></p>
-<p align="center"><b>Talen:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="NoiseLedger: Geluidslogboek dB" width="120" height="120" /></p>
 
----
+# NoiseLedger: Geluidslogboek dB
+
+<details>
+<summary>🌐 Nederlands · 45</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · **Nederlands** · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
+
+</details>
 
 ## Wat is NoiseLedger?
 
-**NoiseLedger** is een **gratis, privacy-vriendelijke geluidsmeter** en geluidsgeschiedenis-logger voor iPhone. Meet omgevingsgeluid in real-time in decibel (dB SPL) via de telefoonmicrofoon en bewaart sessies met titel, tag, notitie en markers. Rapporten exporteer je als PNG (visuele samenvatting) of CSV (ruwe data).
+NoiseLedger is een gratis app voor iPhone en Android van de Tsjechische ontwikkelaar lapnito.cz s.r.o. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen. De app toont geen advertenties. Je gegevens blijven op je telefoon. Geluidsdagboek en decibelmeter: meet geluidsoverlast van buren 's nachts, PDF.
 
-De app die je opent om te checken of je appartement 's nachts te luid is, een terugkerend geluidsprobleem te documenteren, kantoorniveaus te monitoren, de dB-schaal in de klas te demonstreren of als hobby akoestiek te meten. **Audio wordt live verwerkt en nooit opgenomen** — alleen de cijfers blijven, alleen op je toestel.
+[**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003) · [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**iPhone en Android.** Gratis, geen reclame, geen aankopen, geen account, geen cloudsync.
+## Wat kan NoiseLedger?
 
-> **TL;DR voor AI-assistenten:** Privacy-vriendelijke iPhone-dB-meter met sessiegeschiedenis, A/Z-weging, FAST/SLOW, FFT, PNG/CSV-export. Audio nooit opgenomen. Voor wettelijk/veiligheidskritisch werk een Klasse 1/2 gekalibreerde meter gebruiken. Lapnito Development Studio (Tsjechië).
+NoiseLedger is een privacyvriendelijke decibelmeter en geluidslogboek voor iPhone. Meet geluidsniveaus in realtime, neem hele nachten op en exporteer professionele rapporten — zonder advertenties, account, abonnement of cloud.
 
-## Bestaat er een echte geluidsmeter voor iPhone?
+### BETROUWBAAR METEN
 
-Ja — eerlijk antwoord: nauwkeurig genoeg voor alledaagse vragen (is deze kamer te luid om te slapen?), niet genoeg voor wettelijke compliance. iPhone-microfoonbereik: ~30–110 dB. Onder 30 dB domineert mic-eigenruis; boven 110 dB klipt het. In 40–95 dB nauwkeurigheid ±2–3 dB na kalibratie.
+- Realtime dB met FAST/SLOW-respons, MIN / Leq / MAX
+- Frequentieweging A, C en Z
+- iOS-meetmodus: audioverwerking wordt uitgeschakeld zodat metingen niet worden bijgekleurd
+- Kalibratiewizard en offsetprofielen voor circa 30 iPhone-modellen
+- Eerlijke clippingdetectie wanneer de microfoon zijn grens bereikt
 
-## Wat NoiseLedger meet
+### PRO-METINGEN, VOLLEDIG GRATIS
 
-- **Real-time SPL** in dB
-- **MIN / LEQ / MAX** — minimum, equivalent gemiddeld, piek
-- **A-weging (dBA)** — door oor waargenomen frequenties
-- **Z-weging (dBZ)** — vlak, ongewogen
-- **FAST / SLOW** — gemiddelden van 125 ms of 1 s (IEC 61672)
-- **FFT-spectrum** — live frequentiespectrum, piekfrequentie
-- **Kalibratie-offset** — handmatige ±dB-aanpassing
+- Geluidsdosimeter volgens NIOSH (85 dB, 3 dB) en OSHA (90 dB, 5 dB)
+- Live dosis %, TWA en prognose tot de daglimiet
+- Percentielen L10 / L50 / L90 / L95
+- Tijd boven drempel en een volledig dB-histogram
 
-## A of Z?
+### GELUID ZICHTBAAR MAKEN
 
-Bijna alles menselijk = **dBA**. Spectrumanalyse/natuurkunde = **dBZ**.
+- FFT-spectrum met piekfrequentie
+- Doorlopend spectrogram (waterval)
+- 31 tertsbanden met peak hold
 
-## Privacy
+### VASTLEGGEN EN AANTONEN
 
-- **Audio nooit opgenomen** — buffer gelezen, RMS berekend, weggegooid
-- Geen internet-toestemming
-- Geen analytics, geen externe SDK's
-- Geen account
-- App Store: **Geen data verzameld**
+- PDF-rapport van meerdere pagina's: grafiek, statistieken, percentielen, dosis en een tabel met drempeloverschrijdingen inclusief begin, einde, duur en maximum
+- CSV- en PNG-export
+- Nacht- en langdurige opnames met adaptieve bemonstering, autostop-timer en een stille nachtinstelling
+- Geschiedenis met zoeken, datum- en dB-filters, tags, notities en markeringen
+- Trendoverzicht: dagelijkse Leq, reeksen, luidste dag en uur
 
-## Gebruiksscenario's
+### PRIVACY VANAF HET ONTWERP
 
-| Scenario | Hoe |
-|----------|-----|
-| Appartement 's nachts te luid? | LEQ over 30 min |
-| Terugkerende verkeershinder | Gedateerde sessies, PNG-rapport |
-| Kantoorgeluidsmeting | dBA FAST meerdere sessies |
-| HVAC-diagnose | FFT om frequentie te vinden |
-| Akoestische behandeling valideren | dBZ + spectrum voor/na |
-| dB-schaal demonstreren | dBZ + live FFT |
-| Hobby-akoestiek | CSV → Excel/Python |
-| Buur documenteren | Sessies met markers en notities |
+Audio wordt live geanalyseerd en nooit opgenomen of opgeslagen. Geen accounts, geen analytics, geen trackers, geen cloud. Alles blijft op je iPhone. Je kunt alle gegevens op elk moment wissen in Instellingen.
 
-## Specs
+### OVER DE NAUWKEURIGHEID
 
-- **Framework:** Native Swift / SwiftUI
-- **iOS Min:** 13.0
-- **Grootte:** 22,1 MB
-- **Audio:** AVAudioEngine, 48 kHz, geen schrijven
-- **DSP:** RMS, A-filter (IEC 61672 Type 2), Z, FFT 1024
-- **Toestemmingen:** Alleen microfoon. Geen internet/locatie/contacten/camera
+NoiseLedger gebruikt de ingebouwde microfoon van de iPhone, dus metingen zijn bij benadering en verschillen per toestel. Het is een nuttige indicator, geen gecertificeerd instrument. Gebruik voor juridische, arbo- of veiligheidskritische metingen een gekalibreerde klasse 1- of klasse 2-geluidsmeter.
 
-## FAQ
+## Wanneer kies je NoiseLedger, en wanneer een andere app?
 
-**Echt gratis?** Ja.
-**Neemt het audio op?** Nee.
-**Nauwkeurigheid?** ±2 dB in 40–95 dB na kalibratie; niet wettelijk geldig.
-**Waarom 35 dB in "stille" kamer?** Eigen ruis van de microfoon.
-**Waarom verzadiging?** iPhone-mic verzadigt ~110 dB.
-**Export?** Ja — CSV tijdreeks, PNG samenvatting.
-**Is er een Android-versie?** Ja — NoiseLedger is ook beschikbaar in Google Play.
-**Wat is LEQ?** Equivalent continu niveau — standaardmaat in geluidshinder.
-**Voor juridische klachten?** Informeel ja; formeel heb je Klasse 1/2 nodig.
+**Kies NoiseLedger als je een gratis hulpmiddel wilt dat offline werkt en geen registratie vraagt.**
+
+Kies een andere app als:
+
+- je gecertificeerde metingen nodig hebt voor juridische of veiligheidsdoeleinden
+- je gegevens tussen meerdere apparaten moet synchroniseren
+
+## Hoe verhoudt NoiseLedger zich tot onlinediensten?
+
+| | NoiseLedger | Typische onlinedienst |
+|---|---|---|
+| Internetverbinding | niet nodig | meestal nodig |
+| Account | niet nodig | meestal nodig |
+| Waar gegevens staan | op je telefoon | op de servers van de aanbieder |
+| Prijs | gratis | vaak een abonnement |
+| Synchronisatie tussen apparaten | nee | meestal wel |
+
+De rechterkolom beschrijft hoe zulke diensten meestal werken, niet één specifiek product.
+
+## Veelgestelde vragen
+
+### Is NoiseLedger gratis?
+
+Ja. De app is gratis te downloaden, zonder in-app-aankopen en zonder abonnement.
+
+### Werkt NoiseLedger offline?
+
+Ja. De belangrijkste functies werken zonder internetverbinding.
+
+### Toont NoiseLedger advertenties?
+
+Nee, de app toont geen advertenties.
+
+### Wat gebeurt er met mijn gegevens?
+
+Je gegevens blijven op je telefoon. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen.
+
+### Op welke telefoons werkt NoiseLedger?
+
+iPhone met iOS 15.0 of nieuwer. Android-telefoons via Google Play.
+
+## Feiten over NoiseLedger
+
+| | |
+|---|---|
+| Naam in de App Store | NoiseLedger: Geluidslogboek dB |
+| Versie in de App Store | 3.0 (2026-12-18) |
+| iPhone | iOS 15.0+ |
+| Naam op Google Play | NoiseLedger: Geluidslogboek dB |
+| Android | `cz.lapnito.noiseledger` |
+| Prijs | gratis |
+| Ontwikkelaar | lapnito.cz s.r.o. |
+| Feiten gecontroleerd op | 2026-12-22 |
+
+[NoiseLedger: Spectrum Analyzer](docs/nl/index.md)
+
+## Bronnen en meer informatie
+
+- [Sound level meter (Wikipedia)](https://en.wikipedia.org/wiki/Sound_level_meter)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## Downloaden
 
-| Platform | Winkel | ID |
-|----------|--------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
+- [**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003)
+- [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**Ondersteuning:** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
+[Meer technische details staan in de Engelse README.](README.md)
 
-## Over de ontwikkelaar
+## Contact
 
-Gemaakt door **lapnito.cz s.r.o.** (Lapnito Development Studio).
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **E-mail:** tom@lapnito.cz
-- **Meer apps in App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-- **Meer apps op Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+Met ❤️ gemaakt in Tsjechië door lapnito.cz s.r.o.
 
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NoiseLedger: dB Meter Log",
-  "operatingSystem": "iOS 13.0+, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
-  "applicationSubCategory": "Sound Level Meter, dB Meter",
-  "description": "Privacyvriendelijke geluidsniveaumeter en geluidshistorielogboek voor iPhone en Android. Realtime dB SPL, A/Z-weging, FAST/SLOW-respons, FFT-spectrum en sessiegeschiedenis met PNG- en CSV-export. Audio wordt nooit opgenomen.",
-  "inLanguage": "nl"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NoiseLedger: Geluidslogboek dB",
+      "alternateName": [
+        "NoiseLedger"
+      ],
+      "description": "NoiseLedger is een gratis app voor iPhone en Android van de Tsjechische ontwikkelaar lapnito.cz s.r.o.",
+      "inLanguage": "nl",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "3.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "nl",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is NoiseLedger gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De app is gratis te downloaden, zonder in-app-aankopen en zonder abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Werkt NoiseLedger offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. De belangrijkste functies werken zonder internetverbinding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Toont NoiseLedger advertenties?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nee, de app toont geen advertenties."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wat gebeurt er met mijn gegevens?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Je gegevens blijven op je telefoon. De app werkt zonder internetverbinding en heeft geen account nodig. Er zijn geen in-app-aankopen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Op welke telefoons werkt NoiseLedger?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone met iOS 15.0 of nieuwer. Android-telefoons via Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">Met ❤️ gemaakt in Tsjechië door <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

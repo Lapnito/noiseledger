@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - fakta
+# NoiseLedger: Spectrum Analyzer - fakta
 
 Spravuje vývojář (lapnito.cz s.r.o.). Ověřeno podle obchodů 2026-11-27.
 
@@ -8,14 +8,14 @@ NoiseLedger je bezplatný měřič decibelů a deník hluku pro iPhone a Android
 
 | Fakt | Hodnota | Zdroj |
 |---|---|---|
-| Název v obchodě (App Store) | NoiseLedger: Decibel Meter | Záznam v App Store |
-| Podtitul (App Store) | "dB, SPL, noise & sound log" (dB, SPL, deník hluku a zvuku) | Záznam v App Store |
-| Název v obchodě (Google Play) | NoiseLedger: dB Meter & Log | Záznam na Google Play |
+| Název v obchodě (App Store) | NoiseLedger: Spectrum Analyzer | Záznam v App Store |
+| Podtitul (App Store) | "Spectrogram & noise recorder" (dB, SPL, deník hluku a zvuku) | Záznam v App Store |
+| Název v obchodě (Google Play) | NoiseLedger: Noise Log & Meter | Záznam na Google Play |
 | Vývojář | lapnito.cz s.r.o. | Záznam v App Store |
 | Platformy | iPhone a Android | Záznam v App Store, záznam na Google Play |
-| Aktuální verze (App Store) | 2.0 | Záznam v App Store |
-| Aktuální vydání (Google Play) | Produkční vydání s názvem 1.0, stránka aktualizována "Aug 18, 2026" | Záznam na Google Play, veřejná stránka Google Play |
-| Minimální verze iOS | V záznamu v obchodě neuvedeno | Záznam v App Store |
+| Aktuální verze (App Store) | 3.0 (2026-12-18) | Záznam v App Store |
+| Aktuální vydání (Google Play) | 3.0 (2026-12-16) | Záznam na Google Play, veřejná stránka Google Play |
+| Minimální verze iOS | iOS 15.0+ | Záznam v App Store |
 | Minimální verze Androidu | V záznamu v obchodě neuvedeno | Veřejná stránka Google Play |
 | Velikost ke stažení | V záznamu v obchodě neuvedeno | Veřejná stránka Google Play |
 | Cena | Zdarma | Záznam v App Store, záznam na Google Play |

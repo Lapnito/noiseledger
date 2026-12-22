@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - الدليل
+# NoiseLedger: Spectrum Analyzer - الدليل
 
 يتولى المطوّر صيانة هذه الصفحة (lapnito.cz s.r.o.). جرى التحقق منها مقابل المتاجر في 2026-11-27.
 

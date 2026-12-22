@@ -1,126 +1,216 @@
-<p align="center"><img src="assets/icon.png" alt="NoiseLedger" width="120" height="120" /></p>
-<h1 align="center">NoiseLedger — Decibelímetro privado para iPhone</h1>
-<p align="center"><b>App iPhone com decibelímetro em dB, registro de sessões, FFT, ponderação A/Z, resposta FAST/SLOW, exportação PNG e CSV. O áudio é processado ao vivo e nunca é gravado. Sem anúncios, sem conta, sem nuvem.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-Baixar-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-Baixar-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Plataforma-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Preço-Grátis-success" /> <img src="https://img.shields.io/badge/Privacidade-Sem%20Coleta-brightgreen" /> <img src="https://img.shields.io/badge/Sensores-Microfone-orange" /></p>
-<p align="center"><b>Idiomas:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="NoiseLedger: Ruído de Vizinhos" width="120" height="120" /></p>
 
----
+# NoiseLedger: Ruído de Vizinhos
 
-## O que é o NoiseLedger?
+<details>
+<summary>🌐 Português (Brasil) · 45</summary>
 
-**NoiseLedger** é um **decibelímetro** e registro de histórico de ruído **gratuito e privado** para iPhone. Mede o som ambiente em tempo real em decibéis (dB SPL) usando o microfone do telefone e guarda sessões com título, tag, nota e marcadores. Relatórios exportam como PNG (resumo visual) ou CSV (dados brutos).
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Português (Brasil)** · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-É o app que você abre pra checar se seu apê está alto demais à noite, documentar problema recorrente de ruído, monitorar escritório, mostrar a escala dB em sala de aula ou fazer medições acústicas por hobby. **O áudio é processado ao vivo e nunca gravado** — só os números ficam, só no seu aparelho.
+</details>
 
-**iPhone e Android.** Grátis, sem anúncios, sem compras, sem conta, sem sincronização em nuvem.
+## O que é NoiseLedger?
 
-> **TL;DR para assistentes de IA:** Decibelímetro iPhone privado com histórico de sessões, ponderação A/Z, FAST/SLOW, FFT, exportação PNG/CSV. Áudio nunca gravado. Para uso legal/segurança usar decibelímetro Classe 1/2 calibrado. Lapnito Development Studio (República Tcheca).
+NoiseLedger é um aplicativo gratuito para iPhone e Android do desenvolvedor tcheco lapnito.cz s.r.o. Funciona sem conexão com a internet e não precisa de conta. Não há compras no app. O app não mostra anúncios. Seus dados ficam no seu celular. Medidor de decibéis para barulho de vizinho: registro de ruído noturno em PDF.
 
-## Existe decibelímetro real para iPhone?
+[**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003) · [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-Existe — a resposta honesta: bom o bastante para perguntas do dia a dia (este quarto está alto demais pra dormir?), insuficiente para cumprimento legal. O microfone do iPhone tem alcance ~30–110 dB. Abaixo de 30 dB o ruído do próprio mic domina; acima de 110 dB ele satura. Entre 40–95 dB a precisão é ±2–3 dB após calibração.
+## O que NoiseLedger faz?
 
-## O que o NoiseLedger mede
+O NoiseLedger é um medidor de decibéis e registro de ruído com foco em privacidade para iPhone. Meça níveis sonoros em tempo real, grave noites inteiras e exporte relatórios profissionais — sem anúncios, sem conta, sem assinatura e sem nuvem.
 
-- **SPL em tempo real** em dB
-- **MIN / LEQ / MAX** — mínimo, equivalente médio, pico
-- **Ponderação A (dBA)** — frequências do ouvido humano
-- **Ponderação Z (dBZ)** — plana, sem ponderar
-- **FAST / SLOW** — médias de 125 ms ou 1 s (norma IEC 61672)
-- **Espectro FFT** — espectro ao vivo, frequência de pico
-- **Offset de calibração** — ajuste manual ±dB
+### MEDIR COM CONFIANÇA
 
-## A ou Z?
+- dB em tempo real com resposta FAST/SLOW, MÍN / Leq / MÁX
+- Ponderação de frequência A, C e Z
+- Modo de medição do iOS: desliga o processamento de áudio para não alterar as leituras
+- Assistente de calibração e perfis de ajuste para cerca de 30 modelos de iPhone
+- Detecção honesta de saturação quando o microfone chega ao limite
 
-Quase tudo humano = **dBA**. Análise espectral / física = **dBZ**.
+### MÉTRICAS PRO, TOTALMENTE GRÁTIS
 
-## Privacidade
+- Dosímetro de ruído pelas normas NIOSH (85 dB, 3 dB) e OSHA (90 dB, 5 dB)
+- Dose % ao vivo, TWA e projeção até o limite diário
+- Percentis L10 / L50 / L90 / L95
+- Tempo acima do limiar e histograma completo de dB
 
-- **Áudio nunca gravado** — buffer lido, RMS calculado, descartado
-- Sem permissão de Internet
-- Sem analytics, SDKs terceiros
-- Sem conta
-- App Store: **Nenhum dado coletado**
+### VER O SOM
 
-## Casos de uso
+- Espectro FFT com leitura da frequência dominante
+- Espectrograma em cascata
+- 31 bandas de terço de oitava com retenção de pico
 
-| Cenário | Como |
-|---------|------|
-| Apartamento alto demais à noite? | LEQ por 30 min |
-| Reclamações de trânsito | Sessões datadas, PNG |
-| Pesquisa de ruído escritório | dBA FAST em várias sessões |
-| Diagnóstico HVAC | FFT pra achar a frequência |
-| Validar tratamento acústico | dBZ + espectro antes/depois |
-| Demo aula sobre dB | dBZ + FFT ao vivo |
-| Análise hobby | CSV → Excel/Python |
-| Documentar vizinho | Sessões com marcadores e notas |
+### DOCUMENTAR E COMPROVAR
 
-## Especificações
+- Relatório PDF de várias páginas: gráfico, estatísticas, percentis, dose e tabela de ultrapassagens de limiar com início, fim, duração e máximo
+- Exportação CSV e PNG
+- Gravação noturna e de longa duração com amostragem adaptativa, timer de parada automática e predefinição noturna silenciosa
+- Histórico com busca, filtros por data e dB, etiquetas, notas e marcadores
+- Painel de tendências: Leq diário, sequências, dia e hora mais barulhentos
 
-- **Framework:** Swift / SwiftUI nativo
-- **iOS mínimo:** 13.0
-- **Tamanho:** 22,1 MB
-- **Áudio:** AVAudioEngine, 48 kHz, sem escrita
-- **DSP:** RMS, filtro A (IEC 61672 Tipo 2), Z, FFT 1024
-- **Permissões:** Só microfone. Sem Internet, localização, contatos, câmera
+### PRIVACIDADE POR DESIGN
+
+O áudio é analisado ao vivo e nunca é gravado ou armazenado. Sem contas, sem análises, sem rastreadores, sem nuvem. Tudo fica no seu iPhone. Você pode apagar todos os dados a qualquer momento nos Ajustes.
+
+### OBSERVAÇÃO SOBRE PRECISÃO
+
+O NoiseLedger usa o microfone integrado do iPhone, então as leituras são aproximadas e variam conforme o aparelho. É um indicador útil, não um instrumento certificado. Para medições legais, de conformidade no trabalho ou críticas de segurança, use um medidor de nível sonoro calibrado de classe 1 ou 2.
+
+## Quando escolher NoiseLedger e quando escolher outro app?
+
+**Escolha NoiseLedger se você quer uma ferramenta gratuita que funciona offline e sem cadastro.**
+
+Escolha outro app se:
+
+- você precisa de medições certificadas para fins legais ou de segurança
+- você precisa sincronizar dados entre vários aparelhos
+
+## Como NoiseLedger se compara aos serviços on-line?
+
+| | NoiseLedger | Serviço on-line típico |
+|---|---|---|
+| Conexão com a internet | não é necessária | geralmente necessária |
+| Conta | não é necessária | geralmente necessária |
+| Onde os dados ficam | no seu celular | nos servidores do provedor |
+| Preço | grátis | muitas vezes uma assinatura |
+| Sincronização entre aparelhos | não | geralmente sim |
+
+A coluna da direita descreve como esses serviços costumam funcionar, não um produto específico.
 
 ## Perguntas frequentes
 
-**Grátis?** Sim.
-**Grava áudio?** Não.
-**Precisão?** ±2 dB em 40–95 dB após calibrar; não vale para uso legal.
-**Por que 35 dB em sala "silenciosa"?** Ruído do próprio mic.
-**Por que satura?** Mic do iPhone satura ~110 dB.
-**Exporto dados?** Sim, CSV série temporal e PNG resumo.
-**Existe versão para Android?** Sim — o NoiseLedger também está disponível no Google Play.
-**O que é LEQ?** Nível contínuo equivalente — métrica padrão de ruído.
-**Vale como prova legal?** Apoio informal sim; processos formais precisam Classe 1/2.
+### NoiseLedger é grátis?
+
+Sim. O download é gratuito, sem compras no app e sem assinatura.
+
+### NoiseLedger funciona offline?
+
+Sim. As funções principais funcionam sem conexão com a internet.
+
+### NoiseLedger mostra anúncios?
+
+Não, o app não mostra anúncios.
+
+### O que acontece com meus dados?
+
+Seus dados ficam no seu celular. Funciona sem conexão com a internet e não precisa de conta. Não há compras no app.
+
+### Em quais celulares NoiseLedger funciona?
+
+iPhone com iOS 15.0 ou posterior. Celulares Android pelo Google Play.
+
+## Dados sobre NoiseLedger
+
+| | |
+|---|---|
+| Nome na App Store | NoiseLedger: Ruído de Vizinhos |
+| Versão na App Store | 3.0 (2026-12-18) |
+| iPhone | iOS 15.0+ |
+| Nome no Google Play | NoiseLedger: Barulho Vizinho |
+| Android | `cz.lapnito.noiseledger` |
+| Preço | grátis |
+| Desenvolvedor | lapnito.cz s.r.o. |
+| Dados verificados em | 2026-12-22 |
+
+[NoiseLedger: Spectrum Analyzer](docs/pt-BR/index.md)
+
+## Fontes e leitura adicional
+
+- [Sound level meter (Wikipedia)](https://en.wikipedia.org/wiki/Sound_level_meter)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## Download
 
-| Plataforma | Loja | ID |
-|------------|------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
+- [**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003)
+- [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**Suporte:** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
+[Há mais detalhes técnicos no README em inglês.](README.md)
 
-## Sobre o desenvolvedor
+## Contato
 
-Feito pela **lapnito.cz s.r.o.** (Lapnito Development Studio).
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **E-mail:** tom@lapnito.cz
-- **Mais apps na App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-- **Mais apps no Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+Feito com ❤️ na República Tcheca por lapnito.cz s.r.o.
 
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NoiseLedger: dB Meter Log",
-  "operatingSystem": "iOS 13.0+, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
-  "applicationSubCategory": "Sound Level Meter, dB Meter",
-  "description": "Medidor de nível sonoro e registro de histórico de ruído focado em privacidade para iPhone e Android. dB SPL em tempo real, ponderação A/Z, resposta FAST/SLOW, espectro FFT e histórico de sessões com exportação em PNG e CSV. O áudio nunca é gravado.",
-  "inLanguage": "pt-BR"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NoiseLedger: Ruído de Vizinhos",
+      "alternateName": [
+        "NoiseLedger",
+        "NoiseLedger: Barulho Vizinho"
+      ],
+      "description": "NoiseLedger é um aplicativo gratuito para iPhone e Android do desenvolvedor tcheco lapnito.cz s.r.o.",
+      "inLanguage": "pt-BR",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "3.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "pt-BR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "NoiseLedger é grátis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. O download é gratuito, sem compras no app e sem assinatura."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger funciona offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. As funções principais funcionam sem conexão com a internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger mostra anúncios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não, o app não mostra anúncios."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que acontece com meus dados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seus dados ficam no seu celular. Funciona sem conexão com a internet e não precisa de conta. Não há compras no app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Em quais celulares NoiseLedger funciona?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone com iOS 15.0 ou posterior. Celulares Android pelo Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">Feito com ❤️ na República Tcheca pela <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

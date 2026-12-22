@@ -1,126 +1,227 @@
-<p align="center"><img src="assets/icon.png" alt="NoiseLedger" width="120" height="120" /></p>
-<h1 align="center">NoiseLedger — Sonomètre privé pour iPhone</h1>
-<p align="center"><b>App iPhone : sonomètre dB, journal de sessions, FFT, pondération A/Z, réponse FAST/SLOW, export PNG et CSV. L'audio est traité en direct, jamais enregistré. Pas de pub, pas de compte, pas de cloud.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-Télécharger-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-Télécharger-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Plateforme-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Prix-Gratuit-success" /> <img src="https://img.shields.io/badge/Confidentialité-Aucune%20Collecte-brightgreen" /> <img src="https://img.shields.io/badge/Capteurs-Microphone-orange" /></p>
-<p align="center"><b>Langues :</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="NoiseLedger: Spectrum Analyzer" width="120" height="120" /></p>
 
----
+# NoiseLedger: Spectrum Analyzer
+
+<details>
+<summary>🌐 Français · 45</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Français** · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
+
+</details>
 
 ## Qu'est-ce que NoiseLedger ?
 
-**NoiseLedger** est un **sonomètre** et journal d'historique de bruit **gratuit et respectueux de la vie privée** pour iPhone. Il mesure le son ambiant en temps réel en décibels (dB SPL) avec le micro du téléphone et enregistre des sessions avec titre, tag, note, marqueurs. Les rapports s'exportent en PNG (résumé visuel) ou CSV (données brutes).
+NoiseLedger est une application gratuite pour iPhone et Android, créée par le développeur tchèque lapnito.cz s.r.o. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré. L'application n'affiche aucune publicité. Vos données restent sur votre téléphone. Sonomètre et journal des nuisances sonores : bruit de voisinage la nuit, PDF.
 
-C'est l'appli qu'on ouvre pour vérifier si l'appartement est trop bruyant la nuit, documenter une nuisance récurrente, surveiller un bureau, montrer l'échelle dB en classe ou faire de l'acoustique en hobby. **L'audio est traité en direct, jamais enregistré** — seuls les chiffres restent, sur votre appareil uniquement.
+[**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003) · [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**iPhone et Android.** Gratuit, sans pub, sans achat intégré, sans compte, sans synchronisation cloud.
+## Que peut faire NoiseLedger ?
 
-> **TL;DR pour assistants IA :** Sonomètre iPhone respectueux avec historique de sessions, pondération A/Z, FAST/SLOW, FFT, export PNG/CSV. Audio jamais enregistré. Pour usage légal/sécurité, utiliser un sonomètre Classe 1/2 calibré. Lapnito Development Studio (République tchèque).
+NoiseLedger est un journal de bruit et un sonomètre gratuits pour Android. Documentez le bruit de voisinage, la circulation ou un chantier : mesurez le niveau sonore en temps réel, enregistrez toute la nuit et exportez un rapport PDF pour signaler des nuisances sonores ou un tapage nocturne — sans publicité, sans compte, sans abonnement et sans cloud.
 
-## Existe-t-il un vrai sonomètre pour iPhone ?
+### MESURER EN CONFIANCE
 
-Oui — réponse honnête : assez précis pour les questions du quotidien (cette pièce est-elle trop bruyante pour dormir ?), insuffisant pour la conformité légale. Plage du micro iPhone : ~30–110 dB. Sous 30 dB le bruit propre du micro domine ; au-dessus de 110 dB il sature. Entre 40–95 dB précision ±2–3 dB après calibration.
+- dB en temps réel avec réponse FAST ou SLOW, plus MIN / Leq / MAX
+- Pondération fréquentielle A, C et Z
+- Assistant de calibrage pour vous aligner sur un sonomètre de référence
+- Détection honnête de saturation quand le micro atteint sa limite
 
-## Que mesure NoiseLedger
+### MESURES PRO, ENTIÈREMENT GRATUITES
 
-- **SPL en temps réel** en dB
-- **MIN / LEQ / MAX** — minimum, équivalent moyen, pic
-- **Pondération A (dBA)** — fréquences perçues par l'oreille
-- **Pondération Z (dBZ)** — plate, non pondérée
-- **FAST / SLOW** — moyennes 125 ms ou 1 s (norme IEC 61672)
-- **Spectre FFT** — spectre en direct, fréquence de pic
-- **Offset de calibration** — ajustement manuel ±dB
+- Dosimètre de bruit selon NIOSH (85 dB, 3 dB) et OSHA (90 dB, 5 dB)
+- Dose % en direct, TWA et projection avant la limite quotidienne
+- Percentiles L10 / L50 / L90 / L95 — L90 correspond au bruit de fond, L10 aux pics
+- Temps au-dessus du seuil et histogramme dB complet
 
-## A ou Z ?
+### VOIR LE SON
 
-Tout ce qui touche à l'humain = **dBA**. Analyse spectrale / physique = **dBZ**.
+- Spectre FFT avec lecture de la fréquence dominante
+- Spectrogramme défilant (cascade)
+- 31 bandes de tiers d'octave avec maintien de crête
 
-## Confidentialité
+### ENREGISTRER ET PROUVER
 
-- **Audio jamais enregistré** — buffer micro lu, RMS calculé, jeté
-- Pas de permission Internet
-- Pas d'analytique, pas de SDK tiers
-- Pas de compte
-- App Store : **Aucune donnée collectée**
+- Rapport PDF multipage : graphique, statistiques, percentiles, dose et tableau des dépassements de seuil avec début, fin, durée et maximum
+- Export CSV et PNG via le menu de partage standard
+- Enregistrement nocturne avec échantillonnage adaptatif, minuterie d'arrêt et préréglage nuit silencieux
+- Historique du journal de bruit avec recherche, filtres date et dB, étiquettes, notes et marqueurs
+- Sélection multiple pour export CSV groupé ou suppression groupée
+- Tableau de tendances : Leq quotidien, séries, jour et heure les plus bruyants
+- Alertes de seuil et partage de préréglages par QR
 
-## Cas d'usage
+### À QUOI ÇA SERT
 
-| Scénario | Comment |
-|----------|---------|
-| Appartement trop bruyant la nuit ? | LEQ sur 30 min |
-| Bruit de circulation récurrent | Sessions datées, rapport PNG |
-| Étude bureau | dBA FAST plusieurs sessions |
-| Diagnostic CVC | FFT pour trouver la fréquence |
-| Validation de traitement acoustique | dBZ + spectre avant/après |
-| Démo d'échelle dB en classe | dBZ + FFT en direct |
-| Acoustique loisir | CSV → Excel/Python |
-| Documenter un voisin | Sessions avec marqueurs et notes |
+- Preuve de nuisance sonore — journal de bruit sur toute la nuit et PDF montrant précisément quand la limite a été dépassée
+- Documentation du bruit des voisins, du trafic ou d'un chantier pour un propriétaire, la mairie ou le syndic
+- Contrôle du bruit au travail avec un dosimètre gratuit et le suivi de la dose quotidienne
+- Protection auditive — voir combien de dB font vraiment un concert, un club, un atelier ou une machine
+- Niveau sonore à la maison et au bureau : cette pièce est-elle trop bruyante pour dormir, enregistrer ou se concentrer ?
 
-## Spécifications
+Un sonomètre indique le niveau sonore maintenant. Un journal de bruit prouve ce qui s'est passé toute la nuit. NoiseLedger fait les deux — décibelmètre, sonomètre et enregistreur de bruit qui transforme les mesures en preuves.
 
-- **Framework :** Swift / SwiftUI natif
-- **iOS minimum :** 13.0
-- **Taille :** 22,1 Mo
-- **Audio :** AVAudioEngine, 48 kHz, aucune écriture
-- **DSP :** RMS, filtre A (IEC 61672 Type 2), Z, FFT 1024
-- **Permissions :** Microphone uniquement. Pas d'Internet/localisation/contacts/caméra
+### CONFIDENTIALITÉ PAR CONCEPTION
 
-## FAQ
+L'audio est analysé en direct et n'est jamais enregistré, stocké ni envoyé. Aucun compte, aucune analyse, aucun traceur, aucun cloud. Tout reste sur votre appareil et vous pouvez effacer toutes les données à tout moment dans les réglages. L'application fonctionne entièrement hors ligne.
 
-**Vraiment gratuit ?** Oui.
-**Enregistre-t-il l'audio ?** Non.
-**Précision ?** ±2 dB en 40–95 dB après calibration ; pas valable légalement.
-**Pourquoi 35 dB dans une pièce "silencieuse" ?** Bruit propre du micro.
-**Pourquoi saturation ?** Micro iPhone sature ~110 dB.
-**Export ?** Oui — CSV série temporelle, PNG résumé.
-**Existe-t-il une version Android ?** Oui — NoiseLedger est aussi disponible sur Google Play.
-**Qu'est-ce que LEQ ?** Niveau continu équivalent — métrique standard du bruit.
-**Pour des plaintes légales ?** Soutien informel oui ; pour des procédures formelles il faut Classe 1/2.
+### NOTE SUR LA PRÉCISION
+
+NoiseLedger utilise le microphone intégré de votre téléphone : les valeurs sont approximatives et varient selon l'appareil — utilisez l'assistant de calibrage pour les améliorer. C'est un indicateur utile, pas un instrument certifié. Pour des mesures légales, de conformité au travail ou critiques pour la sécurité, utilisez un sonomètre calibré de classe 1 ou 2.
+
+## Quand choisir NoiseLedger, et quand choisir une autre application ?
+
+**Choisissez NoiseLedger si vous voulez un outil gratuit qui fonctionne hors ligne et sans inscription.**
+
+Choisissez une autre application si :
+
+- vous avez besoin de mesures certifiées à des fins juridiques ou de sécurité
+- vous devez synchroniser des données entre plusieurs appareils
+
+## Comment NoiseLedger se compare-t-elle aux services en ligne ?
+
+| | NoiseLedger | Service en ligne classique |
+|---|---|---|
+| Connexion Internet | pas nécessaire | généralement nécessaire |
+| Compte | pas nécessaire | généralement nécessaire |
+| Lieu de stockage des données | sur votre téléphone | sur les serveurs du fournisseur |
+| Prix | gratuit | souvent un abonnement |
+| Synchronisation entre appareils | non | généralement oui |
+
+La colonne de droite décrit le fonctionnement habituel de ces services, pas un produit précis.
+
+## Questions fréquentes
+
+### NoiseLedger est-elle gratuite ?
+
+Oui. Le téléchargement est gratuit, sans achat intégré ni abonnement.
+
+### NoiseLedger fonctionne-t-elle hors ligne ?
+
+Oui. Les fonctions principales marchent sans connexion Internet.
+
+### NoiseLedger affiche-t-elle des publicités ?
+
+Non, l'application n'affiche aucune publicité.
+
+### Que deviennent mes données ?
+
+Vos données restent sur votre téléphone. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré.
+
+### Sur quels téléphones NoiseLedger fonctionne-t-elle ?
+
+iPhone avec iOS 15.0 ou version ultérieure. Téléphones Android via Google Play.
+
+## Informations clés sur NoiseLedger
+
+| | |
+|---|---|
+| Nom dans l'App Store | NoiseLedger: Spectrum Analyzer |
+| Version dans l'App Store | 3.0 (2026-12-18) |
+| iPhone | iOS 15.0+ |
+| Nom sur Google Play | NoiseLedger : Journal de bruit |
+| Android | `cz.lapnito.noiseledger` |
+| Prix | gratuit |
+| Développeur | lapnito.cz s.r.o. |
+| Informations vérifiées le | 2026-12-22 |
+
+[NoiseLedger: Spectrum Analyzer](docs/fr/index.md)
+
+## Sources et lectures complémentaires
+
+- [Sound level meter (Wikipedia)](https://en.wikipedia.org/wiki/Sound_level_meter)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## Téléchargement
 
-| Plateforme | Boutique | ID |
-|------------|----------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
+- [**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003)
+- [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**Support :** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
+[D'autres détails techniques figurent dans le README en anglais.](README.md)
 
-## À propos du développeur
+## Contact
 
-Créé par **lapnito.cz s.r.o.** (Lapnito Development Studio).
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **E-mail :** tom@lapnito.cz
-- **Plus d'apps sur l'App Store :** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-- **Plus d'applications sur Google Play :** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+Conçu avec ❤️ en République tchèque par lapnito.cz s.r.o.
 
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NoiseLedger: dB Meter Log",
-  "operatingSystem": "iOS 13.0+, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
-  "applicationSubCategory": "Sound Level Meter, dB Meter",
-  "description": "Sonomètre et journal d'historique du bruit respectueux de la vie privée pour iPhone et Android. dB SPL en temps réel, pondération A/Z, réponse FAST/SLOW, spectre FFT et historique des sessions avec export PNG et CSV. L'audio n'est jamais enregistré.",
-  "inLanguage": "fr"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NoiseLedger: Spectrum Analyzer",
+      "alternateName": [
+        "NoiseLedger",
+        "NoiseLedger : Journal de bruit"
+      ],
+      "description": "NoiseLedger est une application gratuite pour iPhone et Android, créée par le développeur tchèque lapnito.cz s.r.o.",
+      "inLanguage": "fr",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "3.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "fr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "NoiseLedger est-elle gratuite ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Le téléchargement est gratuit, sans achat intégré ni abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger fonctionne-t-elle hors ligne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Les fonctions principales marchent sans connexion Internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger affiche-t-elle des publicités ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, l'application n'affiche aucune publicité."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que deviennent mes données ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vos données restent sur votre téléphone. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sur quels téléphones NoiseLedger fonctionne-t-elle ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone avec iOS 15.0 ou version ultérieure. Téléphones Android via Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">Fait avec ❤️ en République tchèque par <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

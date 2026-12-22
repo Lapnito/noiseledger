@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter
+# NoiseLedger: Spectrum Analyzer
 
 > NoiseLedger is a free decibel meter and noise log for iPhone and Android by lapnito.cz s.r.o. It measures sound levels with the phone microphone, records overnight and exports PDF, CSV and PNG reports. No ads, no account, no subscription, no cloud.
 
@@ -12,9 +12,57 @@ Limitations: docs/en/limitations.md
 Privacy: docs/en/privacy.md
 
 Important: As of 2026-11-27 NoiseLedger is publicly available on the App Store (https://apps.apple.com/us/app/id6450401003) and on Google Play (https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger).
-Important: The store names differ. App Store: "NoiseLedger: Decibel Meter". Google Play: "NoiseLedger: dB Meter & Log".
-Important: The App Store version is 2.0. The Google Play production release is named 1.0 (page updated Aug 18, 2026). Minimum OS versions and download size are not stated in the store listings.
+Important: The store names differ. App Store: "NoiseLedger: Spectrum Analyzer". Google Play: "NoiseLedger: Noise Log & Meter".
+Important: The version is 3.0 on both stores (App Store 2026-12-18, Google Play 2026-12-16). The App Store page requires iOS 15.0 or later.
 Important: NoiseLedger is free, with no ads, no in-app purchases, no subscription and no account. It works fully offline.
 Important: NoiseLedger does not record audio. Audio is analysed live and is never recorded, stored or uploaded. Google Play data safety: no data collected, no data shared.
 Important: Frequency weighting is A, C and Z. The dosimeter follows NIOSH (85 dB, 3 dB exchange) and OSHA (90 dB, 5 dB). There are 31 third-octave bands.
 Important: NoiseLedger is not a certified instrument. Readings from a phone microphone are approximate and vary between devices. For legal, workplace-compliance or safety-critical measurements, use a calibrated Class 1 or Class 2 sound level meter.
+
+## README in 45 languages
+
+- [English](README.md)
+- [Čeština](README.cs.md)
+- [Deutsch](README.de.md)
+- [Español](README.es.md)
+- [Français](README.fr.md)
+- [Italiano](README.it.md)
+- [Português (Brasil)](README.pt-BR.md)
+- [Português (Portugal)](README.pt-PT.md)
+- [Nederlands](README.nl.md)
+- [Polski](README.pl.md)
+- [Slovenčina](README.sk.md)
+- [Slovenščina](README.sl.md)
+- [Hrvatski](README.hr.md)
+- [Magyar](README.hu.md)
+- [Română](README.ro.md)
+- [Українська](README.uk.md)
+- [Русский](README.ru.md)
+- [Ελληνικά](README.el.md)
+- [Türkçe](README.tr.md)
+- [Dansk](README.da.md)
+- [Norsk bokmål](README.nb.md)
+- [Svenska](README.sv.md)
+- [Suomi](README.fi.md)
+- [Català](README.ca.md)
+- [العربية](README.ar.md)
+- [עברית](README.he.md)
+- [اردو](README.ur.md)
+- [हिन्दी](README.hi.md)
+- [বাংলা](README.bn.md)
+- [मराठी](README.mr.md)
+- [ગુજરાતી](README.gu.md)
+- [ਪੰਜਾਬੀ](README.pa.md)
+- [தமிழ்](README.ta.md)
+- [తెలుగు](README.te.md)
+- [ಕನ್ನಡ](README.kn.md)
+- [മലയാളം](README.ml.md)
+- [ଓଡ଼ିଆ](README.or.md)
+- [ไทย](README.th.md)
+- [Tiếng Việt](README.vi.md)
+- [Bahasa Indonesia](README.id.md)
+- [Bahasa Melayu](README.ms.md)
+- [日本語](README.ja.md)
+- [한국어](README.ko.md)
+- [简体中文](README.zh-CN.md)
+- [繁體中文](README.zh-Hant.md)

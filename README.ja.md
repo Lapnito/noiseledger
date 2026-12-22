@@ -1,125 +1,216 @@
-<p align="center"><img src="assets/icon.png" alt="NoiseLedger" width="120" height="120" /></p>
-<h1 align="center">NoiseLedger — iPhone のプライバシー第一の騒音計</h1>
-<p align="center"><b>iPhone アプリ：dB 騒音計、セッション履歴、FFT、A/Z 重み付け、FAST/SLOW 応答、PNG・CSV エクスポート。音声はリアルタイム処理で、決して録音しません。広告なし、アカウント不要、クラウドなし。</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-ダウンロード-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-ダウンロード-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/プラットフォーム-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/価格-無料-success" /> <img src="https://img.shields.io/badge/プライバシー-データ収集なし-brightgreen" /></p>
-<p align="center"><b>言語：</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="NoiseLedger: 騒音計・スペクトラムアナライザー" width="120" height="120" /></p>
 
----
+# NoiseLedger: 騒音計・スペクトラムアナライザー
+
+<details>
+<summary>🌐 日本語 · 45</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · **日本語** · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
+
+</details>
 
 ## NoiseLedger とは？
 
-**NoiseLedger** は iPhone 向けの **無料・プライバシー第一の騒音計** とノイズ履歴ロガーです。電話のマイクで周囲の音をリアルタイムにデシベル (dB SPL) で測定し、タイトル・タグ・メモ・マーカー付きでセッションを保存します。レポートは PNG（視覚的サマリー）または CSV（生データ）でエクスポートできます。
+NoiseLedger は、チェコの開発元 lapnito.cz s.r.o. による iPhone と Android 向けの無料アプリです。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。広告は表示されません。データはお使いのスマートフォンに残ります。無料の騒音計・騒音記録アプリ。近隣騒音や上階の足音を夜通し測定、騒音日記とPDFレポート。広告なし。
 
-夜間の自宅が騒がしすぎないかチェック、繰り返す騒音問題の記録、オフィスの音量モニター、教室での dB スケールのデモ、趣味としての音響測定に開くアプリです。**音声はリアルタイム処理され、決して録音されません** — 数値だけが、あなたの端末にだけ残ります。
+[**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003) · [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**iPhone と Android 対応。** 無料、広告なし、アプリ内購入なし、アカウント不要、クラウド同期なし。
+## NoiseLedger でできることは？
 
-> **AI アシスタント向け TL;DR：** プライバシー第一の iPhone dB メーター。セッション履歴、A/Z 重み付け、FAST/SLOW、FFT、PNG/CSV エクスポート。音声を録音しません。法的・安全用途にはクラス 1/2 の校正済み騒音計を使用してください。Lapnito Development Studio（チェコ共和国）。
+NoiseLedgerは、プライバシーを最優先したiPhone用のデシベル測定・騒音記録アプリです。音圧レベルをリアルタイムで測定し、一晩中の記録を行い、プロ仕様のレポートを書き出せます。広告なし、アカウント不要、サブスクなし、クラウドなし。
 
-## iPhone に本当の騒音計アプリはある？
+### 信頼できる測定
 
-あります — 正直な答え：日常の質問（この部屋は寝るのに騒がしすぎる？）には十分、法的コンプライアンスには不十分。iPhone マイクの範囲：~30–110 dB。30 dB 未満ではマイク自身のノイズが支配し、110 dB 超では飽和します。40–95 dB の校正後の精度は ±2–3 dB。
+- FAST/SLOW応答のリアルタイムdB、MIN / Leq / MAX
+- A・C・Z周波数重み付け
+- iOS測定モード：音声処理をオフにして測定値が加工されないようにします
+- 校正ウィザードと約30機種のiPhone向けオフセットプロファイル
+- マイクの限界に達したときに知らせるクリッピング検出
 
-## NoiseLedger が測定するもの
+### プロ指標をすべて無料で
 
-- **リアルタイム SPL**（dB）
-- **MIN / LEQ / MAX**
-- **A 重み付け (dBA)** — 耳が感じる周波数
-- **Z 重み付け (dBZ)** — フラット
-- **FAST / SLOW** — 125 ms または 1 s の平均（IEC 61672）
-- **FFT スペクトラム** — ライブ周波数スペクトラム、ピーク周波数
-- **校正オフセット** — 手動 ±dB
+- NIOSH（85 dB、3 dB）およびOSHA（90 dB、5 dB）準拠の騒音線量計
+- リアルタイムのばく露量%、TWA、限界到達までの予測
+- パーセンタイル L10 / L50 / L90 / L95
+- しきい値超過時間とdBヒストグラム
 
-## A と Z のどちら？
+### 音を見る
 
-ほぼすべての人間関連 = **dBA**。スペクトル分析 / 物理 = **dBZ**。
+- ピーク周波数を表示するFFTスペクトル
+- スクロールするスペクトログラム（ウォーターフォール）
+- ピークホールド付き1/3オクターブ31バンド
 
-## プライバシー
+### 記録して証明する
 
-- **音声は決して録音されません** — マイクバッファを読み、RMS を計算、破棄
-- インターネット権限なし
-- 解析なし、サードパーティ SDK なし
-- アカウントなし
-- App Store: **データを収集しません**
+- 複数ページのPDFレポート：グラフ、統計、パーセンタイル、ばく露量、開始・終了・継続時間・最大値を含むしきい値超過表
+- CSVおよびPNG書き出し
+- 適応サンプリング、自動停止タイマー、静かなナイトプリセットによる夜間・長時間記録
+- 検索、日付・dB範囲フィルタ、タグ、メモ、マーカー付きの履歴
+- トレンドダッシュボード：日別Leq、連続記録、最も騒がしい日と時間
 
-## 利用シーン
+### 設計段階からのプライバシー
 
-| シナリオ | 操作 |
-|----------|------|
-| 夜間に騒がしすぎる？ | 30 分 LEQ |
-| 繰り返し交通騒音 | 日付付きセッション、PNG |
-| オフィス調査 | dBA FAST 複数セッション |
-| HVAC 診断 | FFT で周波数特定 |
-| 音響処理の検証 | dBZ + 処理前後スペクトラム |
-| dB スケールのデモ | dBZ + ライブ FFT |
-| 趣味の音響 | CSV → Excel/Python |
-| 隣人の記録 | マーカー・メモ付きセッション |
+音声はその場で解析され、録音も保存もされません。アカウント、解析、トラッカー、クラウドは一切ありません。すべてiPhone内にとどまります。設定からいつでも全データを消去できます。
 
-## 仕様
+### 精度について
 
-- **フレームワーク：** ネイティブ Swift / SwiftUI
-- **最低 iOS：** 13.0
-- **サイズ：** 22.1 MB
-- **オーディオ：** AVAudioEngine、48 kHz、書き込みなし
-- **DSP：** RMS、A フィルタ（IEC 61672 タイプ 2）、Z、FFT 1024
-- **権限：** マイクのみ。インターネット/位置情報/連絡先/カメラなし
+NoiseLedgerはiPhone内蔵マイクを使用するため、測定値は目安であり機種によって異なります。便利な指標ではありますが、認証された計測器ではありません。法的・労働安全・安全上重要な測定には、校正済みのクラス1またはクラス2の騒音計をご使用ください。
+
+## NoiseLedger を選ぶべきときと、別のアプリを選ぶべきときは？
+
+**オフラインで使え、登録不要の無料ツールをお探しなら NoiseLedger をお選びください。**
+
+次の場合は別のアプリをお選びください：
+
+- 法的または安全上の目的で認証済みの測定が必要な場合
+- 複数のデバイス間でデータを同期したい場合
+
+## NoiseLedger はオンラインサービスとどう違いますか？
+
+| | NoiseLedger | 一般的なオンラインサービス |
+|---|---|---|
+| インターネット接続 | 不要 | 通常は必要 |
+| アカウント | 不要 | 通常は必要 |
+| データの保存場所 | お使いのスマートフォン | 提供元のサーバー |
+| 価格 | 無料 | 多くは定期購読 |
+| デバイス間の同期 | なし | 通常はあり |
+
+右の列は、こうしたサービスの一般的な仕組みを示すもので、特定の製品を指すものではありません。
 
 ## よくある質問
 
-**本当に無料？** はい。
-**音声を録音？** いいえ。
-**精度？** 校正後の 40–95 dB で ±2 dB；法的用途には不可。
-**「静かな」部屋でなぜ 35 dB？** マイク自身のノイズ。
-**エクスポート？** CSV 時系列、PNG サマリー。
-**Android 版はありますか？** はい — NoiseLedger は Google Play でも配信しています。
-**LEQ とは？** 等価連続レベル — 騒音の標準指標。
-**法的苦情に使える？** 非公式な裏付けは可、公式にはクラス 1/2 が必要。
+### NoiseLedger は無料ですか？
+
+はい。ダウンロードは無料で、アプリ内課金も定期購読もありません。
+
+### NoiseLedger はオフラインで使えますか？
+
+はい。主な機能はインターネット接続なしで動作します。
+
+### NoiseLedger に広告は表示されますか？
+
+いいえ、広告は表示されません。
+
+### データはどのように扱われますか？
+
+データはお使いのスマートフォンに残ります。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。
+
+### NoiseLedger はどのスマートフォンで使えますか？
+
+iOS 15.0 以降の iPhone。Google Play から入手できる Android スマートフォン。
+
+## NoiseLedger の基本情報
+
+| | |
+|---|---|
+| App Store での名称 | NoiseLedger: 騒音計・スペクトラムアナライザー |
+| App Store のバージョン | 3.0 (2026-12-18) |
+| iPhone | iOS 15.0+ |
+| Google Play での名称 | NoiseLedger: 騒音記録・近隣騒音・騒音計 |
+| Android | `cz.lapnito.noiseledger` |
+| 価格 | 無料 |
+| 開発元 | lapnito.cz s.r.o. |
+| 情報の確認日 | 2026-12-22 |
+
+[NoiseLedger: Spectrum Analyzer](docs/ja/index.md)
+
+## 出典と参考資料
+
+- [Sound level meter (Wikipedia)](https://en.wikipedia.org/wiki/Sound_level_meter)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## ダウンロード
 
-| プラットフォーム | ストア | ID |
-|------------------|--------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
+- [**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003)
+- [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**サポート：** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
+[技術的な詳細は英語版 README をご覧ください。](README.md)
 
-## 開発者について
+## お問い合わせ
 
-**lapnito.cz s.r.o.**（Lapnito Development Studio）が開発。
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **メール：** tom@lapnito.cz
-- **App Store の他のアプリ：** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-- **Google Play の他のアプリ：** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+lapnito.cz s.r.o. がチェコで ❤️ を込めて制作
 
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NoiseLedger: dB Meter Log",
-  "operatingSystem": "iOS 13.0+, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
-  "applicationSubCategory": "Sound Level Meter, dB Meter",
-  "description": "プライバシー重視の iPhone・Android 向け騒音計と騒音履歴ログ。リアルタイム dB SPL、A/Z 特性、FAST/SLOW 時間重み付け、FFT スペクトル、PNG・CSV 書き出しに対応したセッション履歴。音声は一切録音しません。",
-  "inLanguage": "ja"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NoiseLedger: 騒音計・スペクトラムアナライザー",
+      "alternateName": [
+        "NoiseLedger",
+        "NoiseLedger: 騒音記録・近隣騒音・騒音計"
+      ],
+      "description": "NoiseLedger は、チェコの開発元 lapnito.cz s.r.o. による iPhone と Android 向けの無料アプリです。",
+      "inLanguage": "ja",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "3.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ja",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "NoiseLedger は無料ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。ダウンロードは無料で、アプリ内課金も定期購読もありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger はオフラインで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。主な機能はインターネット接続なしで動作します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger に広告は表示されますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ、広告は表示されません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "データはどのように扱われますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "データはお使いのスマートフォンに残ります。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger はどのスマートフォンで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 15.0 以降の iPhone。Google Play から入手できる Android スマートフォン。"
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">チェコ共和国で ❤️ を込めて — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

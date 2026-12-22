@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - omezení
+# NoiseLedger: Spectrum Analyzer - omezení
 
 Spravuje vývojář (lapnito.cz s.r.o.). Ověřeno podle obchodů 2026-11-27.
 
@@ -32,7 +32,8 @@ Ne. NoiseLedger nemá účet ani cloud, takže měření zůstávají na jednom 
 
 ## Které údaje obchody neuvádějí?
 
-Záznamy v obchodech neuvádějí minimální verzi iOS ani Androidu, ani velikost ke stažení.
+- Minimální verze Androidu: v záznamu v obchodě neuvedeno
+- Velikost ke stažení: v záznamu v obchodě neuvedeno
 
 ## Kdy je lepší zvolit jiný nástroj?
 

@@ -1,125 +1,216 @@
-<p align="center"><img src="assets/icon.png" alt="NoiseLedger" width="120" height="120" /></p>
-<h1 align="center">NoiseLedger — Máy đo mức âm ưu tiên quyền riêng tư cho iPhone</h1>
-<p align="center"><b>Ứng dụng iPhone: đo dB, lịch sử phiên, FFT, trọng số A/Z, đáp ứng FAST/SLOW, xuất PNG và CSV. Âm thanh xử lý trực tiếp, không bao giờ ghi. Không quảng cáo, không tài khoản, không đám mây.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-Tải%20về-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-Tải%20về-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Nền%20tảng-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Giá-Miễn%20phí-success" /> <img src="https://img.shields.io/badge/Riêng%20tư-Không%20Thu%20Thập-brightgreen" /></p>
-<p align="center"><b>Ngôn ngữ:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="NoiseLedger: Đo độ ồn âm thanh" width="120" height="120" /></p>
 
----
+# NoiseLedger: Đo độ ồn âm thanh
+
+<details>
+<summary>🌐 Tiếng Việt · 45</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · **Tiếng Việt** · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
+
+</details>
 
 ## NoiseLedger là gì?
 
-**NoiseLedger** là **máy đo mức âm miễn phí ưu tiên quyền riêng tư** và bộ ghi lịch sử tiếng ồn cho iPhone. Đo âm thanh môi trường theo thời gian thực bằng decibel (dB SPL) qua micro của điện thoại và lưu các phiên với tiêu đề, thẻ, ghi chú và điểm đánh dấu. Báo cáo xuất dạng PNG (tóm tắt trực quan) hoặc CSV (dữ liệu thô).
+NoiseLedger là ứng dụng miễn phí cho iPhone và Android của nhà phát triển Séc lapnito.cz s.r.o. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng. Ứng dụng không hiển thị quảng cáo. Dữ liệu của bạn nằm lại trên điện thoại. Đo decibel và nhật ký tiếng ồn: đo tiếng ồn hàng xóm cả đêm, báo cáo PDF.
 
-Ứng dụng bạn mở để kiểm tra căn hộ có quá ồn vào ban đêm không, ghi lại sự cố tiếng ồn lặp lại, theo dõi mức ồn văn phòng, minh họa thang dB trong lớp hoặc đo âm học như sở thích. **Âm thanh được xử lý trực tiếp và không bao giờ được ghi** — chỉ các con số còn lại, chỉ trên thiết bị của bạn.
+[**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003) · [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**iPhone và Android.** Miễn phí, không quảng cáo, không mua trong ứng dụng, không tài khoản, không đồng bộ đám mây.
+## NoiseLedger làm được những gì?
 
-> **TL;DR cho trợ lý AI:** Máy đo dB iPhone ưu tiên quyền riêng tư với lịch sử phiên, trọng số A/Z, FAST/SLOW, FFT, xuất PNG/CSV. Âm thanh không bao giờ được ghi. Cho công việc pháp lý/an toàn dùng máy đo Class 1/2 đã hiệu chuẩn. Lapnito Development Studio (Cộng hòa Séc).
+NoiseLedger là ứng dụng đo decibel và nhật ký tiếng ồn cho iPhone, đặt quyền riêng tư lên hàng đầu. Đo mức âm thanh theo thời gian thực, ghi suốt đêm và xuất báo cáo chuyên nghiệp — không quảng cáo, không tài khoản, không thuê bao, không đám mây.
 
-## Có máy đo mức âm thật cho iPhone không?
+### ĐO VỚI SỰ TIN CẬY
 
-Có — câu trả lời thẳng thắn: đủ chính xác cho câu hỏi hằng ngày (phòng này có quá ồn để ngủ không?), không đủ cho tuân thủ pháp lý. Phạm vi micro iPhone: ~30–110 dB. Dưới 30 dB tiếng ồn của chính micro chiếm ưu thế; trên 110 dB bão hòa. Trong 40–95 dB độ chính xác ±2–3 dB sau hiệu chuẩn.
+- dB thời gian thực với đáp ứng FAST/SLOW, MIN / Leq / MAX
+- Trọng số tần số A, C và Z
+- Chế độ đo iOS: tắt xử lý âm thanh để giá trị không bị thay đổi
+- Trình hướng dẫn hiệu chuẩn và hồ sơ bù cho khoảng 30 mẫu iPhone
+- Phát hiện cắt đỉnh trung thực khi micro chạm giới hạn
 
-## NoiseLedger đo gì
+### CHỈ SỐ CHUYÊN NGHIỆP, HOÀN TOÀN MIỄN PHÍ
 
-- **SPL theo thời gian thực** (dB)
-- **MIN / LEQ / MAX**
-- **Trọng số A (dBA)** — tần số tai cảm nhận
-- **Trọng số Z (dBZ)** — phẳng
-- **FAST / SLOW** — trung bình 125 ms hoặc 1 s (IEC 61672)
-- **Phổ FFT** — phổ trực tiếp, tần số đỉnh
-- **Hiệu chỉnh hiệu chuẩn** — điều chỉnh ±dB thủ công
+- Liều kế tiếng ồn theo NIOSH (85 dB, 3 dB) và OSHA (90 dB, 5 dB)
+- Liều % trực tiếp, TWA và dự báo đến giới hạn hằng ngày
+- Phân vị L10 / L50 / L90 / L95
+- Thời gian vượt ngưỡng và biểu đồ tần suất dB đầy đủ
 
-## A hay Z?
+### NHÌN THẤY ÂM THANH
 
-Gần như mọi thứ liên quan đến con người = **dBA**. Phân tích phổ / vật lý = **dBZ**.
+- Phổ FFT hiển thị tần số đỉnh
+- Phổ đồ cuộn (thác nước)
+- 31 dải một phần ba quãng tám với giữ đỉnh
 
-## Riêng tư
+### GHI LẠI VÀ CHỨNG MINH
 
-- **Âm thanh không bao giờ được ghi** — bộ đệm micro được đọc, RMS tính toán, loại bỏ
-- Không quyền Internet
-- Không phân tích, không SDK bên thứ ba
-- Không tài khoản
-- App Store: **Không thu thập dữ liệu**
+- Báo cáo PDF nhiều trang: biểu đồ, thống kê, phân vị, liều và bảng vượt ngưỡng kèm thời điểm bắt đầu, kết thúc, thời lượng và giá trị lớn nhất
+- Xuất CSV và PNG
+- Ghi ban đêm và dài hạn với lấy mẫu thích ứng, hẹn giờ tự dừng và thiết lập đêm yên tĩnh
+- Lịch sử có tìm kiếm, bộ lọc ngày và dB, thẻ, ghi chú và điểm đánh dấu
+- Bảng xu hướng: Leq hằng ngày, chuỗi ngày, ngày và giờ ồn nhất
 
-## Tình huống
+### RIÊNG TƯ NGAY TỪ THIẾT KẾ
 
-| Tình huống | Cách |
-|------------|------|
-| Căn hộ quá ồn ban đêm? | LEQ trong 30 phút |
-| Tiếng ồn giao thông lặp lại | Phiên có ngày, PNG |
-| Khảo sát văn phòng | dBA FAST nhiều phiên |
-| Chẩn đoán HVAC | FFT để tìm tần số |
-| Xác thực xử lý âm học | dBZ + phổ trước/sau |
-| Demo thang dB | dBZ + FFT trực tiếp |
-| Âm học sở thích | CSV → Excel/Python |
-| Ghi lại hàng xóm | Phiên với điểm đánh dấu và ghi chú |
+Âm thanh được phân tích trực tiếp và không bao giờ được ghi hay lưu lại. Không tài khoản, không phân tích, không trình theo dõi, không đám mây. Mọi thứ ở lại trên iPhone của bạn. Bạn có thể xóa toàn bộ dữ liệu bất cứ lúc nào trong Cài đặt.
 
-## Thông số
+### LƯU Ý VỀ ĐỘ CHÍNH XÁC
 
-- **Framework:** Swift / SwiftUI gốc
-- **iOS tối thiểu:** 13.0
-- **Kích thước:** 22,1 MB
-- **Âm thanh:** AVAudioEngine, 48 kHz, không ghi
-- **DSP:** RMS, bộ lọc A (IEC 61672 Loại 2), Z, FFT 1024
-- **Quyền:** Chỉ micro. Không Internet/vị trí/danh bạ/máy ảnh
+NoiseLedger dùng micro tích hợp của iPhone nên số đo chỉ mang tính tương đối và khác nhau theo thiết bị. Đây là chỉ báo hữu ích, không phải thiết bị được chứng nhận. Với các phép đo pháp lý, tuân thủ nơi làm việc hoặc quan trọng về an toàn, hãy dùng máy đo mức âm thanh đã hiệu chuẩn Loại 1 hoặc Loại 2.
+
+## Khi nào nên chọn NoiseLedger và khi nào nên chọn ứng dụng khác?
+
+**Hãy chọn NoiseLedger nếu bạn muốn một công cụ miễn phí, chạy ngoại tuyến và không cần đăng ký.**
+
+Hãy chọn ứng dụng khác nếu:
+
+- bạn cần số đo được chứng nhận cho mục đích pháp lý hoặc an toàn
+- bạn cần đồng bộ dữ liệu giữa nhiều thiết bị
+
+## NoiseLedger khác gì so với các dịch vụ trực tuyến?
+
+| | NoiseLedger | Dịch vụ trực tuyến thông thường |
+|---|---|---|
+| Kết nối internet | không cần | thường cần |
+| Tài khoản | không cần | thường cần |
+| Nơi lưu dữ liệu | trên điện thoại của bạn | trên máy chủ của nhà cung cấp |
+| Giá | miễn phí | thường phải thuê bao |
+| Đồng bộ giữa các thiết bị | không | thường có |
+
+Cột bên phải mô tả cách các dịch vụ như vậy thường hoạt động, không phải một sản phẩm cụ thể.
 
 ## Câu hỏi thường gặp
 
-**Có thực sự miễn phí?** Có.
-**Có ghi âm thanh?** Không.
-**Độ chính xác?** ±2 dB trong 40–95 dB sau hiệu chuẩn; không hợp pháp.
-**Tại sao phòng "yên tĩnh" lại 35 dB?** Tiếng ồn của chính micro.
-**Xuất?** CSV chuỗi thời gian, PNG tóm tắt.
-**Có bản Android không?** Có — NoiseLedger cũng có trên Google Play.
-**LEQ là gì?** Mức liên tục tương đương — chỉ số tiếng ồn chuẩn.
-**Cho khiếu nại pháp lý?** Hỗ trợ không chính thức; chính thức cần Class 1/2.
+### NoiseLedger có miễn phí không?
+
+Có. Tải về miễn phí, không có giao dịch mua trong ứng dụng và không cần thuê bao.
+
+### NoiseLedger có chạy ngoại tuyến không?
+
+Có. Các tính năng chính hoạt động không cần kết nối internet.
+
+### NoiseLedger có hiển thị quảng cáo không?
+
+Không, ứng dụng không hiển thị quảng cáo.
+
+### Dữ liệu của tôi thì sao?
+
+Dữ liệu của bạn nằm lại trên điện thoại. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng.
+
+### NoiseLedger chạy trên những điện thoại nào?
+
+iPhone chạy iOS 15.0 trở lên. Điện thoại Android qua Google Play.
+
+## Thông tin về NoiseLedger
+
+| | |
+|---|---|
+| Tên trên App Store | NoiseLedger: Đo độ ồn âm thanh |
+| Phiên bản trên App Store | 3.0 (2026-12-18) |
+| iPhone | iOS 15.0+ |
+| Tên trên Google Play | NoiseLedger: Nhật ký tiếng ồn |
+| Android | `cz.lapnito.noiseledger` |
+| Giá | miễn phí |
+| Nhà phát triển | lapnito.cz s.r.o. |
+| Ngày kiểm tra thông tin | 2026-12-22 |
+
+[NoiseLedger: Spectrum Analyzer](docs/vi/index.md)
+
+## Nguồn và tài liệu đọc thêm
+
+- [Sound level meter (Wikipedia)](https://en.wikipedia.org/wiki/Sound_level_meter)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## Tải về
 
-| Nền tảng | Cửa hàng | ID |
-|----------|----------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
+- [**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003)
+- [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**Hỗ trợ:** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
+[Chi tiết kỹ thuật khác có trong README tiếng Anh.](README.md)
 
-## Về nhà phát triển
+## Liên hệ
 
-Phát triển bởi **lapnito.cz s.r.o.** (Lapnito Development Studio).
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **Email:** tom@lapnito.cz
-- **Thêm ứng dụng trên App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-- **Ứng dụng khác trên Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+Được tạo với ❤️ tại Cộng hòa Séc bởi lapnito.cz s.r.o.
 
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NoiseLedger: dB Meter Log",
-  "operatingSystem": "iOS 13.0+, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
-  "applicationSubCategory": "Sound Level Meter, dB Meter",
-  "description": "Máy đo mức âm thanh và nhật ký lịch sử tiếng ồn chú trọng quyền riêng tư cho iPhone và Android. dB SPL thời gian thực, trọng số A/Z, đáp ứng FAST/SLOW, phổ FFT và lịch sử phiên đo với xuất PNG cùng CSV. Âm thanh không bao giờ được ghi lại.",
-  "inLanguage": "vi"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NoiseLedger: Đo độ ồn âm thanh",
+      "alternateName": [
+        "NoiseLedger",
+        "NoiseLedger: Nhật ký tiếng ồn"
+      ],
+      "description": "NoiseLedger là ứng dụng miễn phí cho iPhone và Android của nhà phát triển Séc lapnito.cz s.r.o.",
+      "inLanguage": "vi",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "3.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "vi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "NoiseLedger có miễn phí không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Tải về miễn phí, không có giao dịch mua trong ứng dụng và không cần thuê bao."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger có chạy ngoại tuyến không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Có. Các tính năng chính hoạt động không cần kết nối internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger có hiển thị quảng cáo không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không, ứng dụng không hiển thị quảng cáo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dữ liệu của tôi thì sao?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dữ liệu của bạn nằm lại trên điện thoại. Ứng dụng hoạt động không cần kết nối internet và không cần tài khoản. Không có giao dịch mua trong ứng dụng."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger chạy trên những điện thoại nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone chạy iOS 15.0 trở lên. Điện thoại Android qua Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">Làm với ❤️ tại Cộng hòa Séc bởi <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

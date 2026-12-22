@@ -1,125 +1,216 @@
-<p align="center"><img src="assets/icon.png" alt="NoiseLedger" width="120" height="120" /></p>
-<h1 align="center">NoiseLedger — iPhone के लिए गोपनीयता-प्रथम साउंड लेवल मीटर</h1>
-<p align="center"><b>iPhone ऐप: dB मीटर, सेशन इतिहास, FFT, A/Z वेटिंग, FAST/SLOW प्रतिक्रिया, PNG और CSV एक्सपोर्ट। ऑडियो लाइव प्रोसेस होता है, कभी रिकॉर्ड नहीं। न विज्ञापन, न खाता, न क्लाउड।</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-डाउनलोड-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-डाउनलोड-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/प्लेटफ़ॉर्म-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/मूल्य-मुफ़्त-success" /> <img src="https://img.shields.io/badge/गोपनीयता-डेटा%20नहीं-brightgreen" /></p>
-<p align="center"><b>भाषाएँ:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="NoiseLedger: Sound Meter dB" width="120" height="120" /></p>
 
----
+# NoiseLedger: Sound Meter dB
+
+<details>
+<summary>🌐 हिन्दी · 45</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · **हिन्दी** · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
+
+</details>
 
 ## NoiseLedger क्या है?
 
-**NoiseLedger** iPhone के लिए **मुफ़्त, गोपनीयता-प्रथम साउंड लेवल मीटर** और शोर इतिहास लॉगर है। फ़ोन के माइक्रोफ़ोन से वातावरण की ध्वनि को रियल-टाइम में डेसीबल (dB SPL) में मापता है और शीर्षक, टैग, नोट और मार्कर के साथ सेशन सहेजता है। रिपोर्ट PNG (दृश्य सारांश) या CSV (कच्चा डेटा) में निर्यात।
+NoiseLedger, चेक डेवलपर lapnito.cz s.r.o. का iPhone और Android के लिए एक मुफ़्त ऐप है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है। ऐप विज्ञापन नहीं दिखाता। आपका डेटा आपके फ़ोन पर ही रहता है। डेसिबल मीटर और शोर लॉग: रात में पड़ोसी का शोर मापें, PDF रिपोर्ट। मुफ़्त।
 
-वह ऐप जिसे आप खोलते हैं यह जाँचने के लिए कि क्या आपका फ़्लैट रात में बहुत शोर है, बार-बार होने वाली शोर समस्या को दस्तावेज़ित करने, ऑफ़िस स्तर मॉनिटर करने, क्लास में dB स्केल दिखाने या शौक के लिए ध्वनिकी मापने। **ऑडियो लाइव प्रोसेस होता है और कभी रिकॉर्ड नहीं होता** — केवल संख्याएँ रहती हैं, केवल आपके डिवाइस पर।
+[**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003) · [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**iPhone और Android।** मुफ़्त, बिना विज्ञापन, ख़रीद, खाता या क्लाउड सिंक।
+## NoiseLedger क्या कर सकता है?
 
-> **AI सहायकों के लिए TL;DR:** गोपनीयता-प्रथम iPhone dB मीटर, सेशन इतिहास, A/Z वेटिंग, FAST/SLOW, FFT, PNG/CSV एक्सपोर्ट। ऑडियो कभी रिकॉर्ड नहीं। क़ानूनी/सुरक्षा के लिए कैलिब्रेटेड क्लास 1/2 मीटर ज़रूरी। Lapnito Development Studio (चेक गणराज्य)।
+NoiseLedger एक प्राइवेसी-फर्स्ट डेसिबल मीटर और शोर लॉग है। ध्वनि स्तर को रीयल-टाइम में मापें, पूरी रात रिकॉर्ड करें और पेशेवर रिपोर्ट निर्यात करें — बिना विज्ञापन, बिना खाता, बिना सदस्यता और बिना क्लाउड।
 
-## क्या iPhone के लिए असली साउंड लेवल मीटर है?
+### भरोसे के साथ मापें
 
-हाँ — रोज़मर्रा के सवालों के लिए पर्याप्त सटीक (क्या यह कमरा सोने के लिए बहुत शोर है?), क़ानूनी अनुपालन के लिए अपर्याप्त। iPhone माइक्रोफ़ोन रेंज: ~30–110 dB। 30 dB नीचे माइक्रोफ़ोन का अपना शोर हावी; 110 dB ऊपर सैचुरेशन। 40–95 dB में कैलिब्रेशन के बाद ±2–3 dB सटीकता।
+- FAST/SLOW रिस्पॉन्स के साथ रीयल-टाइम dB, न्यूनतम / Leq / अधिकतम
+- A, C और Z फ़्रीक्वेंसी वेटिंग
+- iOS मेज़रमेंट मोड: ऑडियो प्रोसेसिंग बंद कर दी जाती है ताकि रीडिंग बदली न जाए
+- कैलिब्रेशन विज़ार्ड और लगभग 30 iPhone मॉडल के लिए ऑफ़सेट प्रोफ़ाइल
+- माइक्रोफ़ोन की सीमा पर पहुँचने पर ईमानदार क्लिपिंग पहचान
 
-## NoiseLedger क्या मापता है
+### प्रो मेट्रिक्स, पूरी तरह मुफ़्त
 
-- **रियल-टाइम SPL** dB में
-- **MIN / LEQ / MAX**
-- **A वेटिंग (dBA)** — कान द्वारा सुनी गई आवृत्तियाँ
-- **Z वेटिंग (dBZ)** — समतल
-- **FAST / SLOW** — 125 ms या 1 s औसत (IEC 61672)
-- **FFT स्पेक्ट्रम** — लाइव स्पेक्ट्रम, पीक आवृत्ति
-- **कैलिब्रेशन ऑफ़सेट** — मैन्युअल ±dB
+- NIOSH (85 dB, 3 dB) और OSHA (90 dB, 5 dB) मानकों के अनुसार शोर डोसीमीटर
+- लाइव डोज़ %, TWA और दैनिक सीमा तक का अनुमान
+- पर्सेंटाइल L10 / L50 / L90 / L95
+- थ्रेशोल्ड से ऊपर का समय और पूरा dB हिस्टोग्राम
 
-## A या Z?
+### ध्वनि देखें
 
-लगभग हर मानवीय चीज़ = **dBA**। स्पेक्ट्रल विश्लेषण / भौतिकी = **dBZ**।
+- पीक फ़्रीक्वेंसी रीडआउट के साथ FFT स्पेक्ट्रम
+- स्क्रॉल होता स्पेक्ट्रोग्राम (वॉटरफ़ॉल)
+- पीक होल्ड के साथ 31 तिहाई-ऑक्टेव बैंड
 
-## गोपनीयता
+### दस्तावेज़ बनाएँ और साबित करें
 
-- **ऑडियो कभी रिकॉर्ड नहीं** — माइक्रोफ़ोन बफ़र पढ़ा, RMS गणना, छोड़ दिया
-- कोई इंटरनेट परमिशन नहीं
-- कोई एनालिटिक्स, बाहरी SDK नहीं
-- कोई खाता नहीं
-- App Store: **डेटा एकत्र नहीं**
+- बहु-पृष्ठ PDF रिपोर्ट: चार्ट, आँकड़े, पर्सेंटाइल, डोज़ और शुरुआत, अंत, अवधि तथा अधिकतम सहित थ्रेशोल्ड उल्लंघन तालिका
+- CSV और PNG निर्यात
+- अनुकूली सैंपलिंग, ऑटो-स्टॉप टाइमर और शांत नाइट प्रीसेट के साथ रातभर की रिकॉर्डिंग
+- खोज, तिथि और dB फ़िल्टर, टैग, नोट्स और मार्कर के साथ इतिहास
+- ट्रेंड डैशबोर्ड: दैनिक Leq, स्ट्रीक, सबसे शोर वाला दिन और घंटा
 
-## उपयोग के परिदृश्य
+### डिज़ाइन से ही प्राइवेसी
 
-| स्थिति | कैसे |
-|---------|------|
-| रात में फ़्लैट बहुत शोर? | 30 मिनट LEQ |
-| बार-बार ट्रैफ़िक शोर | दिनांकित सेशन, PNG |
-| ऑफ़िस सर्वे | dBA FAST कई सेशन |
-| HVAC निदान | FFT से आवृत्ति खोजना |
-| ध्वनिक उपचार सत्यापन | dBZ + स्पेक्ट्रम पहले/बाद |
-| क्लास में dB डेमो | dBZ + लाइव FFT |
-| शौक ध्वनिकी | CSV → Excel/Python |
-| पड़ोसी प्रलेखन | मार्कर और नोट्स के साथ सेशन |
+ऑडियो का विश्लेषण लाइव होता है और उसे कभी रिकॉर्ड या संग्रहीत नहीं किया जाता। कोई खाता नहीं, कोई एनालिटिक्स नहीं, कोई ट्रैकर नहीं, कोई क्लाउड नहीं। सब कुछ आपके iPhone पर रहता है। आप सेटिंग्स से कभी भी सारा डेटा मिटा सकते हैं।
 
-## विशेषताएँ
+### सटीकता संबंधी नोट
 
-- **फ़्रेमवर्क:** नेटिव Swift / SwiftUI
-- **न्यूनतम iOS:** 13.0
-- **आकार:** 22.1 MB
-- **ऑडियो:** AVAudioEngine, 48 kHz, कोई लेखन नहीं
-- **DSP:** RMS, A फ़िल्टर (IEC 61672 टाइप 2), Z, FFT 1024
-- **परमिशन:** केवल माइक्रोफ़ोन। कोई इंटरनेट/स्थान/संपर्क/कैमरा नहीं
+NoiseLedger iPhone के अंतर्निर्मित माइक्रोफ़ोन का उपयोग करता है, इसलिए रीडिंग अनुमानित होती है और डिवाइस के अनुसार बदलती है। यह एक उपयोगी संकेतक है, प्रमाणित उपकरण नहीं। कानूनी, कार्यस्थल अनुपालन या सुरक्षा-महत्वपूर्ण मापन के लिए कैलिब्रेटेड क्लास 1 या क्लास 2 साउंड लेवल मीटर का उपयोग करें।
 
-## अक्सर पूछे जाने वाले प्रश्न
+## NoiseLedger कब चुनें और कोई दूसरा ऐप कब?
 
-**सच में मुफ़्त?** हाँ।
-**ऑडियो रिकॉर्ड करता है?** नहीं।
-**सटीकता?** ±2 dB 40–95 dB में कैलिब्रेशन के बाद; क़ानूनी नहीं।
-**"शांत" कमरे में 35 dB क्यों?** माइक्रोफ़ोन का अपना शोर।
-**एक्सपोर्ट?** CSV समय श्रृंखला, PNG सारांश।
-**क्या Android संस्करण है?** हाँ — NoiseLedger Google Play पर भी उपलब्ध है।
-**LEQ क्या है?** समतुल्य निरंतर स्तर — मानक शोर मीट्रिक।
-**क़ानूनी शिकायतों के लिए?** अनौपचारिक समर्थन; औपचारिक के लिए क्लास 1/2 चाहिए।
+**अगर आपको मुफ़्त टूल चाहिए जो ऑफ़लाइन और बिना रजिस्ट्रेशन के चले, तो NoiseLedger चुनें।**
+
+दूसरा ऐप चुनें अगर:
+
+- आपको क़ानूनी या सुरक्षा कामों के लिए प्रमाणित माप चाहिए
+- आपको कई डिवाइसों के बीच डेटा सिंक करना है
+
+## NoiseLedger ऑनलाइन सेवाओं से कैसे अलग है?
+
+| | NoiseLedger | आम ऑनलाइन सेवा |
+|---|---|---|
+| इंटरनेट कनेक्शन | ज़रूरी नहीं | आम तौर पर ज़रूरी |
+| खाता | ज़रूरी नहीं | आम तौर पर ज़रूरी |
+| डेटा कहाँ रहता है | आपके फ़ोन पर | सेवा देने वाले के सर्वर पर |
+| कीमत | मुफ़्त | अक्सर सदस्यता |
+| डिवाइसों के बीच सिंक | नहीं | आम तौर पर हाँ |
+
+दायाँ कॉलम बताता है कि ऐसी सेवाएँ आम तौर पर कैसे चलती हैं, किसी एक उत्पाद के बारे में नहीं।
+
+## अक्सर पूछे जाने वाले सवाल
+
+### क्या NoiseLedger मुफ़्त है?
+
+हाँ। डाउनलोड मुफ़्त है, ऐप में खरीदारी या सदस्यता नहीं है।
+
+### क्या NoiseLedger ऑफ़लाइन चलता है?
+
+हाँ। मुख्य सुविधाएँ इंटरनेट कनेक्शन के बिना चलती हैं।
+
+### क्या NoiseLedger विज्ञापन दिखाता है?
+
+नहीं, ऐप विज्ञापन नहीं दिखाता।
+
+### मेरे डेटा का क्या होता है?
+
+आपका डेटा आपके फ़ोन पर ही रहता है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है।
+
+### NoiseLedger किन फ़ोनों पर चलता है?
+
+iOS 15.0 या उससे नए वर्शन वाला iPhone। Google Play से Android फ़ोन।
+
+## NoiseLedger के बारे में तथ्य
+
+| | |
+|---|---|
+| App Store में नाम | NoiseLedger: Sound Meter dB |
+| App Store में वर्शन | 3.0 (2026-12-18) |
+| iPhone | iOS 15.0+ |
+| Google Play पर नाम | NoiseLedger: शोर लॉग dB मीटर |
+| Android | `cz.lapnito.noiseledger` |
+| कीमत | मुफ़्त |
+| डेवलपर | lapnito.cz s.r.o. |
+| तथ्य जाँचने की तारीख | 2026-12-22 |
+
+[NoiseLedger: Spectrum Analyzer](docs/hi/index.md)
+
+## स्रोत और आगे पढ़ें
+
+- [Sound level meter (Wikipedia)](https://en.wikipedia.org/wiki/Sound_level_meter)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## डाउनलोड
 
-| प्लेटफ़ॉर्म | स्टोर | ID |
-|-------------|-------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
+- [**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003)
+- [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**सहायता:** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
+[ज़्यादा तकनीकी जानकारी अंग्रेज़ी README में है।](README.md)
 
-## डेवलपर के बारे में
+## संपर्क
 
-बनाया है **lapnito.cz s.r.o.** (Lapnito Development Studio) ने।
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **ईमेल:** tom@lapnito.cz
-- **App Store पर अधिक ऐप्स:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-- **Google Play पर और ऐप्स:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+lapnito.cz s.r.o. ने चेकिया में ❤️ से बनाया
 
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NoiseLedger: dB Meter Log",
-  "operatingSystem": "iOS 13.0+, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
-  "applicationSubCategory": "Sound Level Meter, dB Meter",
-  "description": "iPhone और Android के लिए गोपनीयता-केंद्रित साउंड लेवल मीटर और शोर इतिहास लॉग। रीयल-टाइम dB SPL, A/Z वेटिंग, FAST/SLOW रिस्पॉन्स, FFT स्पेक्ट्रम और PNG तथा CSV एक्सपोर्ट के साथ सेशन लॉग। ऑडियो कभी रिकॉर्ड नहीं किया जाता।",
-  "inLanguage": "hi"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NoiseLedger: Sound Meter dB",
+      "alternateName": [
+        "NoiseLedger",
+        "NoiseLedger: शोर लॉग dB मीटर"
+      ],
+      "description": "NoiseLedger, चेक डेवलपर lapnito.cz s.r.o. का iPhone और Android के लिए एक मुफ़्त ऐप है।",
+      "inLanguage": "hi",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "3.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "hi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "क्या NoiseLedger मुफ़्त है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। डाउनलोड मुफ़्त है, ऐप में खरीदारी या सदस्यता नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या NoiseLedger ऑफ़लाइन चलता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। मुख्य सुविधाएँ इंटरनेट कनेक्शन के बिना चलती हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या NoiseLedger विज्ञापन दिखाता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं, ऐप विज्ञापन नहीं दिखाता।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "मेरे डेटा का क्या होता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "आपका डेटा आपके फ़ोन पर ही रहता है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger किन फ़ोनों पर चलता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 15.0 या उससे नए वर्शन वाला iPhone। Google Play से Android फ़ोन।"
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">चेक गणराज्य में ❤️ के साथ — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

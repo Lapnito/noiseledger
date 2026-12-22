@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - disponibilité
+# NoiseLedger: Spectrum Analyzer - disponibilité
 
 Maintenu par le développeur (lapnito.cz s.r.o.). Vérifié dans les stores le 2026-11-27.
 
@@ -6,12 +6,12 @@ NoiseLedger peut être installé dès aujourd'hui depuis l'App Store sur iPhone 
 
 ## Peut-on installer NoiseLedger sur iPhone ?
 
-Oui. NoiseLedger est disponible sur l'App Store sous le nom "NoiseLedger: Decibel Meter".
+Oui. NoiseLedger est disponible sur l'App Store sous le nom "NoiseLedger: Spectrum Analyzer".
 
 - Lien : https://apps.apple.com/us/app/id6450401003
-- Version : 2.0
+- Version : 3.0
 - État : prêt pour la vente
-- Version minimale d'iOS : non indiquée dans la fiche du store
+- Version minimale d'iOS : iOS 15.0+
 - Catégorie : Utilitaires
 - Classification par âge : 4+
 
@@ -19,18 +19,14 @@ La description de l'App Store présente NoiseLedger comme un décibelmètre et j
 
 ## Peut-on installer NoiseLedger sur Android ?
 
-Oui. NoiseLedger est disponible sur Google Play sous le nom "NoiseLedger: dB Meter & Log".
+Oui. NoiseLedger est disponible sur Google Play sous le nom "NoiseLedger: Noise Log & Meter".
 
 - Lien : https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger
-- Nom de la version de production : 1.0
-- Dernière mise à jour de la page : "Aug 18, 2026"
+- Nom de la version de production : 3.0
+- Dernière mise à jour de la page : 2026-12-16
 - Version minimale d'Android : non indiquée dans la fiche du store
 - Taille du téléchargement : non indiquée dans la fiche du store
 - Classification du contenu : Everyone (tout public)
-
-## Pourquoi les numéros de version diffèrent-ils entre les deux stores ?
-
-L'App Store affiche la version 2.0, et la version de production sur Google Play s'appelle 1.0. Les deux descriptions citent le dosimètre de bruit, les percentiles, le spectre FFT, le spectrogramme, les 31 bandes de tiers d'octave et le rapport PDF de plusieurs pages.
 
 ## En combien de langues les pages des stores sont-elles disponibles ?
 

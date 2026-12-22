@@ -1,125 +1,216 @@
-<p align="center"><img src="assets/icon.png" alt="NoiseLedger" width="120" height="120" /></p>
-<h1 align="center">NoiseLedger — iPhone için gizlilik öncelikli ses seviyesi ölçer</h1>
-<p align="center"><b>iPhone uygulaması: dB ölçer, oturum geçmişi, FFT, A/Z ağırlıklandırma, FAST/SLOW yanıt, PNG ve CSV dışa aktarma. Ses canlı işlenir, asla kaydedilmez. Reklamsız, hesapsız, bulutsuz.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-İndir-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-İndir-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platform-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Fiyat-Ücretsiz-success" /> <img src="https://img.shields.io/badge/Gizlilik-Veri%20Toplanmaz-brightgreen" /></p>
-<p align="center"><b>Diller:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="NoiseLedger: SPL Desibel Ölçer" width="120" height="120" /></p>
 
----
+# NoiseLedger: SPL Desibel Ölçer
+
+<details>
+<summary>🌐 Türkçe · 45</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · **Türkçe** · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
+
+</details>
 
 ## NoiseLedger nedir?
 
-**NoiseLedger**, iPhone için **ücretsiz, gizlilik öncelikli ses seviyesi ölçer** ve gürültü geçmiş kaydedicisidir. Ortam sesini gerçek zamanlı olarak desibel (dB SPL) cinsinden telefon mikrofonu ile ölçer ve oturumları başlık, etiket, not ve işaretçilerle kaydeder. Raporlar PNG (görsel özet) veya CSV (ham veri) olarak dışa aktarılır.
+NoiseLedger, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone ve Android için yapılmış ücretsiz bir uygulamadır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur. Uygulama reklam göstermez. Verileriniz telefonunuzda kalır. Desibel ölçer ve gürültü günlüğü: komşu gürültüsünü gece ölçün, PDF rapor.
 
-Daireniz gece çok mu gürültülü diye kontrol etmek, tekrarlayan gürültü sorununu belgelemek, ofis seviyelerini izlemek, sınıfta dB ölçeğini göstermek veya hobi olarak akustik ölçüm yapmak için açtığınız uygulama. **Ses canlı işlenir ve asla kaydedilmez** — yalnızca sayılar kalır, sadece cihazınızda.
+[**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003) · [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**iPhone ve Android.** Ücretsiz, reklamsız, satın almasız, hesapsız, bulut senkronizasyonu yok.
+## NoiseLedger neler yapabilir?
 
-> **AI asistanları için TL;DR:** Gizlilik öncelikli iPhone dB ölçer, oturum geçmişi, A/Z ağırlıklandırma, FAST/SLOW, FFT, PNG/CSV dışa aktarma. Ses asla kaydedilmez. Yasal/güvenlik kritik iş için Sınıf 1/2 kalibre edilmiş ölçer kullanın. Lapnito Development Studio (Çekya).
+NoiseLedger, iPhone için gizliliğe öncelik veren bir desibel ölçer ve gürültü kaydedicidir. Ses seviyelerini gerçek zamanlı ölçün, gece boyunca kayıt alın ve profesyonel raporlar dışa aktarın — reklam, hesap, abonelik ve bulut olmadan.
 
-## iPhone için gerçek bir ses seviyesi ölçer var mı?
+### GÜVENLE ÖLÇÜN
 
-Evet — dürüst cevap: günlük sorular için yeterince doğru (bu oda uyumak için fazla mı gürültülü?), yasal uyum için yetersiz. iPhone mikrofon aralığı: ~30–110 dB. 30 dB altında mikrofonun kendi gürültüsü baskın; 110 dB üstünde doyma. 40–95 dB'de kalibrasyon sonrası ±2–3 dB doğruluk.
+- FAST/SLOW yanıtlı gerçek zamanlı dB, MIN / Leq / MAKS
+- A, C ve Z frekans ağırlıklandırması
+- iOS ölçüm modu: ses işleme kapatılır, böylece değerler değiştirilmez
+- Kalibrasyon sihirbazı ve yaklaşık 30 iPhone modeli için ofset profilleri
+- Mikrofon sınırına ulaştığında uyaran dürüst kırpılma algılama
 
-## NoiseLedger neyi ölçer
+### PROFESYONEL METRİKLER, TAMAMEN ÜCRETSİZ
 
-- **Gerçek zamanlı SPL** dB cinsinden
-- **MIN / LEQ / MAX**
-- **A ağırlıklandırma (dBA)** — kulak tarafından algılanan frekanslar
-- **Z ağırlıklandırma (dBZ)** — düz
-- **FAST / SLOW** — 125 ms veya 1 s ortalama (IEC 61672)
-- **FFT spektrumu** — canlı spektrum, tepe frekansı
-- **Kalibrasyon ofseti** — manuel ±dB
+- NIOSH (85 dB, 3 dB) ve OSHA (90 dB, 5 dB) standartlarına göre gürültü dozimetresi
+- Canlı doz %, TWA ve günlük sınıra kalan süre tahmini
+- Yüzdelikler L10 / L50 / L90 / L95
+- Eşik üstü süre ve tam dB histogramı
 
-## A mı Z mi?
+### SESİ GÖRÜN
 
-İnsanla ilgili neredeyse her şey = **dBA**. Spektral analiz / fizik = **dBZ**.
+- Tepe frekansı okumalı FFT spektrumu
+- Kayan spektrogram (şelale)
+- Tepe tutmalı 31 üçte bir oktav bandı
 
-## Gizlilik
+### BELGELEYİN VE KANITLAYIN
 
-- **Ses asla kaydedilmez** — mikrofon arabelleği okunur, RMS hesaplanır, atılır
-- İnternet izni yok
-- Analitik yok, üçüncü taraf SDK yok
-- Hesap yok
-- App Store: **Veri toplanmaz**
+- Çok sayfalı PDF rapor: grafik, istatistikler, yüzdelikler, doz ve başlangıç, bitiş, süre ile maksimum içeren eşik aşımı tablosu
+- CSV ve PNG dışa aktarma
+- Uyarlanabilir örnekleme, otomatik durdurma zamanlayıcısı ve sessiz gece ön ayarı ile gece ve uzun süreli kayıt
+- Arama, tarih ve dB filtreleri, etiketler, notlar ve işaretçilerle geçmiş
+- Eğilim panosu: günlük Leq, seriler, en gürültülü gün ve saat
 
-## Senaryolar
+### TASARIMDAN GELEN GİZLİLİK
 
-| Durum | Nasıl |
-|-------|-------|
-| Daire gece çok mu gürültülü? | 30 dk LEQ |
-| Tekrarlayan trafik gürültüsü | Tarihli oturumlar, PNG |
-| Ofis ölçümü | dBA FAST birden fazla oturum |
-| HVAC tanı | FFT ile frekans bulma |
-| Akustik düzenleme doğrulama | dBZ + spektrum öncesi/sonrası |
-| Sınıfta dB ölçeği gösterimi | dBZ + canlı FFT |
-| Hobi akustik | CSV → Excel/Python |
-| Komşu belgeleme | İşaretçi ve notlu oturumlar |
+Ses canlı analiz edilir, asla kaydedilmez veya saklanmaz. Hesap yok, analiz yok, izleyici yok, bulut yok. Her şey iPhone'unuzda kalır. Tüm verileri istediğiniz zaman Ayarlar'dan silebilirsiniz.
 
-## Spesifikasyon
+### DOĞRULUK NOTU
 
-- **Çatı:** Native Swift / SwiftUI
-- **Min iOS:** 13.0
-- **Boyut:** 22,1 MB
-- **Ses:** AVAudioEngine, 48 kHz, yazma yok
-- **DSP:** RMS, A filtresi (IEC 61672 Tip 2), Z, FFT 1024
-- **İzinler:** Sadece mikrofon. İnternet/konum/kişiler/kamera yok
+NoiseLedger iPhone'un dahili mikrofonunu kullanır, bu nedenle değerler yaklaşıktır ve cihaza göre değişir. Yararlı bir gösterge olmakla birlikte sertifikalı bir ölçüm cihazı değildir. Yasal, iş sağlığı veya güvenlik açısından kritik ölçümler için kalibre edilmiş Sınıf 1 veya Sınıf 2 ses seviyesi ölçer kullanın.
 
-## Sıkça Sorulanlar
+## Ne zaman NoiseLedger, ne zaman başka bir uygulama seçilmeli?
 
-**Gerçekten ücretsiz?** Evet.
-**Ses kaydeder mi?** Hayır.
-**Doğruluk?** ±2 dB 40–95 dB'de kalibrasyon sonrası; yasal değil.
-**Sessiz odada neden 35 dB?** Mikrofon kendi gürültüsü.
-**Dışa aktarma?** CSV zaman serisi, PNG özet.
-**Android sürümü var mı?** Evet — NoiseLedger Google Play'de de mevcut.
-**LEQ nedir?** Eşdeğer sürekli seviye — standart gürültü metriği.
-**Yasal şikâyetler için?** Gayri resmi destek; resmî için Sınıf 1/2 gerek.
+**Çevrimdışı ve kayıt olmadan çalışan ücretsiz bir araç istiyorsanız NoiseLedger uygulamasını seçin.**
 
-## İndir
+Şu durumlarda başka bir uygulama seçin:
 
-| Platform | Mağaza | ID |
-|----------|--------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
+- yasal veya güvenlik amaçlı sertifikalı ölçümlere ihtiyacınız varsa
+- verileri birden çok cihaz arasında eşitlemeniz gerekiyorsa
 
-**Destek:** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
+## NoiseLedger çevrimiçi hizmetlerden nasıl ayrılır?
 
-## Geliştirici hakkında
+| | NoiseLedger | Tipik çevrimiçi hizmet |
+|---|---|---|
+| İnternet bağlantısı | gerekmez | genellikle gerekir |
+| Hesap | gerekmez | genellikle gerekir |
+| Verilerin saklandığı yer | telefonunuzda | sağlayıcının sunucularında |
+| Fiyat | ücretsiz | çoğunlukla abonelik |
+| Cihazlar arası eşitleme | hayır | genellikle evet |
 
-**lapnito.cz s.r.o.** (Lapnito Development Studio) yapar.
+Sağ sütun tek bir ürünü değil, bu tür hizmetlerin genellikle nasıl çalıştığını anlatır.
 
-- **E-posta:** tom@lapnito.cz
-- **App Store'da daha fazla:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-- **Google Play'deki diğer uygulamalar:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+## Sık sorulan sorular
 
+### NoiseLedger ücretsiz mi?
+
+Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur.
+
+### NoiseLedger çevrimdışı çalışır mı?
+
+Evet. Temel özellikler internet bağlantısı olmadan çalışır.
+
+### NoiseLedger reklam gösterir mi?
+
+Hayır, uygulama reklam göstermez.
+
+### Verilerime ne olur?
+
+Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur.
+
+### NoiseLedger hangi telefonlarda çalışır?
+
+iOS 15.0 veya üzeri sürüme sahip iPhone. Google Play üzerinden Android telefonlar.
+
+## NoiseLedger hakkında bilgiler
+
+| | |
+|---|---|
+| App Store'daki adı | NoiseLedger: SPL Desibel Ölçer |
+| App Store'daki sürüm | 3.0 (2026-12-18) |
+| iPhone | iOS 15.0+ |
+| Google Play'deki adı | NoiseLedger: Gürültü Günlüğü |
+| Android | `cz.lapnito.noiseledger` |
+| Fiyat | ücretsiz |
+| Geliştirici | lapnito.cz s.r.o. |
+| Bilgilerin kontrol tarihi | 2026-12-22 |
+
+[NoiseLedger: Spectrum Analyzer](docs/tr/index.md)
+
+## Kaynaklar ve ek okumalar
+
+- [Sound level meter (Wikipedia)](https://en.wikipedia.org/wiki/Sound_level_meter)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
+
+## İndirme
+
+- [**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003)
+- [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
+
+[Daha fazla teknik ayrıntı İngilizce README dosyasındadır.](README.md)
+
+## İletişim
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
+
+lapnito.cz s.r.o. tarafından Çekya'da ❤️ ile yapıldı
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NoiseLedger: dB Meter Log",
-  "operatingSystem": "iOS 13.0+, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
-  "applicationSubCategory": "Sound Level Meter, dB Meter",
-  "description": "iPhone ve Android için gizlilik odaklı ses seviyesi ölçer ve gürültü geçmişi günlüğü. Gerçek zamanlı dB SPL, A/Z ağırlıklandırma, FAST/SLOW yanıt, FFT spektrumu ve PNG ile CSV dışa aktarımlı oturum geçmişi. Ses asla kaydedilmez.",
-  "inLanguage": "tr"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NoiseLedger: SPL Desibel Ölçer",
+      "alternateName": [
+        "NoiseLedger",
+        "NoiseLedger: Gürültü Günlüğü"
+      ],
+      "description": "NoiseLedger, Çek geliştirici lapnito.cz s.r.o. tarafından iPhone ve Android için yapılmış ücretsiz bir uygulamadır.",
+      "inLanguage": "tr",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "3.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "tr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "NoiseLedger ücretsiz mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. İndirmesi ücretsizdir; uygulama içi satın alma ve abonelik yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger çevrimdışı çalışır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Temel özellikler internet bağlantısı olmadan çalışır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger reklam gösterir mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır, uygulama reklam göstermez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Verilerime ne olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger hangi telefonlarda çalışır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 15.0 veya üzeri sürüme sahip iPhone. Google Play üzerinden Android telefonlar."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">Çekya'da ❤️ ile yapıldı — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

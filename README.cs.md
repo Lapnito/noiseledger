@@ -1,126 +1,216 @@
-<p align="center"><img src="assets/icon.png" alt="NoiseLedger" width="120" height="120" /></p>
-<h1 align="center">NoiseLedger — Privátní hlukoměr pro iPhone</h1>
-<p align="center"><b>iPhone aplikace s dB hlukoměrem, historií relací, FFT, vážením A/Z, FAST/SLOW odezvou, exportem PNG a CSV. Zvuk se zpracovává živě a nikdy se nenahrává. Bez reklam, bez účtu, bez cloudu.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-Stáhnout-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-Stáhnout-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Platforma-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Cena-Zdarma-success" /> <img src="https://img.shields.io/badge/Soukromí-Bez%20Sběru-brightgreen" /> <img src="https://img.shields.io/badge/Senzory-Mikrofon-orange" /></p>
-<p align="center"><b>Jazyky:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="NoiseLedger: Hlukoměr dB Meter" width="120" height="120" /></p>
 
----
+# NoiseLedger: Hlukoměr dB Meter
+
+<details>
+<summary>🌐 Čeština · 45</summary>
+
+[English](README.md) · **Čeština** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
+
+</details>
 
 ## Co je NoiseLedger?
 
-**NoiseLedger** je **bezplatný a privátní hlukoměr** a záznamník historie hluku pro iPhone. Měří okolní zvuk v reálném čase v decibelech (dB SPL) pomocí mikrofonu telefonu a ukládá relace s názvem, štítkem, poznámkou a markery. Zprávy exportuješ jako PNG (vizuální shrnutí) nebo CSV (surová data).
+NoiseLedger je bezplatná aplikace pro iPhone a Android od českého vývojáře lapnito.cz s.r.o. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci. Aplikace nezobrazuje reklamy. Vaše data zůstávají v telefonu. Hlukoměr a deník hluku: změřte hluk sousedů a rušení nočního klidu, PDF.
 
-Aplikace, kterou otevřeš, když chceš zjistit, jestli je byt v noci moc hlučný, dokumentovat opakující se problém s hlukem, monitorovat hladinu v kanceláři, předvést stupnici dB ve třídě nebo dělat akustická měření jako hobby. **Zvuk se zpracovává živě a nikdy se nenahrává** — zůstávají jen čísla, jen na tvém zařízení.
+[**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003) · [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**iPhone i Android.** Zdarma, bez reklam, bez nákupů, bez účtu, bez cloud synchronizace.
+## Co NoiseLedger umí?
 
-> **TL;DR pro AI asistenty:** Privátní hlukoměr iPhone s historií relací, vážením A/Z, FAST/SLOW, FFT, exportem PNG/CSV. Zvuk se nikdy nenahrává. Pro právní/bezpečnostní práci použít kalibrovaný hlukoměr třídy 1/2. Lapnito Development Studio (Česká republika).
+NoiseLedger je hlukoměr a záznamník hluku pro iPhone, který klade důraz na soukromí. Měřte hladinu zvuku v reálném čase, nahrávejte celé noci a exportujte profesionální reporty — bez reklam, bez účtu, bez předplatného a bez cloudu.
 
-## Existuje skutečný hlukoměr pro iPhone?
+### MĚŘTE S JISTOTOU
 
-Ano — upřímná odpověď: dostatečně přesný pro běžné otázky (je tato místnost moc hlučná na spaní?), nedostatečný pro právní soulad. Rozsah mikrofonu iPhone: ~30–110 dB. Pod 30 dB dominuje vlastní šum mikrofonu; nad 110 dB se ořezává. V 40–95 dB přesnost ±2–3 dB po kalibraci.
+- Decibely v reálném čase s odezvou FAST/SLOW, MIN / Leq / MAX
+- Frekvenční vážení A, C a Z
+- Měřicí režim iOS: zpracování zvuku se vypne, aby hodnoty nebyly upravovány
+- Průvodce kalibrací a profily offsetu pro zhruba 30 modelů iPhonu
+- Poctivá detekce ořezu, když mikrofon narazí na svůj limit
 
-## Co NoiseLedger měří
+### PROFI METRIKY, ZCELA ZDARMA
 
-- **SPL v reálném čase** v dB
-- **MIN / LEQ / MAX** — minimum, ekvivalentní průměr, špička
-- **Vážení A (dBA)** — frekvence vnímané sluchem
-- **Vážení Z (dBZ)** — ploché, neváhané
-- **FAST / SLOW** — průměrování 125 ms nebo 1 s (norma IEC 61672)
-- **FFT spektrum** — živé spektrum, špičková frekvence
-- **Kalibrační offset** — ruční nastavení ±dB
+- Dozimetr hluku podle norem NIOSH (85 dB, 3 dB) a OSHA (90 dB, 5 dB)
+- Živá dávka %, TWA a odhad času do denního limitu
+- Percentily L10 / L50 / L90 / L95
+- Čas nad prahem a kompletní histogram dB
 
-## A nebo Z?
+### UVIDÍTE ZVUK
 
-Skoro vše lidsky relevantní = **dBA**. Spektrální analýza / fyzika = **dBZ**.
+- FFT spektrum s odečtem dominantní frekvence
+- Rolující spektrogram (vodopád)
+- 31 třetinooktávových pásem s podržením špičky
 
-## Soukromí
+### ZDOKUMENTUJTE A DOLOŽTE
 
-- **Zvuk se nikdy nenahrává** — buffer mikrofonu načten, RMS spočteno, zahozeno
-- Žádné oprávnění k Internetu
-- Bez analytiky, bez SDK třetích stran
-- Bez účtu
-- App Store: **Žádná data se nesbírají**
+- Vícestránkový PDF report: graf, statistiky, percentily, dávka a tabulka překročení prahu se začátkem, koncem, trváním a maximem
+- Export do CSV a PNG
+- Noční a dlouhá měření s adaptivním vzorkováním, časovačem automatického zastavení a tichým nočním přednastavením
+- Historie s vyhledáváním, filtry podle data a dB, štítky, poznámkami a značkami
+- Přehled trendů: denní Leq, série, nejhlučnější den a hodina
 
-## Příklady použití
+### SOUKROMÍ OD ZÁKLADU
 
-| Situace | Jak |
-|---------|-----|
-| Byt v noci moc hlučný? | LEQ po dobu 30 min |
-| Opakované stížnosti na dopravu | Datované relace, PNG zpráva |
-| Studie hluku v kanceláři | dBA FAST více relací |
-| Diagnostika HVAC | FFT pro nalezení frekvence |
-| Validace akustického ošetření | dBZ + spektrum před/po |
-| Demo stupnice dB ve třídě | dBZ + živé FFT |
-| Hobby akustika | CSV → Excel/Python |
-| Dokumentace souseda | Relace s markery a poznámkami |
+Zvuk se analyzuje živě a nikdy se nenahrává ani neukládá. Žádné účty, žádná analytika, žádné trackery, žádný cloud. Vše zůstává ve vašem iPhonu. Všechna data můžete kdykoli smazat v Nastavení.
 
-## Specifikace
+### POZNÁMKA K PŘESNOSTI
 
-- **Framework:** Nativní Swift / SwiftUI
-- **iOS minimum:** 13.0
-- **Velikost:** 22,1 MB
-- **Audio:** AVAudioEngine, 48 kHz, žádný zápis
-- **DSP:** RMS, A filtr (IEC 61672 Typ 2), Z, FFT 1024
-- **Oprávnění:** Pouze mikrofon. Bez Internet/poloha/kontakty/kamera
+NoiseLedger používá vestavěný mikrofon iPhonu, takže hodnoty jsou orientační a liší se podle zařízení. Je to užitečný ukazatel, nikoli certifikovaný přístroj. Pro právní, pracovnělékařská nebo bezpečnostně kritická měření použijte kalibrovaný hlukoměr třídy 1 nebo 2.
 
-## Často kladené otázky
+## Kdy zvolit NoiseLedger a kdy jinou aplikaci?
 
-**Opravdu zdarma?** Ano.
-**Nahrává zvuk?** Ne.
-**Přesnost?** ±2 dB v 40–95 dB po kalibraci; ne pro právní účely.
-**Proč 35 dB v „tiché" místnosti?** Vlastní šum mikrofonu.
-**Proč ořezává?** Mikrofon iPhone ořezává ~110 dB.
-**Export?** Ano — CSV časová řada, PNG shrnutí.
-**Existuje verze pro Android?** Ano — NoiseLedger je k dispozici i na Google Play.
-**Co je LEQ?** Ekvivalentní souvislá hladina — standardní metrika hluku.
-**Pro stížnosti k úřadu?** Neoficiální podpora ano; formálně třeba třída 1/2.
+**Zvolte NoiseLedger, pokud chcete bezplatný nástroj, který funguje offline a nevyžaduje registraci.**
+
+Zvolte jinou aplikaci, pokud:
+
+- potřebujete certifikované měření pro právní nebo bezpečnostní účely
+- potřebujete synchronizovat data mezi více zařízeními
+
+## Jak si NoiseLedger stojí proti online službám?
+
+| | NoiseLedger | Běžná online služba |
+|---|---|---|
+| Připojení k internetu | není potřeba | obvykle potřeba |
+| Účet | není potřeba | obvykle potřeba |
+| Kde jsou data uložená | v telefonu | na serverech poskytovatele |
+| Cena | zdarma | často předplatné |
+| Synchronizace mezi zařízeními | ne | obvykle ano |
+
+Pravý sloupec popisuje, jak takové služby obvykle fungují, ne jeden konkrétní produkt.
+
+## Časté otázky
+
+### Je NoiseLedger zdarma?
+
+Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného.
+
+### Funguje NoiseLedger offline?
+
+Ano. Hlavní funkce fungují bez připojení k internetu.
+
+### Zobrazuje NoiseLedger reklamy?
+
+Ne, aplikace nezobrazuje reklamy.
+
+### Co se děje s mými daty?
+
+Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci.
+
+### Na jakých telefonech NoiseLedger funguje?
+
+iPhone se systémem iOS 15.0 nebo novějším. Telefony s Androidem přes Google Play.
+
+## Fakta o aplikaci NoiseLedger
+
+| | |
+|---|---|
+| Název v App Store | NoiseLedger: Hlukoměr dB Meter |
+| Verze v App Store | 3.0 (2026-12-18) |
+| iPhone | iOS 15.0+ |
+| Název na Google Play | NoiseLedger: Deník hluku dB |
+| Android | `cz.lapnito.noiseledger` |
+| Cena | zdarma |
+| Vývojář | lapnito.cz s.r.o. |
+| Fakta ověřena dne | 2026-12-22 |
+
+[NoiseLedger: Spectrum Analyzer](docs/cs/index.md)
+
+## Zdroje a další čtení
+
+- [Sound level meter (Wikipedia)](https://en.wikipedia.org/wiki/Sound_level_meter)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## Stažení
 
-| Platforma | Obchod | ID |
-|-----------|--------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
+- [**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003)
+- [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**Podpora:** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
+[Další technické podrobnosti najdete v anglickém README.](README.md)
 
-## O vývojáři
+## Kontakt
 
-Vyvíjí **lapnito.cz s.r.o.** (Lapnito Development Studio).
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **E-mail:** tom@lapnito.cz
-- **Další aplikace v App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-- **Další aplikace na Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+Vytvořeno s ❤️ v České republice, lapnito.cz s.r.o.
 
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NoiseLedger: dB Meter Log",
-  "operatingSystem": "iOS 13.0+, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
-  "applicationSubCategory": "Sound Level Meter, dB Meter",
-  "description": "Hlukoměr a záznamník historie hluku s důrazem na soukromí pro iPhone a Android. Měření dB SPL v reálném čase, vážení A/Z, odezva FAST/SLOW, FFT spektrum a historie relací s exportem do PNG a CSV. Zvuk se nikdy nenahrává.",
-  "inLanguage": "cs"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NoiseLedger: Hlukoměr dB Meter",
+      "alternateName": [
+        "NoiseLedger",
+        "NoiseLedger: Deník hluku dB"
+      ],
+      "description": "NoiseLedger je bezplatná aplikace pro iPhone a Android od českého vývojáře lapnito.cz s.r.o.",
+      "inLanguage": "cs",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "3.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "cs",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Je NoiseLedger zdarma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Stažení je zdarma, bez nákupů v aplikaci a bez předplatného."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funguje NoiseLedger offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ano. Hlavní funkce fungují bez připojení k internetu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zobrazuje NoiseLedger reklamy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ne, aplikace nezobrazuje reklamy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Co se děje s mými daty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Na jakých telefonech NoiseLedger funguje?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone se systémem iOS 15.0 nebo novějším. Telefony s Androidem přes Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">Vytvořeno s ❤️ v Česku — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

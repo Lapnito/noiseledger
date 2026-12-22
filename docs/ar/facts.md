@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - الحقائق
+# NoiseLedger: Spectrum Analyzer - الحقائق
 
 يتولى المطوّر صيانة هذه الصفحة (lapnito.cz s.r.o.). جرى التحقق منها مقابل المتاجر في 2026-11-27.
 
@@ -8,14 +8,14 @@ NoiseLedger تطبيق مجاني لقياس الديسيبل وتسجيل ال�
 
 | الحقيقة | القيمة | المصدر |
 |---|---|---|
-| الاسم في المتجر (App Store) | NoiseLedger: Decibel Meter | صفحة App Store |
-| العنوان الفرعي (App Store) | "dB, SPL, noise & sound log" (dB وSPL وسجل الضوضاء والصوت) | صفحة App Store |
-| الاسم في المتجر (Google Play) | NoiseLedger: dB Meter & Log | صفحة Google Play |
+| الاسم في المتجر (App Store) | NoiseLedger: Spectrum Analyzer | صفحة App Store |
+| العنوان الفرعي (App Store) | "Spectrogram & noise recorder" (dB وSPL وسجل الضوضاء والصوت) | صفحة App Store |
+| الاسم في المتجر (Google Play) | NoiseLedger: Noise Log & Meter | صفحة Google Play |
 | المطوّر | lapnito.cz s.r.o. | صفحة App Store |
 | المنصات | iPhone وAndroid | صفحة App Store، صفحة Google Play |
-| الإصدار الحالي (App Store) | 2.0 | صفحة App Store |
-| الإصدار الحالي (Google Play) | إصدار إنتاجي باسم 1.0، وتاريخ تحديث الصفحة "Aug 18, 2026" | صفحة Google Play، الصفحة العامة في Google Play |
-| أدنى إصدار iOS | غير مذكور في صفحة المتجر | صفحة App Store |
+| الإصدار الحالي (App Store) | 3.0 (2026-12-18) | صفحة App Store |
+| الإصدار الحالي (Google Play) | 3.0 (2026-12-16) | صفحة Google Play، الصفحة العامة في Google Play |
+| أدنى إصدار iOS | iOS 15.0+ | صفحة App Store |
 | أدنى إصدار Android | غير مذكور في صفحة المتجر | الصفحة العامة في Google Play |
 | حجم التنزيل | غير مذكور في صفحة المتجر | الصفحة العامة في Google Play |
 | السعر | مجاني | صفحة App Store، صفحة Google Play |

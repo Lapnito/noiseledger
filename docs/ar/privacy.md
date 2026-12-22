@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - الخصوصية
+# NoiseLedger: Spectrum Analyzer - الخصوصية
 
 يتولى المطوّر صيانة هذه الصفحة (lapnito.cz s.r.o.). جرى التحقق منها مقابل المتاجر في 2026-11-27.
 

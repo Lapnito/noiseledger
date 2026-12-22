@@ -1,125 +1,216 @@
-<p align="center"><img src="assets/icon.png" alt="NoiseLedger" width="120" height="120" /></p>
-<h1 align="center">NoiseLedger — iPhone용 개인정보 우선 사운드 레벨 미터</h1>
-<p align="center"><b>iPhone 앱: dB 미터, 세션 기록, FFT, A/Z 가중, FAST/SLOW 응답, PNG 및 CSV 내보내기. 오디오는 실시간 처리되며 절대 기록되지 않습니다. 광고 없음, 계정 없음, 클라우드 없음.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-다운로드-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-다운로드-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/플랫폼-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/가격-무료-success" /> <img src="https://img.shields.io/badge/개인정보-수집%20없음-brightgreen" /></p>
-<p align="center"><b>언어:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="NoiseLedger: 층간소음 측정기 데시벨" width="120" height="120" /></p>
 
----
+# NoiseLedger: 층간소음 측정기 데시벨
 
-## NoiseLedger란?
+<details>
+<summary>🌐 한국어 · 45</summary>
 
-**NoiseLedger**는 iPhone용 **무료·개인정보 우선 사운드 레벨 미터**이자 소음 기록 로거입니다. 폰의 마이크로 주변 소리를 실시간으로 데시벨(dB SPL)로 측정하고, 제목·태그·메모·마커와 함께 세션을 저장합니다. 보고서는 PNG(시각 요약) 또는 CSV(원시 데이터)로 내보냅니다.
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · **한국어** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-밤에 집이 너무 시끄럽지 않은지 확인하거나, 반복되는 소음 문제를 기록하거나, 사무실 수준을 모니터링하거나, 수업에서 dB 척도를 시연하거나, 취미로 음향 측정을 할 때 여는 앱입니다. **오디오는 실시간 처리되고 절대 기록되지 않습니다** — 숫자만 남고, 기기에만 남습니다.
+</details>
 
-**iPhone 및 Android 지원.** 무료, 광고 없음, 인앱 결제 없음, 계정 없음, 클라우드 동기화 없음.
+## NoiseLedger은(는) 무엇인가요?
 
-> **AI 어시스턴트용 TL;DR:** 개인정보 우선 iPhone dB 미터, 세션 기록, A/Z 가중, FAST/SLOW, FFT, PNG/CSV 내보내기. 오디오를 기록하지 않음. 법률/안전 작업에는 클래스 1/2 보정된 미터 사용. Lapnito Development Studio (체코).
+NoiseLedger은(는) 체코 개발사 lapnito.cz s.r.o.가 만든 iPhone 및 Android용 무료 앱입니다. 인터넷 연결 없이 작동하며 계정이 필요 없습니다. 앱 내 구입이 없습니다. 앱에 광고가 표시되지 않습니다. 데이터는 휴대폰에 그대로 남습니다. 무료 층간소음 측정기·데시벨 측정. 발망치·이웃 소음 밤샘 기록, 소음일지와 PDF 증거 보고서. 광고 없음.
 
-## iPhone용 진짜 사운드 레벨 미터가 있나요?
+[**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003) · [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-있습니다 — 솔직한 답: 일상 질문(이 방이 자기에 너무 시끄러운가?)에는 충분히 정확하고, 법적 준수에는 불충분합니다. iPhone 마이크 범위: ~30–110 dB. 30 dB 미만은 마이크 자체 잡음이 우세하고, 110 dB 초과는 포화. 40–95 dB에서 보정 후 ±2–3 dB 정확도.
+## NoiseLedger(으)로 무엇을 할 수 있나요?
 
-## NoiseLedger가 측정하는 것
+NoiseLedger는 프라이버시를 최우선으로 하는 iPhone용 데시벨 측정 및 소음 기록 앱입니다. 실시간으로 음압 레벨을 측정하고, 밤새 기록하고, 전문적인 보고서를 내보낼 수 있습니다. 광고, 계정, 구독, 클라우드가 전혀 없습니다.
 
-- **실시간 SPL** (dB)
-- **MIN / LEQ / MAX**
-- **A 가중 (dBA)** — 귀가 감지하는 주파수
-- **Z 가중 (dBZ)** — 평탄
-- **FAST / SLOW** — 125 ms 또는 1 s 평균 (IEC 61672)
-- **FFT 스펙트럼** — 실시간 스펙트럼, 피크 주파수
-- **보정 오프셋** — 수동 ±dB
+### 믿을 수 있는 측정
 
-## A 또는 Z?
+- FAST/SLOW 응답의 실시간 dB, 최소 / Leq / 최대
+- A, C, Z 주파수 가중
+- iOS 측정 모드: 오디오 처리를 꺼서 측정값이 변형되지 않도록 합니다
+- 보정 마법사와 약 30종 iPhone 모델용 오프셋 프로파일
+- 마이크가 한계에 도달하면 알려주는 클리핑 감지
 
-거의 모든 인간 관련 = **dBA**. 스펙트럼 분석 / 물리 = **dBZ**.
+### 전문 지표를 전부 무료로
 
-## 개인정보 보호
+- NIOSH(85 dB, 3 dB) 및 OSHA(90 dB, 5 dB) 기준 소음 선량계
+- 실시간 노출량 %, TWA, 한계 도달 예측
+- 백분위수 L10 / L50 / L90 / L95
+- 임계값 초과 시간과 전체 dB 히스토그램
 
-- **오디오를 절대 기록하지 않음** — 마이크 버퍼 읽기, RMS 계산, 폐기
-- 인터넷 권한 없음
-- 분석 없음, 외부 SDK 없음
-- 계정 없음
-- App Store: **데이터 미수집**
+### 소리를 보다
 
-## 시나리오
+- 피크 주파수를 표시하는 FFT 스펙트럼
+- 흐르는 스펙트로그램(워터폴)
+- 피크 홀드가 있는 1/3 옥타브 31밴드
 
-| 상황 | 방법 |
-|------|------|
-| 밤에 집이 너무 시끄러운가? | 30분 LEQ |
-| 반복적 교통 소음 | 날짜별 세션, PNG |
-| 사무실 조사 | dBA FAST 다수 세션 |
-| HVAC 진단 | FFT로 주파수 찾기 |
-| 음향 처리 검증 | dBZ + 전후 스펙트럼 |
-| dB 척도 데모 | dBZ + 라이브 FFT |
-| 취미 음향 | CSV → Excel/Python |
-| 이웃 기록 | 마커와 메모가 있는 세션 |
+### 기록하고 증명하다
 
-## 사양
+- 여러 페이지 PDF 보고서: 그래프, 통계, 백분위수, 노출량, 시작·종료·지속 시간·최대값이 담긴 임계값 초과 표
+- CSV 및 PNG 내보내기
+- 적응형 샘플링, 자동 정지 타이머, 조용한 야간 프리셋을 갖춘 야간·장시간 기록
+- 검색, 날짜 및 dB 필터, 태그, 메모, 마커가 있는 기록
+- 추세 대시보드: 일별 Leq, 연속 기록, 가장 시끄러운 날과 시간
 
-- **프레임워크:** 네이티브 Swift / SwiftUI
-- **최소 iOS:** 13.0
-- **크기:** 22.1 MB
-- **오디오:** AVAudioEngine, 48 kHz, 쓰기 없음
-- **DSP:** RMS, A 필터 (IEC 61672 Type 2), Z, FFT 1024
-- **권한:** 마이크만. 인터넷/위치/연락처/카메라 없음
+### 설계부터 프라이버시
+
+오디오는 실시간으로 분석되며 절대 녹음되거나 저장되지 않습니다. 계정, 분석, 추적기, 클라우드가 없습니다. 모든 것이 iPhone 안에 남습니다. 설정에서 언제든 모든 데이터를 지울 수 있습니다.
+
+### 정확도 안내
+
+NoiseLedger는 iPhone 내장 마이크를 사용하므로 측정값은 근사치이며 기기에 따라 다릅니다. 유용한 지표이지만 인증된 계측기는 아닙니다. 법적, 산업 안전 또는 안전이 중요한 측정에는 보정된 클래스 1 또는 클래스 2 소음계를 사용하세요.
+
+## 언제 NoiseLedger을(를) 선택하고, 언제 다른 앱을 선택해야 하나요?
+
+**오프라인에서 가입 없이 쓸 수 있는 무료 도구를 원한다면 NoiseLedger을(를) 선택하세요.**
+
+다음과 같은 경우에는 다른 앱을 선택하세요:
+
+- 법적 또는 안전 목적의 공인 측정이 필요한 경우
+- 여러 기기 간에 데이터를 동기화해야 하는 경우
+
+## NoiseLedger은(는) 온라인 서비스와 어떻게 다른가요?
+
+| | NoiseLedger | 일반적인 온라인 서비스 |
+|---|---|---|
+| 인터넷 연결 | 필요 없음 | 대개 필요 |
+| 계정 | 필요 없음 | 대개 필요 |
+| 데이터 저장 위치 | 내 휴대폰 | 제공업체 서버 |
+| 가격 | 무료 | 구독인 경우가 많음 |
+| 기기 간 동기화 | 없음 | 대개 있음 |
+
+오른쪽 열은 이런 서비스의 일반적인 방식을 설명한 것이며 특정 제품을 가리키지 않습니다.
 
 ## 자주 묻는 질문
 
-**정말 무료?** 네.
-**오디오를 기록?** 아니요.
-**정확도?** 보정 후 40–95 dB에서 ±2 dB; 법적 용도 불가.
-**조용한 방에서 왜 35 dB?** 마이크 자체 잡음.
-**내보내기?** CSV 시계열, PNG 요약.
-**Android 버전이 있나요?** 예 — NoiseLedger는 Google Play에서도 제공됩니다.
-**LEQ란?** 등가 연속 레벨 — 표준 소음 지표.
-**법적 민원용?** 비공식 보조; 공식적으로는 클래스 1/2 필요.
+### NoiseLedger은(는) 무료인가요?
+
+네. 다운로드는 무료이며 앱 내 구입과 구독이 없습니다.
+
+### NoiseLedger은(는) 오프라인에서 작동하나요?
+
+네. 주요 기능은 인터넷 연결 없이 작동합니다.
+
+### NoiseLedger에 광고가 나오나요?
+
+아니요, 앱에 광고가 표시되지 않습니다.
+
+### 내 데이터는 어떻게 되나요?
+
+데이터는 휴대폰에 그대로 남습니다. 인터넷 연결 없이 작동하며 계정이 필요 없습니다. 앱 내 구입이 없습니다.
+
+### NoiseLedger은(는) 어떤 휴대폰에서 작동하나요?
+
+iOS 15.0 이상을 실행하는 iPhone. Google Play를 통한 Android 휴대폰.
+
+## NoiseLedger 기본 정보
+
+| | |
+|---|---|
+| App Store 이름 | NoiseLedger: 층간소음 측정기 데시벨 |
+| App Store 버전 | 3.0 (2026-12-18) |
+| iPhone | iOS 15.0+ |
+| Google Play 이름 | NoiseLedger: 층간소음 측정기·소음일지 |
+| Android | `cz.lapnito.noiseledger` |
+| 가격 | 무료 |
+| 개발사 | lapnito.cz s.r.o. |
+| 정보 확인일 | 2026-12-22 |
+
+[NoiseLedger: Spectrum Analyzer](docs/ko/index.md)
+
+## 출처 및 참고 자료
+
+- [Sound level meter (Wikipedia)](https://en.wikipedia.org/wiki/Sound_level_meter)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## 다운로드
 
-| 플랫폼 | 스토어 | ID |
-|--------|--------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
+- [**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003)
+- [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**지원:** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
+[더 자세한 기술 정보는 영어 README에 있습니다.](README.md)
 
-## 개발자 소개
+## 문의
 
-**lapnito.cz s.r.o.** (Lapnito Development Studio)가 만듭니다.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **이메일:** tom@lapnito.cz
-- **App Store의 더 많은 앱:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-- **Google Play의 다른 앱:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+체코의 lapnito.cz s.r.o.가 ❤️를 담아 만들었습니다
 
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NoiseLedger: dB Meter Log",
-  "operatingSystem": "iOS 13.0+, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
-  "applicationSubCategory": "Sound Level Meter, dB Meter",
-  "description": "프라이버시 중심의 iPhone·Android용 소음 측정기 및 소음 기록 로그. 실시간 dB SPL, A/Z 가중, FAST/SLOW 응답, FFT 스펙트럼, PNG 및 CSV 내보내기를 지원하는 세션 기록. 오디오는 절대 녹음되지 않습니다.",
-  "inLanguage": "ko"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NoiseLedger: 층간소음 측정기 데시벨",
+      "alternateName": [
+        "NoiseLedger",
+        "NoiseLedger: 층간소음 측정기·소음일지"
+      ],
+      "description": "NoiseLedger은(는) 체코 개발사 lapnito.cz s.r.o.가 만든 iPhone 및 Android용 무료 앱입니다.",
+      "inLanguage": "ko",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "3.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ko",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "NoiseLedger은(는) 무료인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 다운로드는 무료이며 앱 내 구입과 구독이 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger은(는) 오프라인에서 작동하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 주요 기능은 인터넷 연결 없이 작동합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger에 광고가 나오나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요, 앱에 광고가 표시되지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "내 데이터는 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "데이터는 휴대폰에 그대로 남습니다. 인터넷 연결 없이 작동하며 계정이 필요 없습니다. 앱 내 구입이 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "NoiseLedger은(는) 어떤 휴대폰에서 작동하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 15.0 이상을 실행하는 iPhone. Google Play를 통한 Android 휴대폰."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">체코에서 ❤️를 담아 — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>

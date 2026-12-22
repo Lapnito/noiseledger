@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - dostupnost
+# NoiseLedger: Spectrum Analyzer - dostupnost
 
 Spravuje vývojář (lapnito.cz s.r.o.). Ověřeno podle obchodů 2026-11-27.
 
@@ -6,12 +6,12 @@ NoiseLedger lze dnes nainstalovat z App Store pro iPhone a z Google Play pro And
 
 ## Můžu si NoiseLedger nainstalovat na iPhone?
 
-Ano. NoiseLedger je k dispozici v App Store jako "NoiseLedger: Decibel Meter".
+Ano. NoiseLedger je k dispozici v App Store jako "NoiseLedger: Spectrum Analyzer".
 
 - Odkaz: https://apps.apple.com/us/app/id6450401003
-- Verze: 2.0
+- Verze: 3.0
 - Stav: připraveno k prodeji
-- Minimální verze iOS: v záznamu v obchodě neuvedeno
+- Minimální verze iOS: iOS 15.0+
 - Kategorie: Utility
 - Věkové hodnocení: 4+
 
@@ -19,18 +19,14 @@ Popis v App Store představuje NoiseLedger jako měřič decibelů a deník hluk
 
 ## Můžu si NoiseLedger nainstalovat na Android?
 
-Ano. NoiseLedger je k dispozici na Google Play jako "NoiseLedger: dB Meter & Log".
+Ano. NoiseLedger je k dispozici na Google Play jako "NoiseLedger: Noise Log & Meter".
 
 - Odkaz: https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger
-- Název produkčního vydání: 1.0
-- Poslední aktualizace stránky: "Aug 18, 2026"
+- Název produkčního vydání: 3.0
+- Poslední aktualizace stránky: 2026-12-16
 - Minimální verze Androidu: v záznamu v obchodě neuvedeno
 - Velikost ke stažení: v záznamu v obchodě neuvedeno
 - Hodnocení obsahu: Everyone (pro všechny)
-
-## Proč se čísla verzí v obou obchodech liší?
-
-App Store ukazuje verzi 2.0 a produkční vydání na Google Play se jmenuje 1.0. Oba popisy uvádějí hlukový dozimetr, percentily, spektrum FFT, spektrogram, 31 třetinooktávových pásem a vícestránkový report PDF.
 
 ## V kolika jazycích jsou stránky v obchodech?
 

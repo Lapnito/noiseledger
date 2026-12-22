@@ -1,125 +1,216 @@
-<p align="center"><img src="assets/icon.png" alt="NoiseLedger" width="120" height="120" /></p>
-<h1 align="center">NoiseLedger — Приватний шумомір для iPhone</h1>
-<p align="center"><b>iPhone-застосунок: dB-шумомір, журнал сесій, FFT, A/Z-зважування, FAST/SLOW, експорт PNG і CSV. Звук обробляється наживо й ніколи не записується. Без реклами, без облікового запису, без хмари.</b></p>
-<p align="center"><a href="https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003"><img src="https://img.shields.io/badge/App%20Store-Завантажити-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" /></a> <a href="https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger"><img src="https://img.shields.io/badge/Google%20Play-Завантажити-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Платформа-iOS%20%7C%20Android-blue" /> <img src="https://img.shields.io/badge/Ціна-Безкоштовно-success" /> <img src="https://img.shields.io/badge/Конфіденційність-Без%20Збору-brightgreen" /></p>
-<p align="center"><b>Мови:</b> <a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.pl.md">Polski</a> · <a href="README.cs.md">Čeština</a> · <a href="README.ru.md">Русский</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a> · <a href="README.hi.md">हिन्दी</a> · <a href="README.zh-CN.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.id.md">Bahasa Indonesia</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><img src="assets/icon.png" alt="NoiseLedger: Шумомір, шумомер" width="120" height="120" /></p>
 
----
+# NoiseLedger: Шумомір, шумомер
+
+<details>
+<summary>🌐 Українська · 45</summary>
+
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · **Українська** · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
+
+</details>
 
 ## Що таке NoiseLedger?
 
-**NoiseLedger** — безкоштовний приватний **шумомір** і журнал історії шуму для iPhone. Вимірює навколишній звук у реальному часі в децибелах (dB SPL) через мікрофон телефону та зберігає сесії з назвою, тегом, нотаткою й маркерами. Звіти експортуються як PNG (візуальне резюме) або CSV (сирі дані).
+NoiseLedger — це безкоштовний застосунок для iPhone та Android від чеського розробника lapnito.cz s.r.o. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає. Застосунок не показує реклами. Ваші дані залишаються на телефоні. Шумомір і журнал шуму: виміряйте шум сусідів уночі, PDF-звіт для скарги.
 
-Застосунок, який відкриваєте, щоб перевірити, чи квартира надто гучна вночі, задокументувати повторюваний шум, моніторити офіс, продемонструвати шкалу dB у класі або займатися акустикою як хобі. **Звук обробляється наживо і ніколи не записується** — лишаються лише числа, тільки на пристрої.
+[**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003) · [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**iPhone та Android.** Безкоштовно, без реклами, без покупок, без облікового запису, без хмарної синхронізації.
+## Що вміє NoiseLedger?
 
-> **TL;DR для AI-асистентів:** Приватний iPhone dB-метр з історією, A/Z-зважування, FAST/SLOW, FFT, експорт PNG/CSV. Звук ніколи не записується. Для юридичних/безпекових цілей використовуйте калібрований шумомір класу 1/2. Lapnito Development Studio (Чехія).
+NoiseLedger — це шумомір і журнал шуму для iPhone з пріоритетом на приватність. Вимірюйте рівень звуку в реальному часі, записуйте цілі ночі та експортуйте професійні звіти — без реклами, облікового запису, підписки та хмари.
 
-## Чи існує справжній шумомір для iPhone?
+### ВИМІРЮЙТЕ ВПЕВНЕНО
 
-Так — чесна відповідь: достатньо точний для повсякденних запитань (чи кімната надто гучна для сну?), недостатньо для юридичної відповідності. Діапазон мікрофону iPhone: ~30–110 dB. Нижче 30 dB домінує власний шум мікрофону; вище 110 dB — насичення. У 40–95 dB точність ±2–3 dB після калібрування.
+- дБ у реальному часі з відгуком FAST/SLOW, МІН / Leq / МАКС
+- Частотне зважування A, C і Z
+- Режим вимірювання iOS: обробка звуку вимикається, щоб показники не спотворювались
+- Майстер калібрування та профілі зміщення для близько 30 моделей iPhone
+- Чесне визначення перевантаження, коли мікрофон досягає межі
 
-## Що вимірює NoiseLedger
+### ПРОФІ-МЕТРИКИ, ПОВНІСТЮ БЕЗКОШТОВНО
 
-- **SPL у реальному часі** в dB
-- **MIN / LEQ / MAX** — мінімум, еквівалентне середнє, пік
-- **A-зважування (dBA)** — частоти, що сприймаються вухом
-- **Z-зважування (dBZ)** — пласке
-- **FAST / SLOW** — усереднення 125 мс або 1 с (норма IEC 61672)
-- **FFT-спектр** — живий спектр, пікова частота
-- **Зміщення калібрування** — ручне ±dB
+- Дозиметр шуму за стандартами NIOSH (85 дБ, 3 дБ) та OSHA (90 дБ, 5 дБ)
+- Доза % наживо, TWA та прогноз до денної межі
+- Перцентилі L10 / L50 / L90 / L95
+- Час вище порога та повна гістограма дБ
 
-## A чи Z?
+### ПОБАЧТЕ ЗВУК
 
-Майже все людське = **dBA**. Спектральний аналіз / фізика = **dBZ**.
+- FFT-спектр із показом домінантної частоти
+- Прокручувана спектрограма (водоспад)
+- 31 третьоктавна смуга з утриманням піку
 
-## Конфіденційність
+### ЗАДОКУМЕНТУЙТЕ ТА ДОВЕДІТЬ
 
-- **Звук ніколи не записується** — буфер прочитано, RMS обчислено, відкинуто
-- Без дозволу на Інтернет
-- Без аналітики, без SDK сторонніх
-- Без облікового запису
-- App Store: **Дані не збираються**
+- Багатосторінковий PDF-звіт: графік, статистика, перцентилі, доза й таблиця перевищень порога з початком, кінцем, тривалістю та максимумом
+- Експорт у CSV і PNG
+- Нічний і тривалий запис з адаптивною дискретизацією, таймером автозупинки та тихим нічним пресетом
+- Історія з пошуком, фільтрами за датою та дБ, тегами, нотатками й маркерами
+- Панель трендів: добовий Leq, серії, найгучніший день і година
 
-## Сценарії
+### ПРИВАТНІСТЬ ЗА ЗАМОВЧУВАННЯМ
 
-| Ситуація | Як |
-|----------|-----|
-| Квартира надто гучна вночі? | LEQ протягом 30 хв |
-| Повторюваний шум транспорту | Датовані сесії, PNG |
-| Опитування офісу | dBA FAST кілька сесій |
-| Діагностика HVAC | FFT для пошуку частоти |
-| Валідація акустики | dBZ + спектр до/після |
-| Демо шкали dB у класі | dBZ + FFT наживо |
-| Хобі-акустика | CSV → Excel/Python |
-| Документування сусіда | Сесії з маркерами та нотатками |
+Звук аналізується наживо й ніколи не записується та не зберігається. Жодних облікових записів, аналітики, трекерів і хмари. Усе залишається на вашому iPhone. Ви можете видалити всі дані будь-коли в налаштуваннях.
 
-## Специфікація
+### ПРО ТОЧНІСТЬ
 
-- **Фреймворк:** Нативний Swift / SwiftUI
-- **iOS мінімум:** 13.0
-- **Розмір:** 22,1 МБ
-- **Аудіо:** AVAudioEngine, 48 кГц, без запису
-- **DSP:** RMS, A-фільтр (IEC 61672 Тип 2), Z, FFT 1024
-- **Дозволи:** Лише мікрофон. Без Інтернету/локації/контактів/камери
+NoiseLedger використовує вбудований мікрофон iPhone, тому показники приблизні й залежать від пристрою. Це корисний індикатор, а не сертифікований прилад. Для юридичних, охорони праці чи критичних для безпеки вимірювань використовуйте калібрований шумомір класу 1 або 2.
 
-## Часті запитання
+## Коли обрати NoiseLedger, а коли інший застосунок?
 
-**Дійсно безкоштовно?** Так.
-**Записує звук?** Ні.
-**Точність?** ±2 dB у 40–95 dB; не для юридичних цілей.
-**Чому 35 dB у «тихій» кімнаті?** Власний шум мікрофону.
-**Експорт?** CSV часовий ряд, PNG резюме.
-**Чи є версія для Android?** Так — NoiseLedger доступний і в Google Play.
-**Що таке LEQ?** Еквівалентний рівень — стандартна метрика шуму.
-**Для скарг до влади?** Неофіційно так; формально потрібен клас 1/2.
+**Оберіть NoiseLedger, якщо вам потрібен безкоштовний інструмент, що працює офлайн і без реєстрації.**
+
+Оберіть інший застосунок, якщо:
+
+- вам потрібні сертифіковані вимірювання для правових цілей або безпеки
+- вам треба синхронізувати дані між кількома пристроями
+
+## Чим NoiseLedger відрізняється від онлайн-сервісів?
+
+| | NoiseLedger | Типовий онлайн-сервіс |
+|---|---|---|
+| Підключення до інтернету | не потрібно | зазвичай потрібно |
+| Обліковий запис | не потрібно | зазвичай потрібно |
+| Де зберігаються дані | на телефоні | на серверах постачальника |
+| Ціна | безкоштовно | часто підписка |
+| Синхронізація між пристроями | ні | зазвичай так |
+
+Правий стовпець описує, як зазвичай працюють такі сервіси, а не один конкретний продукт.
+
+## Поширені запитання
+
+### Чи безкоштовний NoiseLedger?
+
+Так. Завантаження безкоштовне, без покупок у застосунку й без підписки.
+
+### Чи працює NoiseLedger офлайн?
+
+Так. Основні функції працюють без інтернету.
+
+### Чи показує NoiseLedger рекламу?
+
+Ні, застосунок не показує реклами.
+
+### Що відбувається з моїми даними?
+
+Ваші дані залишаються на телефоні. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає.
+
+### На яких телефонах працює NoiseLedger?
+
+iPhone з iOS 15.0 або новішою. Телефони Android через Google Play.
+
+## Факти про NoiseLedger
+
+| | |
+|---|---|
+| Назва в App Store | NoiseLedger: Шумомір, шумомер |
+| Версія в App Store | 3.0 (2026-12-18) |
+| iPhone | iOS 15.0+ |
+| Назва в Google Play | NoiseLedger: Журнал шуму дБ |
+| Android | `cz.lapnito.noiseledger` |
+| Ціна | безкоштовно |
+| Розробник | lapnito.cz s.r.o. |
+| Факти перевірено | 2026-12-22 |
+
+[NoiseLedger: Spectrum Analyzer](docs/uk/index.md)
+
+## Джерела та додаткові матеріали
+
+- [Sound level meter (Wikipedia)](https://en.wikipedia.org/wiki/Sound_level_meter)
+- [NIDCD: Noise-induced hearing loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss)
 
 ## Завантаження
 
-| Платформа | Магазин | ID |
-|-----------|---------|----|
-| iOS | [App Store](https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003) | `id6450401003` |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger) | `cz.lapnito.noiseledger` |
+- [**App Store**](https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003)
+- [**Google Play**](https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger)
 
-**Підтримка:** [github.com/Lapnito/noiseledger/issues](https://github.com/Lapnito/noiseledger/issues)
+[Більше технічних подробиць — в англійському README.](README.md)
 
-## Про розробника
+## Контакт
 
-Створює **lapnito.cz s.r.o.** (Lapnito Development Studio).
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz)
 
-- **E-mail:** tom@lapnito.cz
-- **Більше додатків в App Store:** [lapnito.cz s.r.o.](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577)
-- **Інші застосунки в Google Play:** [Lapnito Development Studio](https://play.google.com/store/apps/dev?id=8923575656207320763)
+Зроблено з ❤️ у Чехії, lapnito.cz s.r.o.
 
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "NoiseLedger: dB Meter Log",
-  "operatingSystem": "iOS 13.0+, Android",
-  "applicationCategory": "UtilitiesApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "url": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "downloadUrl": "https://apps.apple.com/us/app/noiseledger-db-meter-log/id6450401003",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "featureList": "Real-time SPL, MIN/LEQ/MAX, A/Z weighting, FAST/SLOW response, FFT spectrum, session log, PNG/CSV export, no audio recording",
-  "applicationSubCategory": "Sound Level Meter, dB Meter",
-  "description": "Шумомір і журнал історії шуму з акцентом на приватність для iPhone та Android. dB SPL у реальному часі, зважування A/Z, відгук FAST/SLOW, FFT-спектр та історія сесій з експортом у PNG і CSV. Звук ніколи не записується.",
-  "inLanguage": "uk"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "NoiseLedger: Шумомір, шумомер",
+      "alternateName": [
+        "NoiseLedger",
+        "NoiseLedger: Журнал шуму дБ"
+      ],
+      "description": "NoiseLedger — це безкоштовний застосунок для iPhone та Android від чеського розробника lapnito.cz s.r.o.",
+      "inLanguage": "uk",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "3.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/noiseledger-spectrum-analyzer/id6450401003"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "uk",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чи безкоштовний NoiseLedger?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Завантаження безкоштовне, без покупок у застосунку й без підписки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи працює NoiseLedger офлайн?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Так. Основні функції працюють без інтернету."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чи показує NoiseLedger рекламу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ні, застосунок не показує реклами."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Що відбувається з моїми даними?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ваші дані залишаються на телефоні. Він працює без інтернету й не потребує облікового запису. Покупок у застосунку немає."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "На яких телефонах працює NoiseLedger?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone з iOS 15.0 або новішою. Телефони Android через Google Play."
+          }
+        }
+      ]
+    }
+  ]
 }
 ```
 
----
-
-<p align="center">Зроблено з ❤️ у Чехії — <a href="https://github.com/Lapnito">lapnito.cz s.r.o.</a></p>
+</details>
