@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - 基本信息
+# NoiseLedger: Spectrum Analyzer - 基本信息
 
 由开发者（lapnito.cz s.r.o.）维护。已于 2026-11-27 与应用商店信息核对。
 
@@ -8,14 +8,14 @@ NoiseLedger 是一款免费的分贝仪和噪音记录应用，适用于 iPhone 
 
 | 项目 | 内容 | 来源 |
 |---|---|---|
-| 商店名称（App Store） | NoiseLedger: Decibel Meter | App Store 页面 |
-| 副标题（App Store） | "dB, SPL, noise & sound log"（dB、SPL、噪音与声音记录） | App Store 页面 |
-| 商店名称（Google Play） | NoiseLedger: dB Meter & Log | Google Play 页面 |
+| 商店名称（App Store） | NoiseLedger: Spectrum Analyzer | App Store 页面 |
+| 副标题（App Store） | "Spectrogram & noise recorder"（dB、SPL、噪音与声音记录） | App Store 页面 |
+| 商店名称（Google Play） | NoiseLedger: Noise Log & Meter | Google Play 页面 |
 | 开发者 | lapnito.cz s.r.o. | App Store 页面 |
 | 平台 | iPhone 和 Android | App Store 页面、Google Play 页面 |
-| 当前版本（App Store） | 2.0 | App Store 页面 |
-| 当前发布（Google Play） | 正式版发布名称为 1.0，页面更新于 "Aug 18, 2026" | Google Play 页面、Google Play 公开页面 |
-| 最低 iOS 版本 | 商店页面未说明 | App Store 页面 |
+| 当前版本（App Store） | 3.0 (2026-12-18) | App Store 页面 |
+| 当前发布（Google Play） | 3.0 (2026-12-16) | Google Play 页面、Google Play 公开页面 |
+| 最低 iOS 版本 | iOS 15.0+ | App Store 页面 |
 | 最低 Android 版本 | 商店页面未说明 | Google Play 公开页面 |
 | 下载大小 | 商店页面未说明 | Google Play 公开页面 |
 | 价格 | 免费 | App Store 页面、Google Play 页面 |

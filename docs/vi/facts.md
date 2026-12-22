@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - thông tin chính
+# NoiseLedger: Spectrum Analyzer - thông tin chính
 
 Do nhà phát triển (lapnito.cz s.r.o.) duy trì. Đã đối chiếu với các cửa hàng ứng dụng vào 2026-11-27.
 
@@ -8,14 +8,14 @@ NoiseLedger là ứng dụng đo decibel và ghi nhật ký tiếng ồn miễn 
 
 | Mục | Giá trị | Nguồn |
 |---|---|---|
-| Tên trên cửa hàng (App Store) | NoiseLedger: Decibel Meter | Trang App Store |
-| Phụ đề (App Store) | "dB, SPL, noise & sound log" (dB, SPL, nhật ký tiếng ồn và âm thanh) | Trang App Store |
-| Tên trên cửa hàng (Google Play) | NoiseLedger: dB Meter & Log | Trang Google Play |
+| Tên trên cửa hàng (App Store) | NoiseLedger: Spectrum Analyzer | Trang App Store |
+| Phụ đề (App Store) | "Spectrogram & noise recorder" (dB, SPL, nhật ký tiếng ồn và âm thanh) | Trang App Store |
+| Tên trên cửa hàng (Google Play) | NoiseLedger: Noise Log & Meter | Trang Google Play |
 | Nhà phát triển | lapnito.cz s.r.o. | Trang App Store |
 | Nền tảng | iPhone và Android | Trang App Store, trang Google Play |
-| Phiên bản hiện tại (App Store) | 2.0 | Trang App Store |
-| Bản phát hành hiện tại (Google Play) | Bản phát hành chính thức tên 1.0, trang cập nhật "Aug 18, 2026" | Trang Google Play, trang công khai Google Play |
-| iOS tối thiểu | Không nêu trên trang cửa hàng | Trang App Store |
+| Phiên bản hiện tại (App Store) | 3.0 (2026-12-18) | Trang App Store |
+| Bản phát hành hiện tại (Google Play) | 3.0 (2026-12-16) | Trang Google Play, trang công khai Google Play |
+| iOS tối thiểu | iOS 15.0+ | Trang App Store |
 | Android tối thiểu | Không nêu trên trang cửa hàng | Trang công khai Google Play |
 | Dung lượng tải về | Không nêu trên trang cửa hàng | Trang công khai Google Play |
 | Giá | Miễn phí | Trang App Store, trang Google Play |

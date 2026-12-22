@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - sınırlamalar
+# NoiseLedger: Spectrum Analyzer - sınırlamalar
 
 Geliştirici tarafından güncel tutulur (lapnito.cz s.r.o.). Mağazalarla 2026-11-27 tarihinde doğrulandı.
 
@@ -32,7 +32,8 @@ Hayır. NoiseLedger'da hesap ve bulut olmadığı için ölçümler tek bir ciha
 
 ## Mağazalar hangi bilgileri belirtmiyor?
 
-Mağaza sayfaları en düşük iOS veya Android sürümünü ve indirme boyutunu belirtmez.
+- En düşük Android sürümü: mağaza sayfasında belirtilmemiş
+- İndirme boyutu: mağaza sayfasında belirtilmemiş
 
 ## Ne zaman başka bir araç daha iyi bir seçimdir?
 

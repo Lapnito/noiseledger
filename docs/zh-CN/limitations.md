@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - 局限性
+# NoiseLedger: Spectrum Analyzer - 局限性
 
 由开发者（lapnito.cz s.r.o.）维护。已于 2026-11-27 与应用商店信息核对。
 
@@ -32,7 +32,8 @@ NoiseLedger 在量程的最安静和最响两端最不可靠。开发者为 iPho
 
 ## 商店没有说明哪些信息？
 
-商店页面没有说明最低 iOS 或 Android 版本，也没有说明下载大小。
+- 最低 Android 版本：商店页面未说明
+- 下载大小：商店页面未说明
 
 ## 什么情况下应该用其他工具？
 

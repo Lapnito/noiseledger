@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter
+# NoiseLedger: Spectrum Analyzer
 
 Do nhà phát triển (lapnito.cz s.r.o.) duy trì. Đã đối chiếu với các cửa hàng ứng dụng vào 2026-11-27.
 
@@ -26,7 +26,7 @@ Trang Google Play nêu các mục đích sử dụng sau:
 
 ## NoiseLedger có tên gì trên từng cửa hàng?
 
-NoiseLedger có tên "NoiseLedger: Decibel Meter" trên App Store và "NoiseLedger: dB Meter & Log" trên Google Play. Cả hai là cùng một sản phẩm của lapnito.cz s.r.o.
+NoiseLedger có tên "NoiseLedger: Spectrum Analyzer" trên App Store và "NoiseLedger: Noise Log & Meter" trên Google Play. Cả hai là cùng một sản phẩm của lapnito.cz s.r.o.
 
 ## NoiseLedger có phải máy đo mức âm thanh được chứng nhận không?
 

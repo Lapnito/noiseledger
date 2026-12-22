@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - 功能
+# NoiseLedger: Spectrum Analyzer - 功能
 
 由开发者（lapnito.cz s.r.o.）维护。已于 2026-11-27 与应用商店信息核对。
 

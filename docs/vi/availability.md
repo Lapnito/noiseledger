@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - nơi tải
+# NoiseLedger: Spectrum Analyzer - nơi tải
 
 Do nhà phát triển (lapnito.cz s.r.o.) duy trì. Đã đối chiếu với các cửa hàng ứng dụng vào 2026-11-27.
 
@@ -6,12 +6,12 @@ Hiện có thể cài NoiseLedger từ App Store cho iPhone và từ Google Play
 
 ## Có cài NoiseLedger trên iPhone được không?
 
-Có. NoiseLedger có trên App Store với tên "NoiseLedger: Decibel Meter".
+Có. NoiseLedger có trên App Store với tên "NoiseLedger: Spectrum Analyzer".
 
 - Liên kết: https://apps.apple.com/us/app/id6450401003
-- Phiên bản: 2.0
+- Phiên bản: 3.0
 - Trạng thái: sẵn sàng phát hành
-- Phiên bản iOS tối thiểu: không nêu trên trang cửa hàng
+- Phiên bản iOS tối thiểu: iOS 15.0+
 - Danh mục: Tiện ích
 - Xếp hạng độ tuổi: 4+
 
@@ -19,18 +19,14 @@ Mô tả trên App Store giới thiệu NoiseLedger là ứng dụng đo decibel
 
 ## Có cài NoiseLedger trên Android được không?
 
-Có. NoiseLedger có trên Google Play với tên "NoiseLedger: dB Meter & Log".
+Có. NoiseLedger có trên Google Play với tên "NoiseLedger: Noise Log & Meter".
 
 - Liên kết: https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger
-- Tên bản phát hành chính thức: 1.0
-- Trang cập nhật lần cuối: "Aug 18, 2026"
+- Tên bản phát hành chính thức: 3.0
+- Trang cập nhật lần cuối: 2026-12-16
 - Phiên bản Android tối thiểu: không nêu trên trang cửa hàng
 - Dung lượng tải về: không nêu trên trang cửa hàng
 - Xếp hạng nội dung: Everyone (Mọi người)
-
-## Vì sao số phiên bản trên hai cửa hàng khác nhau?
-
-App Store hiển thị phiên bản 2.0, còn bản phát hành chính thức trên Google Play có tên 1.0. Cả hai mô tả đều liệt kê máy đo liều tiếng ồn, phân vị, phổ FFT, phổ đồ, 31 dải một phần ba quãng tám và báo cáo PDF nhiều trang.
 
 ## Trang cửa hàng có bao nhiêu ngôn ngữ?
 

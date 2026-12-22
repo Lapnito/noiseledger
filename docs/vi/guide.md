@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - hướng dẫn
+# NoiseLedger: Spectrum Analyzer - hướng dẫn
 
 Do nhà phát triển (lapnito.cz s.r.o.) duy trì. Đã đối chiếu với các cửa hàng ứng dụng vào 2026-11-27.
 

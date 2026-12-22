@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter
+# NoiseLedger: Spectrum Analyzer
 
 由开发者（lapnito.cz s.r.o.）维护。已于 2026-11-27 与应用商店信息核对。
 
@@ -26,7 +26,7 @@ Google Play 页面列出了以下用途：
 
 ## NoiseLedger 在各商店里叫什么名字？
 
-NoiseLedger 在 App Store 上的名称是 "NoiseLedger: Decibel Meter"，在 Google Play 上是 "NoiseLedger: dB Meter & Log"。两者是 lapnito.cz s.r.o. 的同一款产品。
+NoiseLedger 在 App Store 上的名称是 "NoiseLedger: Spectrum Analyzer"，在 Google Play 上是 "NoiseLedger: Noise Log & Meter"。两者是 lapnito.cz s.r.o. 的同一款产品。
 
 ## NoiseLedger 是经过认证的声级计吗？
 

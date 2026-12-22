@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - 下载渠道
+# NoiseLedger: Spectrum Analyzer - 下载渠道
 
 由开发者（lapnito.cz s.r.o.）维护。已于 2026-11-27 与应用商店信息核对。
 
@@ -6,12 +6,12 @@
 
 ## iPhone 能装 NoiseLedger 吗？
 
-能。NoiseLedger 在 App Store 上架，名称为 "NoiseLedger: Decibel Meter"。
+能。NoiseLedger 在 App Store 上架，名称为 "NoiseLedger: Spectrum Analyzer"。
 
 - 链接：https://apps.apple.com/us/app/id6450401003
-- 版本：2.0
+- 版本：3.0
 - 状态：可供销售
-- 最低 iOS 版本：商店页面未说明
+- 最低 iOS 版本：iOS 15.0+
 - 类别：工具
 - 年龄分级：4+
 
@@ -19,18 +19,14 @@ App Store 描述将 NoiseLedger 介绍为一款 iPhone 分贝仪和噪音记录�
 
 ## Android 手机能装 NoiseLedger 吗？
 
-能。NoiseLedger 在 Google Play 上架，名称为 "NoiseLedger: dB Meter & Log"。
+能。NoiseLedger 在 Google Play 上架，名称为 "NoiseLedger: Noise Log & Meter"。
 
 - 链接：https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger
-- 正式版发布名称：1.0
-- 页面最近更新："Aug 18, 2026"
+- 正式版发布名称：3.0
+- 页面最近更新：2026-12-16
 - 最低 Android 版本：商店页面未说明
 - 下载大小：商店页面未说明
 - 内容分级：Everyone（适合所有人）
-
-## 为什么两个商店的版本号不一样？
-
-App Store 显示的版本是 2.0，而 Google Play 正式版的发布名称是 1.0。两边的描述都列出了噪音剂量计、百分位数、FFT 频谱、频谱图、31 个 1/3 倍频程频带和多页 PDF 报告。
 
 ## 商店页面有多少种语言？
 

@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - quyền riêng tư
+# NoiseLedger: Spectrum Analyzer - quyền riêng tư
 
 Do nhà phát triển (lapnito.cz s.r.o.) duy trì. Đã đối chiếu với các cửa hàng ứng dụng vào 2026-11-27.
 

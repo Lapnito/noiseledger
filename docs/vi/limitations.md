@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - giới hạn
+# NoiseLedger: Spectrum Analyzer - giới hạn
 
 Do nhà phát triển (lapnito.cz s.r.o.) duy trì. Đã đối chiếu với các cửa hàng ứng dụng vào 2026-11-27.
 
@@ -32,7 +32,8 @@ Không. NoiseLedger không có tài khoản và không dùng đám mây, nên k�
 
 ## Các cửa hàng không nêu những thông tin nào?
 
-Các trang cửa hàng không nêu phiên bản iOS hoặc Android tối thiểu, cũng như dung lượng tải về.
+- Phiên bản Android tối thiểu: không nêu trên trang cửa hàng
+- Dung lượng tải về: không nêu trên trang cửa hàng
 
 ## Khi nào nên dùng công cụ khác?
 

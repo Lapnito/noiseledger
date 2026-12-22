@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter
+# NoiseLedger: Spectrum Analyzer
 
 Підтримує розробник (lapnito.cz s.r.o.). Звірено з магазинами 2026-11-27.
 
@@ -26,7 +26,7 @@ NoiseLedger - це безкоштовний вимірювач децибелі�
 
 ## Як NoiseLedger називається в кожному магазині?
 
-У App Store NoiseLedger представлений як "NoiseLedger: Decibel Meter", а в Google Play як "NoiseLedger: dB Meter & Log". Це той самий продукт від lapnito.cz s.r.o.
+У App Store NoiseLedger представлений як "NoiseLedger: Spectrum Analyzer", а в Google Play як "NoiseLedger: Noise Log & Meter". Це той самий продукт від lapnito.cz s.r.o.
 
 ## Чи є NoiseLedger сертифікованим шумоміром?
 
