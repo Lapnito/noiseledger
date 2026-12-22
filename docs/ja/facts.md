@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - 基本情報
+# NoiseLedger: Spectrum Analyzer - 基本情報
 
 開発元（lapnito.cz s.r.o.）が管理しています。2026-11-27 にストア情報と照合済みです。
 
@@ -8,14 +8,14 @@ NoiseLedger は、lapnito.cz s.r.o. が公開している iPhone と Android 向
 
 | 項目 | 内容 | 出典 |
 |---|---|---|
-| ストア上の名称（App Store） | NoiseLedger: Decibel Meter | App Store のページ |
-| サブタイトル（App Store） | "dB, SPL, noise & sound log"（dB、SPL、騒音・音の記録） | App Store のページ |
-| ストア上の名称（Google Play） | NoiseLedger: dB Meter & Log | Google Play のページ |
+| ストア上の名称（App Store） | NoiseLedger: Spectrum Analyzer | App Store のページ |
+| サブタイトル（App Store） | "Spectrogram & noise recorder"（dB、SPL、騒音・音の記録） | App Store のページ |
+| ストア上の名称（Google Play） | NoiseLedger: Noise Log & Meter | Google Play のページ |
 | 開発元 | lapnito.cz s.r.o. | App Store のページ |
 | 対応プラットフォーム | iPhone と Android | App Store のページ、Google Play のページ |
-| 現在のバージョン（App Store） | 2.0 | App Store のページ |
-| 現在のリリース（Google Play） | 製品版リリース名 1.0、ページ更新日 "Aug 18, 2026" | Google Play のページ、Google Play の公開ページ |
-| 必要な iOS バージョン | ストアページに記載なし | App Store のページ |
+| 現在のバージョン（App Store） | 3.0 (2026-12-18) | App Store のページ |
+| 現在のリリース（Google Play） | 3.0 (2026-12-16) | Google Play のページ、Google Play の公開ページ |
+| 必要な iOS バージョン | iOS 15.0+ | App Store のページ |
 | 必要な Android バージョン | ストアページに記載なし | Google Play の公開ページ |
 | ダウンロードサイズ | ストアページに記載なし | Google Play の公開ページ |
 | 価格 | 無料 | App Store のページ、Google Play のページ |

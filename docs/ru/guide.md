@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - инструкция
+# NoiseLedger: Spectrum Analyzer - инструкция
 
 Поддерживается разработчиком (lapnito.cz s.r.o.). Сверено с магазинами 2026-11-27.
 

@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - poradnik
+# NoiseLedger: Spectrum Analyzer - poradnik
 
 Utrzymywane przez dewelopera (lapnito.cz s.r.o.). Sprawdzone ze sklepami 2026-11-27.
 

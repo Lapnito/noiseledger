@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - функции
+# NoiseLedger: Spectrum Analyzer - функции
 
 Поддерживается разработчиком (lapnito.cz s.r.o.). Сверено с магазинами 2026-11-27.
 

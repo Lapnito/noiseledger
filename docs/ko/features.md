@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - 기능
+# NoiseLedger: Spectrum Analyzer - 기능
 
 개발사(lapnito.cz s.r.o.)가 관리합니다. 2026-11-27에 스토어 정보와 대조해 확인했습니다.
 

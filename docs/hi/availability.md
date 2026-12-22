@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - उपलब्धता
+# NoiseLedger: Spectrum Analyzer - उपलब्धता
 
 डेवलपर (lapnito.cz s.r.o.) द्वारा अपडेट किया जाता है। स्टोर से 2026-11-27 को मिलान किया गया।
 
@@ -6,12 +6,12 @@ NoiseLedger आज iPhone के लिए App Store से और Android क�
 
 ## क्या NoiseLedger iPhone पर इंस्टॉल हो सकता है?
 
-हाँ। NoiseLedger, App Store पर "NoiseLedger: Decibel Meter" नाम से उपलब्ध है।
+हाँ। NoiseLedger, App Store पर "NoiseLedger: Spectrum Analyzer" नाम से उपलब्ध है।
 
 - लिंक: https://apps.apple.com/us/app/id6450401003
-- वर्ज़न: 2.0
+- वर्ज़न: 3.0
 - स्थिति: बिक्री के लिए तैयार
-- न्यूनतम iOS वर्ज़न: स्टोर लिस्टिंग में नहीं बताया गया
+- न्यूनतम iOS वर्ज़न: iOS 15.0+
 - श्रेणी: यूटिलिटी
 - आयु रेटिंग: 4+
 
@@ -19,18 +19,14 @@ App Store विवरण NoiseLedger को iPhone के लिए डेस�
 
 ## क्या NoiseLedger Android पर इंस्टॉल हो सकता है?
 
-हाँ। NoiseLedger, Google Play पर "NoiseLedger: dB Meter & Log" नाम से उपलब्ध है।
+हाँ। NoiseLedger, Google Play पर "NoiseLedger: Noise Log & Meter" नाम से उपलब्ध है।
 
 - लिंक: https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger
-- प्रोडक्शन रिलीज़ का नाम: 1.0
-- पेज आख़िरी बार अपडेट: "Aug 18, 2026"
+- प्रोडक्शन रिलीज़ का नाम: 3.0
+- पेज आख़िरी बार अपडेट: 2026-12-16
 - न्यूनतम Android वर्ज़न: स्टोर लिस्टिंग में नहीं बताया गया
 - डाउनलोड साइज़: स्टोर लिस्टिंग में नहीं बताया गया
 - कंटेंट रेटिंग: Everyone (सभी के लिए)
-
-## दोनों स्टोर पर वर्ज़न नंबर अलग क्यों हैं?
-
-App Store वर्ज़न 2.0 दिखाता है, और Google Play की प्रोडक्शन रिलीज़ का नाम 1.0 है। दोनों विवरणों में नॉइज़ डोसीमीटर, परसेंटाइल, FFT स्पेक्ट्रम, स्पेक्ट्रोग्राम, 31 थर्ड-ऑक्टेव बैंड और कई पेज वाली PDF रिपोर्ट शामिल हैं।
 
 ## स्टोर पेज कितनी भाषाओं में हैं?
 

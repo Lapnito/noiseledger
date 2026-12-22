@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - özellikler
+# NoiseLedger: Spectrum Analyzer - özellikler
 
 Geliştirici tarafından güncel tutulur (lapnito.cz s.r.o.). Mağazalarla 2026-11-27 tarihinde doğrulandı.
 

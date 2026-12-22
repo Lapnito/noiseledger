@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - beperkingen
+# NoiseLedger: Spectrum Analyzer - beperkingen
 
 Onderhouden door de ontwikkelaar (lapnito.cz s.r.o.). Gecontroleerd in de stores op 2026-11-27.
 
@@ -32,7 +32,8 @@ Nee. NoiseLedger heeft geen account en geen cloud, dus metingen blijven op één
 
 ## Welke gegevens vermelden de stores niet?
 
-De store-vermeldingen noemen de minimale iOS- of Android-versie niet, en ook de downloadgrootte niet.
+- Minimale Android-versie: niet vermeld in de store-vermelding
+- Downloadgrootte: niet vermeld in de store-vermelding
 
 ## Wanneer is een ander hulpmiddel de betere keuze?
 

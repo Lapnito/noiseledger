@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - privasi
+# NoiseLedger: Spectrum Analyzer - privasi
 
 Dikelola oleh pengembang (lapnito.cz s.r.o.). Dicocokkan dengan toko aplikasi pada 2026-11-27.
 

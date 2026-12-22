@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - dati
+# NoiseLedger: Spectrum Analyzer - dati
 
 Gestito dallo sviluppatore (lapnito.cz s.r.o.). Verificato sugli store il 2026-11-27.
 
@@ -8,14 +8,14 @@ NoiseLedger è un misuratore di decibel e registro del rumore gratuito per iPhon
 
 | Dato | Valore | Fonte |
 |---|---|---|
-| Nome nello store (App Store) | NoiseLedger: Decibel Meter | Scheda dell'App Store |
-| Sottotitolo (App Store) | "dB, SPL, noise & sound log" (dB, SPL, registro di rumore e suono) | Scheda dell'App Store |
-| Nome nello store (Google Play) | NoiseLedger: dB Meter & Log | Scheda di Google Play |
+| Nome nello store (App Store) | NoiseLedger: Spectrum Analyzer | Scheda dell'App Store |
+| Sottotitolo (App Store) | "Spectrogram & noise recorder" (dB, SPL, registro di rumore e suono) | Scheda dell'App Store |
+| Nome nello store (Google Play) | NoiseLedger: Noise Log & Meter | Scheda di Google Play |
 | Sviluppatore | lapnito.cz s.r.o. | Scheda dell'App Store |
 | Piattaforme | iPhone e Android | Scheda dell'App Store, scheda di Google Play |
-| Versione attuale (App Store) | 2.0 | Scheda dell'App Store |
-| Release attuale (Google Play) | Release di produzione chiamata 1.0, pagina aggiornata il "Aug 18, 2026" | Scheda di Google Play, pagina pubblica di Google Play |
-| iOS minimo | Non indicato nella scheda dello store | Scheda dell'App Store |
+| Versione attuale (App Store) | 3.0 (2026-12-18) | Scheda dell'App Store |
+| Release attuale (Google Play) | 3.0 (2026-12-16) | Scheda di Google Play, pagina pubblica di Google Play |
+| iOS minimo | iOS 15.0+ | Scheda dell'App Store |
 | Android minimo | Non indicato nella scheda dello store | Pagina pubblica di Google Play |
 | Dimensione del download | Non indicata nella scheda dello store | Pagina pubblica di Google Play |
 | Prezzo | Gratuito | Scheda dell'App Store, scheda di Google Play |

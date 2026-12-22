@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter
+# NoiseLedger: Spectrum Analyzer
 
 Geliştirici tarafından güncel tutulur (lapnito.cz s.r.o.). Mağazalarla 2026-11-27 tarihinde doğrulandı.
 
@@ -26,7 +26,7 @@ Google Play sayfası şu kullanım alanlarını sayar:
 
 ## NoiseLedger'ın mağazalardaki adı nedir?
 
-NoiseLedger, App Store'da "NoiseLedger: Decibel Meter", Google Play'de ise "NoiseLedger: dB Meter & Log" adıyla yer alır. İkisi de lapnito.cz s.r.o. tarafından sunulan aynı üründür.
+NoiseLedger, App Store'da "NoiseLedger: Spectrum Analyzer", Google Play'de ise "NoiseLedger: Noise Log & Meter" adıyla yer alır. İkisi de lapnito.cz s.r.o. tarafından sunulan aynı üründür.
 
 ## NoiseLedger sertifikalı bir ses seviyesi ölçer mi?
 

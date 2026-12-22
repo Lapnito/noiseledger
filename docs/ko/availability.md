@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - 다운로드
+# NoiseLedger: Spectrum Analyzer - 다운로드
 
 개발사(lapnito.cz s.r.o.)가 관리합니다. 2026-11-27에 스토어 정보와 대조해 확인했습니다.
 
@@ -6,12 +6,12 @@ NoiseLedger는 현재 iPhone용은 App Store에서, Android용은 Google Play에
 
 ## 아이폰에 NoiseLedger를 설치할 수 있나요?
 
-네. NoiseLedger는 App Store에서 "NoiseLedger: Decibel Meter"라는 이름으로 제공됩니다.
+네. NoiseLedger는 App Store에서 "NoiseLedger: Spectrum Analyzer"라는 이름으로 제공됩니다.
 
 - 링크: https://apps.apple.com/us/app/id6450401003
-- 버전: 2.0
+- 버전: 3.0
 - 상태: 판매 준비 완료
-- 최소 iOS 버전: 스토어 페이지에 명시되지 않음
+- 최소 iOS 버전: iOS 15.0+
 - 카테고리: 유틸리티
 - 연령 등급: 4+
 
@@ -19,18 +19,14 @@ App Store 설명은 NoiseLedger를 iPhone용 데시벨 측정기 겸 소음 기�
 
 ## 안드로이드에 NoiseLedger를 설치할 수 있나요?
 
-네. NoiseLedger는 Google Play에서 "NoiseLedger: dB Meter & Log"라는 이름으로 제공됩니다.
+네. NoiseLedger는 Google Play에서 "NoiseLedger: Noise Log & Meter"라는 이름으로 제공됩니다.
 
 - 링크: https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger
-- 프로덕션 출시 이름: 1.0
-- 페이지 마지막 업데이트: "Aug 18, 2026"
+- 프로덕션 출시 이름: 3.0
+- 페이지 마지막 업데이트: 2026-12-16
 - 최소 Android 버전: 스토어 페이지에 명시되지 않음
 - 다운로드 크기: 스토어 페이지에 명시되지 않음
 - 콘텐츠 등급: Everyone(전체 이용가)
-
-## 두 스토어의 버전 번호가 왜 다른가요?
-
-App Store에는 버전 2.0이 표시되고, Google Play의 프로덕션 출시 이름은 1.0입니다. 두 설명 모두 소음 노출계, 백분위수, FFT 스펙트럼, 스펙트로그램, 31개의 1/3 옥타브 밴드, 여러 페이지로 된 PDF 보고서를 소개합니다.
 
 ## 스토어 페이지는 몇 개 언어로 제공되나요?
 

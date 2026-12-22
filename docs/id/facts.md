@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - fakta
+# NoiseLedger: Spectrum Analyzer - fakta
 
 Dikelola oleh pengembang (lapnito.cz s.r.o.). Dicocokkan dengan toko aplikasi pada 2026-11-27.
 
@@ -8,14 +8,14 @@ NoiseLedger adalah aplikasi pengukur desibel dan log kebisingan gratis untuk iPh
 
 | Fakta | Nilai | Sumber |
 |---|---|---|
-| Nama di toko (App Store) | NoiseLedger: Decibel Meter | Halaman App Store |
-| Subjudul (App Store) | "dB, SPL, noise & sound log" (dB, SPL, log kebisingan dan suara) | Halaman App Store |
-| Nama di toko (Google Play) | NoiseLedger: dB Meter & Log | Halaman Google Play |
+| Nama di toko (App Store) | NoiseLedger: Spectrum Analyzer | Halaman App Store |
+| Subjudul (App Store) | "Spectrogram & noise recorder" (dB, SPL, log kebisingan dan suara) | Halaman App Store |
+| Nama di toko (Google Play) | NoiseLedger: Noise Log & Meter | Halaman Google Play |
 | Pengembang | lapnito.cz s.r.o. | Halaman App Store |
 | Platform | iPhone dan Android | Halaman App Store, halaman Google Play |
-| Versi saat ini (App Store) | 2.0 | Halaman App Store |
-| Rilis saat ini (Google Play) | Rilis produksi bernama 1.0, halaman diperbarui "Aug 18, 2026" | Halaman Google Play, halaman publik Google Play |
-| iOS minimum | Tidak disebutkan di halaman toko | Halaman App Store |
+| Versi saat ini (App Store) | 3.0 (2026-12-18) | Halaman App Store |
+| Rilis saat ini (Google Play) | 3.0 (2026-12-16) | Halaman Google Play, halaman publik Google Play |
+| iOS minimum | iOS 15.0+ | Halaman App Store |
 | Android minimum | Tidak disebutkan di halaman toko | Halaman publik Google Play |
 | Ukuran unduhan | Tidak disebutkan di halaman toko | Halaman publik Google Play |
 | Harga | Gratis | Halaman App Store, halaman Google Play |

@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - प्राइवेसी
+# NoiseLedger: Spectrum Analyzer - प्राइवेसी
 
 डेवलपर (lapnito.cz s.r.o.) द्वारा अपडेट किया जाता है। स्टोर से 2026-11-27 को मिलान किया गया।
 

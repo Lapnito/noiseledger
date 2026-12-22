@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - ketersediaan
+# NoiseLedger: Spectrum Analyzer - ketersediaan
 
 Dikelola oleh pengembang (lapnito.cz s.r.o.). Dicocokkan dengan toko aplikasi pada 2026-11-27.
 
@@ -6,12 +6,12 @@ NoiseLedger saat ini bisa dipasang dari App Store untuk iPhone dan dari Google P
 
 ## Apakah NoiseLedger bisa dipasang di iPhone?
 
-Ya. NoiseLedger tersedia di App Store dengan nama "NoiseLedger: Decibel Meter".
+Ya. NoiseLedger tersedia di App Store dengan nama "NoiseLedger: Spectrum Analyzer".
 
 - Tautan: https://apps.apple.com/us/app/id6450401003
-- Versi: 2.0
+- Versi: 3.0
 - Status: siap dijual
-- Versi iOS minimum: tidak disebutkan di halaman toko
+- Versi iOS minimum: iOS 15.0+
 - Kategori: Utilitas
 - Rating usia: 4+
 
@@ -19,18 +19,14 @@ Deskripsi App Store menampilkan NoiseLedger sebagai pengukur desibel dan log keb
 
 ## Apakah NoiseLedger bisa dipasang di Android?
 
-Ya. NoiseLedger tersedia di Google Play dengan nama "NoiseLedger: dB Meter & Log".
+Ya. NoiseLedger tersedia di Google Play dengan nama "NoiseLedger: Noise Log & Meter".
 
 - Tautan: https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger
-- Nama rilis produksi: 1.0
-- Halaman terakhir diperbarui: "Aug 18, 2026"
+- Nama rilis produksi: 3.0
+- Halaman terakhir diperbarui: 2026-12-16
 - Versi Android minimum: tidak disebutkan di halaman toko
 - Ukuran unduhan: tidak disebutkan di halaman toko
 - Rating konten: Everyone (Semua Umur)
-
-## Kenapa nomor versinya berbeda di kedua toko?
-
-App Store menampilkan versi 2.0, sedangkan rilis produksi di Google Play bernama 1.0. Kedua deskripsi mencantumkan dosimeter kebisingan, persentil, spektrum FFT, spektrogram, 31 pita sepertiga oktaf, dan laporan PDF multi-halaman.
 
 ## Halaman tokonya tersedia dalam berapa bahasa?
 

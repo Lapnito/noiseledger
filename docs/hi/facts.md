@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - तथ्य
+# NoiseLedger: Spectrum Analyzer - तथ्य
 
 डेवलपर (lapnito.cz s.r.o.) द्वारा अपडेट किया जाता है। स्टोर से 2026-11-27 को मिलान किया गया।
 
@@ -8,14 +8,14 @@ NoiseLedger, iPhone और Android के लिए मुफ़्त डेस
 
 | तथ्य | मान | स्रोत |
 |---|---|---|
-| स्टोर नाम (App Store) | NoiseLedger: Decibel Meter | App Store लिस्टिंग |
-| सबटाइटल (App Store) | "dB, SPL, noise & sound log" (dB, SPL, शोर और ध्वनि लॉग) | App Store लिस्टिंग |
-| स्टोर नाम (Google Play) | NoiseLedger: dB Meter & Log | Google Play लिस्टिंग |
+| स्टोर नाम (App Store) | NoiseLedger: Spectrum Analyzer | App Store लिस्टिंग |
+| सबटाइटल (App Store) | "Spectrogram & noise recorder" (dB, SPL, शोर और ध्वनि लॉग) | App Store लिस्टिंग |
+| स्टोर नाम (Google Play) | NoiseLedger: Noise Log & Meter | Google Play लिस्टिंग |
 | डेवलपर | lapnito.cz s.r.o. | App Store लिस्टिंग |
 | प्लेटफ़ॉर्म | iPhone और Android | App Store लिस्टिंग, Google Play लिस्टिंग |
-| मौजूदा वर्ज़न (App Store) | 2.0 | App Store लिस्टिंग |
-| मौजूदा रिलीज़ (Google Play) | प्रोडक्शन रिलीज़ का नाम 1.0, पेज अपडेट "Aug 18, 2026" | Google Play लिस्टिंग, Google Play सार्वजनिक पेज |
-| न्यूनतम iOS | स्टोर लिस्टिंग में नहीं बताया गया | App Store लिस्टिंग |
+| मौजूदा वर्ज़न (App Store) | 3.0 (2026-12-18) | App Store लिस्टिंग |
+| मौजूदा रिलीज़ (Google Play) | 3.0 (2026-12-16) | Google Play लिस्टिंग, Google Play सार्वजनिक पेज |
+| न्यूनतम iOS | iOS 15.0+ | App Store लिस्टिंग |
 | न्यूनतम Android | स्टोर लिस्टिंग में नहीं बताया गया | Google Play सार्वजनिक पेज |
 | डाउनलोड साइज़ | स्टोर लिस्टिंग में नहीं बताया गया | Google Play सार्वजनिक पेज |
 | कीमत | मुफ़्त | App Store लिस्टिंग, Google Play लिस्टिंग |

@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - batasan
+# NoiseLedger: Spectrum Analyzer - batasan
 
 Dikelola oleh pengembang (lapnito.cz s.r.o.). Dicocokkan dengan toko aplikasi pada 2026-11-27.
 
@@ -32,7 +32,8 @@ Tidak. NoiseLedger tidak punya akun dan tidak memakai cloud, jadi hasil pengukur
 
 ## Detail apa saja yang tidak disebutkan toko aplikasi?
 
-Halaman toko tidak menyebutkan versi iOS atau Android minimum, maupun ukuran unduhan.
+- Versi Android minimum: tidak disebutkan di halaman toko
+- Ukuran unduhan: tidak disebutkan di halaman toko
 
 ## Kapan alat lain menjadi pilihan yang lebih baik?
 

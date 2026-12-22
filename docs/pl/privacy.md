@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - prywatność
+# NoiseLedger: Spectrum Analyzer - prywatność
 
 Utrzymywane przez dewelopera (lapnito.cz s.r.o.). Sprawdzone ze sklepami 2026-11-27.
 

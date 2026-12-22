@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - limites
+# NoiseLedger: Spectrum Analyzer - limites
 
 Maintenu par le développeur (lapnito.cz s.r.o.). Vérifié dans les stores le 2026-11-27.
 
@@ -32,7 +32,8 @@ Non. NoiseLedger n'a ni compte ni cloud, donc les mesures restent sur un seul ap
 
 ## Quelles informations les stores n'indiquent-ils pas ?
 
-Les fiches des stores n'indiquent ni la version minimale d'iOS ou d'Android, ni la taille du téléchargement.
+- Version minimale d'Android : non indiquée dans la fiche du store
+- Taille du téléchargement : non indiquée dans la fiche du store
 
 ## Quand vaut-il mieux utiliser un autre outil ?
 

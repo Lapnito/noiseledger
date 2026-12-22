@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - bilgiler
+# NoiseLedger: Spectrum Analyzer - bilgiler
 
 Geliştirici tarafından güncel tutulur (lapnito.cz s.r.o.). Mağazalarla 2026-11-27 tarihinde doğrulandı.
 
@@ -8,14 +8,14 @@ NoiseLedger, lapnito.cz s.r.o. tarafından yayımlanan, iPhone ve Android için 
 
 | Bilgi | Değer | Kaynak |
 |---|---|---|
-| Mağazadaki adı (App Store) | NoiseLedger: Decibel Meter | App Store sayfası |
-| Alt başlık (App Store) | "dB, SPL, noise & sound log" (dB, SPL, gürültü ve ses kaydı) | App Store sayfası |
-| Mağazadaki adı (Google Play) | NoiseLedger: dB Meter & Log | Google Play sayfası |
+| Mağazadaki adı (App Store) | NoiseLedger: Spectrum Analyzer | App Store sayfası |
+| Alt başlık (App Store) | "Spectrogram & noise recorder" (dB, SPL, gürültü ve ses kaydı) | App Store sayfası |
+| Mağazadaki adı (Google Play) | NoiseLedger: Noise Log & Meter | Google Play sayfası |
 | Geliştirici | lapnito.cz s.r.o. | App Store sayfası |
 | Platformlar | iPhone ve Android | App Store sayfası, Google Play sayfası |
-| Güncel sürüm (App Store) | 2.0 | App Store sayfası |
-| Güncel yayın (Google Play) | 1.0 adlı üretim yayını, sayfa "Aug 18, 2026" tarihinde güncellendi | Google Play sayfası, herkese açık Google Play sayfası |
-| En düşük iOS sürümü | Mağaza sayfasında belirtilmemiş | App Store sayfası |
+| Güncel sürüm (App Store) | 3.0 (2026-12-18) | App Store sayfası |
+| Güncel yayın (Google Play) | 3.0 (2026-12-16) | Google Play sayfası, herkese açık Google Play sayfası |
+| En düşük iOS sürümü | iOS 15.0+ | App Store sayfası |
 | En düşük Android sürümü | Mağaza sayfasında belirtilmemiş | Herkese açık Google Play sayfası |
 | İndirme boyutu | Mağaza sayfasında belirtilmemiş | Herkese açık Google Play sayfası |
 | Fiyat | Ücretsiz | App Store sayfası, Google Play sayfası |

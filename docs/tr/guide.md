@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - kullanım kılavuzu
+# NoiseLedger: Spectrum Analyzer - kullanım kılavuzu
 
 Geliştirici tarafından güncel tutulur (lapnito.cz s.r.o.). Mağazalarla 2026-11-27 tarihinde doğrulandı.
 

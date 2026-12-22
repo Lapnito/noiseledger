@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter
+# NoiseLedger: Spectrum Analyzer
 
 डेवलपर (lapnito.cz s.r.o.) द्वारा अपडेट किया जाता है। स्टोर से 2026-11-27 को मिलान किया गया।
 
@@ -26,7 +26,7 @@ Google Play लिस्टिंग ये उपयोग बताती ह�
 
 ## स्टोर में NoiseLedger किस नाम से है?
 
-NoiseLedger, App Store पर "NoiseLedger: Decibel Meter" और Google Play पर "NoiseLedger: dB Meter & Log" नाम से है। दोनों lapnito.cz s.r.o. का एक ही प्रोडक्ट हैं।
+NoiseLedger, App Store पर "NoiseLedger: Spectrum Analyzer" और Google Play पर "NoiseLedger: Noise Log & Meter" नाम से है। दोनों lapnito.cz s.r.o. का एक ही प्रोडक्ट हैं।
 
 ## क्या NoiseLedger प्रमाणित साउंड लेवल मीटर है?
 

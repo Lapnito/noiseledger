@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - ช่องทางดาวน์โหลด
+# NoiseLedger: Spectrum Analyzer - ช่องทางดาวน์โหลด
 
 ดูแลโดยผู้พัฒนา (lapnito.cz s.r.o.) ตรวจสอบกับสโตร์เมื่อ 2026-11-27
 
@@ -6,12 +6,12 @@
 
 ## ติดตั้ง NoiseLedger บน iPhone ได้ไหม?
 
-ได้ NoiseLedger มีใน App Store ในชื่อ "NoiseLedger: Decibel Meter"
+ได้ NoiseLedger มีใน App Store ในชื่อ "NoiseLedger: Spectrum Analyzer"
 
 - ลิงก์: https://apps.apple.com/us/app/id6450401003
-- เวอร์ชัน: 2.0
+- เวอร์ชัน: 3.0
 - สถานะ: พร้อมจำหน่าย
-- iOS ขั้นต่ำ: ไม่ได้ระบุในหน้าสโตร์
+- iOS ขั้นต่ำ: iOS 15.0+
 - หมวดหมู่: ยูทิลิตี้
 - การจัดอันดับอายุ: 4+
 
@@ -19,18 +19,14 @@
 
 ## ติดตั้ง NoiseLedger บน Android ได้ไหม?
 
-ได้ NoiseLedger มีใน Google Play ในชื่อ "NoiseLedger: dB Meter & Log"
+ได้ NoiseLedger มีใน Google Play ในชื่อ "NoiseLedger: Noise Log & Meter"
 
 - ลิงก์: https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger
-- ชื่อรุ่นเผยแพร่จริง: 1.0
-- อัปเดตหน้าล่าสุด: "Aug 18, 2026"
+- ชื่อรุ่นเผยแพร่จริง: 3.0
+- อัปเดตหน้าล่าสุด: 2026-12-16
 - Android ขั้นต่ำ: ไม่ได้ระบุในหน้าสโตร์
 - ขนาดดาวน์โหลด: ไม่ได้ระบุในหน้าสโตร์
 - การจัดประเภทเนื้อหา: Everyone (ทุกคน)
-
-## ทำไมเลขเวอร์ชันในสองสโตร์ไม่ตรงกัน?
-
-App Store แสดงเวอร์ชัน 2.0 ส่วนรุ่นเผยแพร่จริงใน Google Play ชื่อ 1.0 คำอธิบายทั้งสองแห่งระบุเครื่องวัดปริมาณเสียงสะสม เปอร์เซ็นไทล์ สเปกตรัม FFT สเปกโตรแกรม แถบ 1/3 ออกเทฟ 31 แถบ และรายงาน PDF หลายหน้า
 
 ## หน้าสโตร์มีกี่ภาษา?
 

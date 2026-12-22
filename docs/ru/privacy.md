@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - конфиденциальность
+# NoiseLedger: Spectrum Analyzer - конфиденциальность
 
 Поддерживается разработчиком (lapnito.cz s.r.o.). Сверено с магазинами 2026-11-27.
 

@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - 入手方法
+# NoiseLedger: Spectrum Analyzer - 入手方法
 
 開発元（lapnito.cz s.r.o.）が管理しています。2026-11-27 にストア情報と照合済みです。
 
@@ -6,12 +6,12 @@ NoiseLedger は現在、iPhone なら App Store から、Android なら Google P
 
 ## NoiseLedger は iPhone で使えますか？
 
-はい。NoiseLedger は App Store で "NoiseLedger: Decibel Meter" として配信されています。
+はい。NoiseLedger は App Store で "NoiseLedger: Spectrum Analyzer" として配信されています。
 
 - リンク：https://apps.apple.com/us/app/id6450401003
-- バージョン：2.0
+- バージョン：3.0
 - 状態：配信中
-- 必要な iOS バージョン：ストアページに記載なし
+- 必要な iOS バージョン：iOS 15.0+
 - カテゴリ：ユーティリティ
 - 年齢制限：4+
 
@@ -19,18 +19,14 @@ App Store の説明では、NoiseLedger は iPhone 向けの騒音計・騒音�
 
 ## NoiseLedger は Android で使えますか？
 
-はい。NoiseLedger は Google Play で "NoiseLedger: dB Meter & Log" として配信されています。
+はい。NoiseLedger は Google Play で "NoiseLedger: Noise Log & Meter" として配信されています。
 
 - リンク：https://play.google.com/store/apps/details?id=cz.lapnito.noiseledger
-- 製品版リリース名：1.0
-- ページの最終更新日："Aug 18, 2026"
+- 製品版リリース名：3.0
+- ページの最終更新日：2026-12-16
 - 必要な Android バージョン：ストアページに記載なし
 - ダウンロードサイズ：ストアページに記載なし
 - コンテンツのレーティング：Everyone（全ユーザー対象）
-
-## 2 つのストアでバージョン番号が違うのはなぜですか？
-
-App Store ではバージョン 2.0 と表示され、Google Play の製品版リリース名は 1.0 です。どちらの説明にも、騒音ドジメーター、パーセンタイル、FFT スペクトル、スペクトログラム、31 の 1/3 オクターブバンド、複数ページの PDF レポートが挙げられています。
 
 ## ストアページは何か国語ありますか？
 

@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - 使い方
+# NoiseLedger: Spectrum Analyzer - 使い方
 
 開発元（lapnito.cz s.r.o.）が管理しています。2026-11-27 にストア情報と照合済みです。
 

@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - ข้อมูลหลัก
+# NoiseLedger: Spectrum Analyzer - ข้อมูลหลัก
 
 ดูแลโดยผู้พัฒนา (lapnito.cz s.r.o.) ตรวจสอบกับสโตร์เมื่อ 2026-11-27
 
@@ -8,14 +8,14 @@ NoiseLedger คือแอปวัดเดซิเบลและบัน�
 
 | หัวข้อ | ค่า | แหล่งที่มา |
 |---|---|---|
-| ชื่อในสโตร์ (App Store) | NoiseLedger: Decibel Meter | หน้า App Store |
-| คำบรรยายรอง (App Store) | "dB, SPL, noise & sound log" (dB, SPL, บันทึกเสียงรบกวนและเสียง) | หน้า App Store |
-| ชื่อในสโตร์ (Google Play) | NoiseLedger: dB Meter & Log | หน้า Google Play |
+| ชื่อในสโตร์ (App Store) | NoiseLedger: Spectrum Analyzer | หน้า App Store |
+| คำบรรยายรอง (App Store) | "Spectrogram & noise recorder" (dB, SPL, บันทึกเสียงรบกวนและเสียง) | หน้า App Store |
+| ชื่อในสโตร์ (Google Play) | NoiseLedger: Noise Log & Meter | หน้า Google Play |
 | ผู้พัฒนา | lapnito.cz s.r.o. | หน้า App Store |
 | แพลตฟอร์ม | iPhone และ Android | หน้า App Store, หน้า Google Play |
-| เวอร์ชันปัจจุบัน (App Store) | 2.0 | หน้า App Store |
-| รุ่นปัจจุบัน (Google Play) | รุ่นเผยแพร่จริงชื่อ 1.0 หน้าอัปเดต "Aug 18, 2026" | หน้า Google Play, หน้าสาธารณะ Google Play |
-| iOS ขั้นต่ำ | ไม่ได้ระบุในหน้าสโตร์ | หน้า App Store |
+| เวอร์ชันปัจจุบัน (App Store) | 3.0 (2026-12-18) | หน้า App Store |
+| รุ่นปัจจุบัน (Google Play) | 3.0 (2026-12-16) | หน้า Google Play, หน้าสาธารณะ Google Play |
+| iOS ขั้นต่ำ | iOS 15.0+ | หน้า App Store |
 | Android ขั้นต่ำ | ไม่ได้ระบุในหน้าสโตร์ | หน้าสาธารณะ Google Play |
 | ขนาดดาวน์โหลด | ไม่ได้ระบุในหน้าสโตร์ | หน้าสาธารณะ Google Play |
 | ราคา | ฟรี | หน้า App Store, หน้า Google Play |

@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - feiten
+# NoiseLedger: Spectrum Analyzer - feiten
 
 Onderhouden door de ontwikkelaar (lapnito.cz s.r.o.). Gecontroleerd in de stores op 2026-11-27.
 
@@ -8,14 +8,14 @@ NoiseLedger is een gratis decibelmeter en geluidslogboek voor iPhone en Android,
 
 | Feit | Waarde | Bron |
 |---|---|---|
-| Naam in de store (App Store) | NoiseLedger: Decibel Meter | App Store-vermelding |
-| Ondertitel (App Store) | "dB, SPL, noise & sound log" (dB, SPL, logboek voor lawaai en geluid) | App Store-vermelding |
-| Naam in de store (Google Play) | NoiseLedger: dB Meter & Log | Google Play-vermelding |
+| Naam in de store (App Store) | NoiseLedger: Spectrum Analyzer | App Store-vermelding |
+| Ondertitel (App Store) | "Spectrogram & noise recorder" (dB, SPL, logboek voor lawaai en geluid) | App Store-vermelding |
+| Naam in de store (Google Play) | NoiseLedger: Noise Log & Meter | Google Play-vermelding |
 | Ontwikkelaar | lapnito.cz s.r.o. | App Store-vermelding |
 | Platforms | iPhone en Android | App Store-vermelding, Google Play-vermelding |
-| Huidige versie (App Store) | 2.0 | App Store-vermelding |
-| Huidige release (Google Play) | Productierelease met de naam 1.0, pagina bijgewerkt op "Aug 18, 2026" | Google Play-vermelding, openbare Google Play-pagina |
-| Minimale iOS-versie | Niet vermeld in de store-vermelding | App Store-vermelding |
+| Huidige versie (App Store) | 3.0 (2026-12-18) | App Store-vermelding |
+| Huidige release (Google Play) | 3.0 (2026-12-16) | Google Play-vermelding, openbare Google Play-pagina |
+| Minimale iOS-versie | iOS 15.0+ | App Store-vermelding |
 | Minimale Android-versie | Niet vermeld in de store-vermelding | Openbare Google Play-pagina |
 | Downloadgrootte | Niet vermeld in de store-vermelding | Openbare Google Play-pagina |
 | Prijs | Gratis | App Store-vermelding, Google Play-vermelding |

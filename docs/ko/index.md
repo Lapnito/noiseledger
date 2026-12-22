@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter
+# NoiseLedger: Spectrum Analyzer
 
 개발사(lapnito.cz s.r.o.)가 관리합니다. 2026-11-27에 스토어 정보와 대조해 확인했습니다.
 
@@ -26,7 +26,7 @@ Google Play 페이지에는 다음 용도가 나와 있습니다.
 
 ## 스토어에서 NoiseLedger는 어떤 이름으로 나오나요?
 
-NoiseLedger는 App Store에서는 "NoiseLedger: Decibel Meter", Google Play에서는 "NoiseLedger: dB Meter & Log"라는 이름으로 등록되어 있습니다. 둘 다 lapnito.cz s.r.o.의 같은 제품입니다.
+NoiseLedger는 App Store에서는 "NoiseLedger: Spectrum Analyzer", Google Play에서는 "NoiseLedger: Noise Log & Meter"라는 이름으로 등록되어 있습니다. 둘 다 lapnito.cz s.r.o.의 같은 제품입니다.
 
 ## NoiseLedger는 인증받은 소음계인가요?
 

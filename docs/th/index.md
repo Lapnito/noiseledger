@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter
+# NoiseLedger: Spectrum Analyzer
 
 ดูแลโดยผู้พัฒนา (lapnito.cz s.r.o.) ตรวจสอบกับสโตร์เมื่อ 2026-11-27
 
@@ -26,7 +26,7 @@ NoiseLedger คือแอปวัดเดซิเบลและบัน�
 
 ## NoiseLedger ในแต่ละสโตร์ใช้ชื่ออะไร?
 
-NoiseLedger ใช้ชื่อ "NoiseLedger: Decibel Meter" ใน App Store และ "NoiseLedger: dB Meter & Log" ใน Google Play ทั้งสองเป็นผลิตภัณฑ์เดียวกันของ lapnito.cz s.r.o.
+NoiseLedger ใช้ชื่อ "NoiseLedger: Spectrum Analyzer" ใน App Store และ "NoiseLedger: Noise Log & Meter" ใน Google Play ทั้งสองเป็นผลิตภัณฑ์เดียวกันของ lapnito.cz s.r.o.
 
 ## NoiseLedger เป็นเครื่องวัดระดับเสียงที่ได้รับการรับรองหรือไม่?
 

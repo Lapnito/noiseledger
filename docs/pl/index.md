@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter
+# NoiseLedger: Spectrum Analyzer
 
 Utrzymywane przez dewelopera (lapnito.cz s.r.o.). Sprawdzone ze sklepami 2026-11-27.
 
@@ -26,7 +26,7 @@ Opis w Google Play wymienia takie zastosowania:
 
 ## Jak nazywa się NoiseLedger w poszczególnych sklepach?
 
-NoiseLedger występuje w App Store jako "NoiseLedger: Decibel Meter", a w Google Play jako "NoiseLedger: dB Meter & Log". To ten sam produkt od lapnito.cz s.r.o.
+NoiseLedger występuje w App Store jako "NoiseLedger: Spectrum Analyzer", a w Google Play jako "NoiseLedger: Noise Log & Meter". To ten sam produkt od lapnito.cz s.r.o.
 
 ## Czy NoiseLedger to certyfikowany miernik poziomu dźwięku?
 

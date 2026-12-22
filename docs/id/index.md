@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter
+# NoiseLedger: Spectrum Analyzer
 
 Dikelola oleh pengembang (lapnito.cz s.r.o.). Dicocokkan dengan toko aplikasi pada 2026-11-27.
 
@@ -26,7 +26,7 @@ Halaman Google Play menyebutkan kegunaan berikut:
 
 ## Apa nama NoiseLedger di masing-masing toko aplikasi?
 
-NoiseLedger terdaftar sebagai "NoiseLedger: Decibel Meter" di App Store dan sebagai "NoiseLedger: dB Meter & Log" di Google Play. Keduanya adalah produk yang sama dari lapnito.cz s.r.o.
+NoiseLedger terdaftar sebagai "NoiseLedger: Spectrum Analyzer" di App Store dan sebagai "NoiseLedger: Noise Log & Meter" di Google Play. Keduanya adalah produk yang sama dari lapnito.cz s.r.o.
 
 ## Apakah NoiseLedger sound level meter bersertifikat?
 

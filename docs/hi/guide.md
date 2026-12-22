@@ -1,4 +1,4 @@
-# NoiseLedger: Decibel Meter - गाइड
+# NoiseLedger: Spectrum Analyzer - गाइड
 
 डेवलपर (lapnito.cz s.r.o.) द्वारा अपडेट किया जाता है। स्टोर से 2026-11-27 को मिलान किया गया।
 
