@@ -166,7 +166,7 @@ Equivalent continuous level — the constant dB level that would deliver the sam
 | Developer | lapnito.cz s.r.o. |
 | Facts checked on | 2026-12-22 |
 
-More: [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt) · [Documentation](docs/en/index.md)
+More: [GitLab mirror](https://gitlab.com/lapnitocorp/noiseledger-db-meter-log) · [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt) · [Documentation](docs/en/index.md)
 
 ## Sources and further reading
 
